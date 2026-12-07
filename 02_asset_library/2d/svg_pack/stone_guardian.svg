@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 360" width="520" height="720">
+  <title>City Guardian Stone Statue</title>
+  <rect x="28" y="308" width="204" height="36" fill="#525B66" stroke="#1E293B" stroke-width="5"/>
+  <rect x="74" y="210" width="44" height="98" fill="#8C949E" stroke="#1E293B" stroke-width="5"/>
+  <rect x="142" y="210" width="44" height="98" fill="#8C949E" stroke="#1E293B" stroke-width="5"/>
+  <rect x="58" y="104" width="144" height="110" rx="6" fill="#94A3B8" stroke="#1E293B" stroke-width="5"/>
+  <rect x="114" y="138" width="32" height="32" fill="#38BDF8" stroke="#0F172A" stroke-width="3"/>
+  <rect x="86" y="32" width="88" height="74" rx="8" fill="#94A3B8" stroke="#1E293B" stroke-width="5"/>
+  <rect x="102" y="58" width="20" height="10" fill="#38BDF8"/>
+  <rect x="138" y="58" width="20" height="10" fill="#38BDF8"/>
+</svg>

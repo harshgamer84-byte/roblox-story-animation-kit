@@ -1,0 +1,13 @@
+{
+  "duration": 15.6,
+  "voice": "narrator_fast",
+  "speed": 1.12,
+  "lines": [
+    { "i": 0, "speaker": "narrator_fast", "start": 0.2, "end": 2.8, "text": "In this town, the clock tower freezes the exact second someone tells a lie." },
+    { "i": 1, "speaker": "narrator_fast", "start": 2.95, "end": 5.4, "text": "And when midnight stopped moving, the storm rolled straight over the square." },
+    { "i": 2, "speaker": "villain_boss", "start": 5.55, "end": 8.0, "text": "Nobody leaves this town until I take the spirit blade." },
+    { "i": 3, "speaker": "hero_young", "start": 8.15, "end": 10.1, "text": "Then you picked the wrong kid to corner." },
+    { "i": 4, "speaker": "narrator_fast", "start": 10.25, "end": 12.8, "text": "With one glowing slash, he shattered the storm and broke the midnight curse." },
+    { "i": 5, "speaker": "narrator_fast", "start": 12.95, "end": 15.1, "text": "Wait, why did the clock just tick backwards? Would you stay in this town?" }
+  ]
+}

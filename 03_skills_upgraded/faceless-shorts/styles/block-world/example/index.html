@@ -1,0 +1,24 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Block World 3D — Faceless Shorts & Longform</title>
+<style>
+html, body { margin: 0; background: #0a0c12; height: 100%; overflow: hidden; }
+body { display: flex; align-items: center; justify-content: center; font-family: system-ui, -apple-system, sans-serif; }
+#cv { display: block; max-height: 100vh; max-width: 100vw; width: auto; height: auto; }
+body.capture #cv { max-height: none; max-width: none; }
+#gl { display: none; }
+#play { position: fixed; font: 900 24px system-ui, sans-serif; padding: 16px 34px; border: 0; border-radius: 40px; background: #FFE03D; color: #0B0D12; cursor: pointer; box-shadow: 0 10px 30px rgba(0,0,0,0.45); }
+</style></head>
+<body>
+<canvas id="cv" width="1080" height="1920"></canvas>
+<canvas id="gl" width="1080" height="1920"></canvas>
+<button id="play" hidden>▶ PLAY</button>
+<script>
+const sp = new URLSearchParams(location.search);
+if (sp.has('capture')) document.body.className = 'capture';
+if (sp.get('aspect') === '16:9') {
+  for (const id of ['cv', 'gl']) { const el = document.getElementById(id); el.width = 1920; el.height = 1080; }
+}
+</script>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script>
+<script type="module" src="src/main.js"></script>
+</body></html>

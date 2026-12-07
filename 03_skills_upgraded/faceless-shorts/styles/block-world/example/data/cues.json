@@ -1,0 +1,40 @@
+{
+ "duration": 15.6,
+ "cues": [
+  {
+   "t": 0.1,
+   "type": "whoosh",
+   "gain": 0.9
+  },
+  {
+   "t": 2.85,
+   "type": "clock_chime",
+   "gain": 1
+  },
+  {
+   "t": 5.45,
+   "type": "lightning_crack",
+   "gain": 1
+  },
+  {
+   "t": 8.05,
+   "type": "power_up",
+   "gain": 1
+  },
+  {
+   "t": 10.15,
+   "type": "sword_slash",
+   "gain": 1.1
+  },
+  {
+   "t": 10.700000000000001,
+   "type": "vine_boom",
+   "gain": 1.15
+  },
+  {
+   "t": 12.85,
+   "type": "level_up",
+   "gain": 0.95
+  }
+ ]
+}

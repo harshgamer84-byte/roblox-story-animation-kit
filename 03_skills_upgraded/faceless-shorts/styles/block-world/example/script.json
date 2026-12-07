@@ -1,0 +1,19 @@
+{
+  "title": "The Clock Tower Rule",
+  "style": "block-world",
+  "aspect": "9:16",
+  "voice": "narrator_fast",
+  "speed": 1.12,
+  "music": "town_lofi_bounce",
+  "lead": 0.2,
+  "outro": 0.6,
+  "gap": 0.14,
+  "lines": [
+    { "speaker": "narrator_fast", "text": "In this town, the clock tower freezes the exact second someone tells a lie.", "caps": "IN THIS *TOWN | THE CLOCK *FREEZES" },
+    { "speaker": "narrator_fast", "text": "And when midnight stopped moving, the storm rolled straight over the square.", "caps": "MIDNIGHT *STOPPED | THE *STORM HIT" },
+    { "speaker": "villain_boss", "text": "Nobody leaves this town until I take the spirit blade.", "caps": "NOBODY *LEAVES | GIVE ME THE *BLADE" },
+    { "speaker": "hero_young", "text": "Then you picked the wrong kid to corner.", "caps": "WRONG *KID | TO *CORNER" },
+    { "speaker": "narrator_fast", "text": "With one glowing slash, he shattered the storm and broke the midnight curse.", "caps": "ONE *SLASH | BROKE THE *CURSE" },
+    { "speaker": "narrator_fast", "text": "Wait, why did the clock just tick backwards? Would you stay in this town?", "caps": "TICK *BACKWARDS? | WOULD *YOU STAY?" }
+  ]
+}

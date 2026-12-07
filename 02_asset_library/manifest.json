@@ -1,0 +1,189 @@
+{
+  "version": "2.0.0",
+  "3d_modules": [
+    "characters.js",
+    "environments.js",
+    "materials.js",
+    "skies_and_lighting.js",
+    "vfx_and_camera.js",
+    "weapons_and_props.js"
+  ],
+  "glb_models": [
+    {
+      "file": "char_civilian.glb",
+      "bytes": 32488
+    },
+    {
+      "file": "char_dragon_kin.glb",
+      "bytes": 37372
+    },
+    {
+      "file": "char_giant_titan.glb",
+      "bytes": 25228
+    },
+    {
+      "file": "char_hero.glb",
+      "bytes": 34184
+    },
+    {
+      "file": "char_insect_mantis.glb",
+      "bytes": 37072
+    },
+    {
+      "file": "char_knight.glb",
+      "bytes": 33116
+    },
+    {
+      "file": "char_sheriff.glb",
+      "bytes": 34200
+    },
+    {
+      "file": "char_villain_boss.glb",
+      "bytes": 40252
+    },
+    {
+      "file": "chess_arena.glb",
+      "bytes": 123312
+    },
+    {
+      "file": "classic_town_full.glb",
+      "bytes": 841960
+    },
+    {
+      "file": "clock_tower.glb",
+      "bytes": 223124
+    },
+    {
+      "file": "ground_and_mountains.glb",
+      "bytes": 67784
+    },
+    {
+      "file": "house_medieval.glb",
+      "bytes": 77784
+    },
+    {
+      "file": "house_suburban.glb",
+      "bytes": 65108
+    },
+    {
+      "file": "stone_guardian_statue.glb",
+      "bytes": 23868
+    },
+    {
+      "file": "stone_well.glb",
+      "bytes": 9676
+    },
+    {
+      "file": "story_props_pack.glb",
+      "bytes": 133112
+    },
+    {
+      "file": "street_segment.glb",
+      "bytes": 64220
+    },
+    {
+      "file": "trees_pack.glb",
+      "bytes": 30492
+    },
+    {
+      "file": "weapons_pack.glb",
+      "bytes": 64488
+    }
+  ],
+  "2d_modules": [
+    "block_world_2d.js"
+  ],
+  "svg_assets": [
+    {
+      "file": "char_hero.svg",
+      "bytes": 1399
+    },
+    {
+      "file": "char_sheriff.svg",
+      "bytes": 1400
+    },
+    {
+      "file": "char_villain_boss.svg",
+      "bytes": 1353
+    },
+    {
+      "file": "clock_tower.svg",
+      "bytes": 987
+    },
+    {
+      "file": "lightning_spear.svg",
+      "bytes": 556
+    },
+    {
+      "file": "mountains_sunset.svg",
+      "bytes": 628
+    },
+    {
+      "file": "spirit_sword.svg",
+      "bytes": 596
+    },
+    {
+      "file": "stone_guardian.svg",
+      "bytes": 864
+    },
+    {
+      "file": "suburban_house.svg",
+      "bytes": 887
+    },
+    {
+      "file": "town_street_skyline.svg",
+      "bytes": 1533
+    }
+  ],
+  "audio_samples": [
+    {
+      "file": "bgm_anime_combat_electro.wav",
+      "bytes": 768044
+    },
+    {
+      "file": "bgm_epic_boss_synth.wav",
+      "bytes": 768044
+    },
+    {
+      "file": "bgm_mystery_fog_drone.wav",
+      "bytes": 768044
+    },
+    {
+      "file": "bgm_town_lofi_bounce.wav",
+      "bytes": 768044
+    },
+    {
+      "file": "sfx_clock_chime.wav",
+      "bytes": 211244
+    },
+    {
+      "file": "sfx_coin_flip.wav",
+      "bytes": 52844
+    },
+    {
+      "file": "sfx_gavel_slam.wav",
+      "bytes": 33644
+    },
+    {
+      "file": "sfx_giant_footstep.wav",
+      "bytes": 62444
+    },
+    {
+      "file": "sfx_lightning_crack.wav",
+      "bytes": 81644
+    },
+    {
+      "file": "sfx_power_up.wav",
+      "bytes": 91244
+    },
+    {
+      "file": "sfx_sword_slash.wav",
+      "bytes": 26924
+    },
+    {
+      "file": "sfx_vine_boom.wav",
+      "bytes": 91244
+    }
+  ],
+  "voice_profiles": "audio/voice_profiles.json"
+}

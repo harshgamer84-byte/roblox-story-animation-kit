@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>96-Video Roblox &amp; AI-Story Animation Benchmark Dashboard</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-3 sm:p-5">
+  <div class="max-w-7xl mx-auto space-y-5">
+    <!-- Header -->
+    <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-[var(--border)]">
+      <div>
+        <h1 class="text-lg font-bold tracking-tight">96-Video Roblox &amp; AI-Story Benchmark Dashboard</h1>
+        <p class="text-xs text-[var(--muted-foreground)]">36 User Shorts + 30 Top Niche Shorts + 30 Top Niche Longform · 370,065,739 Combined Views · 43 Real YouTube Heatmaps · 243 Real Chapters</p>
+      </div>
+      <div class="flex flex-wrap gap-2 text-xs">
+        <span class="px-2.5 py-1 rounded-full bg-[var(--card)] border border-[var(--border)] font-mono">Shorts Med: 164–170s</span>
+        <span class="px-2.5 py-1 rounded-full bg-[var(--card)] border border-[var(--border)] font-mono">Top Shorts 60 FPS: 90%</span>
+        <span class="px-2.5 py-1 rounded-full bg-[var(--card)] border border-[var(--border)] font-mono">Longform Chapter Med: 108s</span>
+      </div>
+    </div>
+
+    <!-- KPI Cards -->
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5">
+        <div class="text-xs text-[var(--muted-foreground)]">Combined Dataset Views</div>
+        <div class="text-2xl font-bold mt-1 tabular-nums">370.1M</div>
+        <div class="text-xs text-[var(--muted-foreground)] mt-1">128.2M User36 · 199.5M Top30S · 42.4M Long</div>
+      </div>
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5">
+        <div class="text-xs text-[var(--muted-foreground)]">60 FPS Viral Dominance</div>
+        <div class="text-2xl font-bold mt-1 tabular-nums">90.0%</div>
+        <div class="text-xs text-[var(--muted-foreground)] mt-1">27/30 Top Shorts · 29/36 User36 · 19/30 Long</div>
+      </div>
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5">
+        <div class="text-xs text-[var(--muted-foreground)]">4K (2160p) Bitrate Unlock</div>
+        <div class="text-2xl font-bold mt-1 tabular-nums">40.9%</div>
+        <div class="text-xs text-[var(--muted-foreground)] mt-1">27/66 Shorts upload 2160×3840 for AV1/VP9</div>
+      </div>
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5">
+        <div class="text-xs text-[var(--muted-foreground)]">Longform Act Rhythm</div>
+        <div class="text-2xl font-bold mt-1 tabular-nums">108.0s</div>
+        <div class="text-xs text-[var(--muted-foreground)] mt-1">Median of 243 chapters · Peak rewatch @ 45.5%</div>
+      </div>
+    </div>
+
+    <!-- Visual Charts Row -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-2">
+        <div class="flex items-center justify-between">
+          <h2 class="text-sm font-semibold">Real YouTube Audience Retention Heatmap Profile (n=43)</h2>
+          <span class="text-xs text-[var(--muted-foreground)]">Mean Replay Intensity by Segment</span>
+        </div>
+        <canvas id="hmChart" width="540" height="210" class="w-full h-auto"></canvas>
+        <p class="text-xs text-[var(--muted-foreground)]">User 36 Shorts show a 2.1× rewatch surge in the final 85–100% twist/loop window; Longform sustains high replay across midpoint (45.5% peak, median intensity 0.984).</p>
+      </div>
+
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-2">
+        <div class="flex items-center justify-between">
+          <h2 class="text-sm font-semibold">Technical Production Fingerprint by Cohort</h2>
+          <span class="text-xs text-[var(--muted-foreground)]">60 FPS vs 4K Share (%)</span>
+        </div>
+        <canvas id="techChart" width="540" height="210" class="w-full h-auto"></canvas>
+        <p class="text-xs text-[var(--muted-foreground)]">Top viral Shorts channels (@Gneef, @GreenBroRants, @ZeroRobloxTV) pair 60 FPS motion with 4K vertical uploads to prevent YouTube 1080p compression blur.</p>
+      </div>
+    </div>
+
+    <!-- Interactive 96-Video Explorer Table -->
+    <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <h2 class="text-sm font-semibold">All 96 Analyzed Videos (Interactive Filter &amp; Sort)</h2>
+        <div class="flex flex-wrap gap-2">
+          <input id="qSearch" type="search" placeholder="Search channel or title..." class="px-2.5 py-1.5 rounded-md text-xs bg-[var(--background)] border border-[var(--border)] w-48" />
+          <select id="selCohort" class="px-2.5 py-1.5 rounded-md text-xs bg-[var(--background)] border border-[var(--border)]">
+            <option value="all">All Cohorts (96)</option>
+            <option value="user_36_shorts">User Provided Shorts (36)</option>
+            <option value="top_30_shorts">Top Niche Shorts (30)</option>
+            <option value="top_30_longform">Top Niche Longform (30)</option>
+          </select>
+          <select id="selSort" class="px-2.5 py-1.5 rounded-md text-xs bg-[var(--background)] border border-[var(--border)]">
+            <option value="views">Sort: Views (High→Low)</option>
+            <option value="like">Sort: Like Rate %</option>
+            <option value="dur">Sort: Duration</option>
+            <option value="fps">Sort: FPS</option>
+          </select>
+        </div>
+      </div>
+      <div id="countLabel" class="text-xs text-[var(--muted-foreground)]">Showing 96 videos</div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-xs text-left border-collapse">
+          <thead>
+            <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
+              <th class="py-2 pr-2">#</th>
+              <th class="py-2 pr-2">Cohort</th>
+              <th class="py-2 pr-2">Channel</th>
+              <th class="py-2 pr-2">Title</th>
+              <th class="py-2 pr-2 text-right">Views</th>
+              <th class="py-2 pr-2 text-right">Like %</th>
+              <th class="py-2 pr-2 text-right">Dur (s)</th>
+              <th class="py-2 pr-2 text-right">FPS</th>
+              <th class="py-2 pr-2">Res</th>
+              <th class="py-2 text-right">Chap</th>
+            </tr>
+          </thead>
+          <tbody id="tblBody" class="divide-y divide-[var(--border)]"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+<script>
+const VIDEOS = [["user_36_shorts","g2J1K8Lk0Bo","@ZeroRobloxTV","The Spirit Weapon World - Roblox Animation",177,1640490,3.1,30,"4K",0,0],["user_36_shorts","SwRZI3YFIJg","@ItsBaseplate","Good Or Evil ⚖️",166,874545,4.08,60,"1080p",0,0],["user_36_shorts","rCROKD2hs1M","@GreenBroRants","Rock Climbing 🧗",174,2905228,3.74,60,"4K",0,0],["user_36_shorts","gGgp5NuYVK0","@TskyeTheRock","The Insect Ambush 🦗",177,1219213,2.54,60,"1080p",0,0],["user_36_shorts","412lMN2Z1ts","@Gneef","Game Over 🕹️",177,3561282,3.21,60,"4K",0,0],["user_36_shorts","3zXcKhF4-RA","@Bummer28","Everyone Thought I Was the Weakest Fighter",165,2724587,2.93,60,"1080p",0,0],["user_36_shorts","KsasTF2eo6Y","@ItsBaseplate","The Class ⚔️",172,4235427,3.44,60,"1080p",0,1],["user_36_shorts","YUEdYL9el7E","@Gneef","A World On Fire 🔥",172,1215075,4.59,60,"4K",0,1],["user_36_shorts","5G4Ze_X--hQ","@Gneef","The Mars Project 📡",159,4364699,3.1,60,"4K",0,0],["user_36_shorts","RJ2Pgm7O3NM","@ItsBaseplate","Deer Or Hunter 🦌",162,4190506,3.0,60,"1080p",0,0],["user_36_shorts","TIF6CRz5FgY","@Gneef","Senses 🦋",166,4219223,3.1,60,"4K",0,0],["user_36_shorts","ZEQSnjoKMAY","@Wuiby","Walking Giant🗿",141,2354917,3.08,60,"1440p",0,1],["user_36_shorts","pdn2KtTsBjQ","@ItsBaseplate","Keep Sliding 🛟",170,4786083,2.47,60,"1080p",0,0],["user_36_shorts","QfgZ4FuDoeU","@ZeroRobloxTV","The Dragons World - Roblox Animation",177,839451,3.21,30,"4K",0,0],["user_36_shorts","wXYkRc_w99Q","@InThisSeed","The Fog 🌫️",175,23588,4.98,60,"1080p",0,0],["user_36_shorts","rWu0XI8iUi4","@Gneef","Closing Storm ☔️",148,4098124,2.45,60,"4K",0,0],["user_36_shorts","5Ay1pnX6n-A","OrangeJuiceRoblox","F1 Little Helper 🏎️",144,1839220,2.01,30,"4K",0,0],["user_36_shorts","Juv4kVZf-TY","@ItsBaseplate","The Babysitter 🧑‍🍼",163,3033198,2.85,60,"1080p",0,0],["user_36_shorts","3u5oCX1Uk70","@butterbloxe","The Birthday 🎂",177,7322900,3.26,60,"1080p",0,0],["user_36_shorts","iRpD9-edQg8","@Gneef","Heads Or Tails 🪙",164,11704142,3.01,60,"4K",0,0],["user_36_shorts","p5zF93fK1Rw","@Gneef","The Medication ❤️‍🩹",166,5327636,3.19,60,"4K",0,0],["user_36_shorts","JIrssBH6QJw","@ItsBaseplate","Human Chess ♟️",167,3450799,3.13,60,"1080p",0,0],["user_36_shorts","2uwQhltWbVY","@ZeroRobloxTV","The Breathing Style World - Roblox Animation",177,336721,3.47,30,"4K",0,0],["user_36_shorts","nl5rSE7Xokg","@ragoonblox","The Burden Well (Part 1)",179,6062088,2.03,60,"1440p",0,0],["user_36_shorts","YmAu7EyW-Hw","@ZeroRobloxTV","The Aura Power World - Roblox Animation",177,1856675,3.05,30,"4K",0,0],["user_36_shorts","H6PqCbglx20","@Doodlestorian","In This World, Statues Protect Every City…",179,917737,3.33,24,"1080p",0,1],["user_36_shorts","WKEnQawNCRo","@TskyeTheRock","The Town of Knowledge 📖",170,575382,2.68,60,"1080p",0,0],["user_36_shorts","p6aw6FHbVnE","@butterbloxe","The Lawyer ⚖️",172,3832697,3.6,60,"1080p",0,0],["user_36_shorts","h4ors4Jpvkk","@SmurfyBlox","The Boy Who Mastered One Punch",167,2068554,3.35,60,"1080p",0,0],["user_36_shorts","C52ZW_tr_Zw","bloxtales","Potato Man 🥔",180,1883776,2.47,60,"1080p",0,0],["user_36_shorts","G9snTWfJR5s","@ItsBaseplate","The Stork 👶",162,3019905,3.98,60,"1080p",0,0],["user_36_shorts","FsECBsRxCTw","@ZeroRobloxTV","The Dragon Power World - Roblox Animation",177,1592562,3.07,30,"4K",0,0],["user_36_shorts","T6Cll8kQJdc","@ItsBaseplate","Keep Skiing ⛷️",158,4009152,3.15,60,"1080p",0,0],["user_36_shorts","3kO7IW2Tcck","@RoStoriezYT","The Hugger!",179,7163606,2.46,60,"1080p",0,0],["user_36_shorts","4SfupkVCB2w","@GreenBroRants","The Sheriffs Star ⭐",170,2927583,3.48,60,"4K",0,0],["user_36_shorts","t_LvyR8hYgA","@Gneef","Sun Vs. Moon 🌗",159,16055242,2.68,60,"4K",0,0],["top_30_shorts","l6_FdQdBOz0","@butterbloxe","The Lion 🦁",171,27571658,2.6,60,"1080p",0,1],["top_30_shorts","EOKaqv9VbaU","@RoStoriezYT","The Girl Behind the Wall!",139,20030959,2.2,60,"1080p",0,1],["top_30_shorts","EuOvHh3rUIw","@Gneef","Sorry ⚡️",157,16247082,2.34,60,"4K",0,0],["top_30_shorts","ohNa-P9bRPA","@RoStoriezYT","Don't Be Scared!",154,13241721,1.79,60,"1080p",0,0],["top_30_shorts","EiAgbZyD3Ow","@butterbloxe","The Dragon 🐉",170,11307697,3.16,60,"1080p",0,0],["top_30_shorts","4J9jkz03LyM","@Gneef","5 Second Rule ⏳",158,9342359,2.87,60,"4K",0,0],["top_30_shorts","uyetGJXuepA","@Gneef","Achoo! 🦠",163,9321294,2.79,60,"4K",0,0],["top_30_shorts","NTOGEhhiVN0","@RoStoriezYT","Truth Or Dare Clone!",173,9226450,2.51,60,"1080p",0,1],["top_30_shorts","leXPt3QVuaw","@RoStoriezYT","The Endless Stair!",179,8799621,1.78,60,"1080p",0,1],["top_30_shorts","UEwKVviMKGA","@butterbloxe","The Goose 🪿",177,8795352,3.02,60,"1080p",0,1],["top_30_shorts","G8crmPKV2Y4","@butterbloxe","The Dragon Lizard 🦎",164,8151359,2.5,60,"1080p",0,0],["top_30_shorts","3c2ZrtT7Pxc","@GreenBroRants","Janitor Jinx 🤐",149,7639037,2.73,60,"4K",0,0],["top_30_shorts","n-C5d4YWcJo","@ragoonblox","The Burden Well (Part 2)",165,7301082,2.4,60,"1440p",0,0],["top_30_shorts","On5ojW0S3HI","@ItsBaseplate","First Drawing ✏️",162,4222980,3.1,60,"1080p",0,0],["top_30_shorts","L5rxfJRhyVw","@TskyeTheRock","The Fruit Ninja 🍎",178,4112494,2.69,60,"1080p",0,1],["top_30_shorts","850uQ6Um7gE","OrangeJuiceRoblox","Co-Driver 🏎️",150,3744492,1.71,30,"4K",0,0],["top_30_shorts","O5sFkCkPUCY","@GreenBroRants","Cut The Strings ✂️",145,3725562,3.69,60,"4K",0,0],["top_30_shorts","S__VsxgWO6A","@GreenBroRants","Free Samples 🏪",152,3551579,2.68,60,"4K",0,0],["top_30_shorts","yRb4EbGo7aU","@ZeroRobloxTV","The Dino World - Roblox Animation",177,3306359,2.57,30,"4K",0,0],["top_30_shorts","7kIPU8pO6zg","@GreenBroRants","The Partner Closet 👥",162,3299871,3.0,60,"4K",0,0],["top_30_shorts","2v5tLHfSvjA","@ItsBaseplate","Woodcutter 🪓",168,2626902,3.26,60,"1080p",0,0],["top_30_shorts","r86jgVgDryQ","@TskyeTheRock","The Evil Cat 🐈‍⬛",161,2570748,2.34,60,"1080p",0,1],["top_30_shorts","Zm9RVXzR4Po","@Gneef","Oops! ⚠️",157,2312758,3.03,60,"4K",0,0],["top_30_shorts","ipXuYqo_LlY","@TskyeTheRock","The Town of Muscles 💪",172,1526660,3.11,60,"1080p",0,1],["top_30_shorts","yATODiw5siQ","@ItsBaseplate","The Hiccups 🥴",164,1446154,3.07,60,"1080p",0,0],["top_30_shorts","0qDgpckbkkY","@TskyeTheRock","The Pink Slime Girl 🐽",176,1358602,1.51,60,"1080p",0,1],["top_30_shorts","VjqCM79gFDw","@SmurfyBlox","I Have No Powers",165,1294830,2.42,60,"1080p",0,0],["top_30_shorts","-T8SfyOX3v4","@ragoonblox","The Island",179,1188027,1.99,60,"1440p",0,1],["top_30_shorts","wFmiffkJzvE","@Wuiby","Hide and Seek🫣",121,1112463,0.69,60,"1440p",0,1],["top_30_shorts","faLflnWtE8w","@ZeroRobloxTV","Ice Kingdom vs. Fire Kingdom - Roblox Animation",177,1075613,3.16,30,"4K",0,0],["top_30_longform","hCnsaahr2cc","@GibbsonTV","Ink Game - Roblox Animation",705,23796243,1.16,24,"4K",0,1],["top_30_longform","5RxGdDWAWEI","@EssenceAnimation","ROBLOX SUPERHERO Story (FULL MOVIE)",2844,1714860,1.77,24,"1080p",12,1],["top_30_longform","2xxJMOoClCA","@ZeroRobloxTV","ANIMAL HOSPITAL, BUT STALKER IS FRIENDLY!?",749,1558827,0.76,60,"1080p",7,1],["top_30_longform","gFJjpvVdeak","@cashblox","in this world.. (roblox)",1334,1187259,0.55,60,"4K",14,1],["top_30_longform","GRNNK0ZBqBY","@bibeobruh","Linked Sword - Full Movie | ROBLOX ANIMATION",338,1099753,0.82,59,"4K",0,1],["top_30_longform","3Et5O6PNqKQ","@ItsBaseplate","Searching For A Town That Doesn't Exist",595,1077794,1.3,60,"1080p",10,1],["top_30_longform","JfE3YUGVFAk","@ItsBaseplate","Stranded On A Haunted Island",363,1072902,0.88,60,"1080p",6,1],["top_30_longform","JA8MKcAVt-s","@UnluckyGuyStories","In This World Roblox Animation Ultimate Comp",1305,886194,1.69,60,"1080p",9,1],["top_30_longform","aLxvrv2knYg","@AmileaSun","COLLEGE CRUSH | ROBLOX STORY | FULL EPISODES",3310,879165,1.5,30,"1080p",4,1],["top_30_longform","gtTaM68XWqg","@Builtinreacts","In This World Best Roblox Full Story Collection",1273,797014,1.38,60,"1080p",13,1],["top_30_longform","zMF3aOWj_rE","@UnluckyGuyStories","In This World Roblox Horror Stories Compilation",1349,592669,1.12,60,"1080p",9,1],["top_30_longform","32k7jxV413w","@STLNROBLOX","In This World / In This Town Story Animation",1451,575030,0.33,30,"1080p",11,1],["top_30_longform","qKyoReydcj4","@ZeroRobloxTV","ANIMAL HOSPITAL, THE SAD STORY OF RATTINA",672,556418,0.8,60,"1080p",8,1],["top_30_longform","8zAPRzqb2mo","@W4llyRants","1 HOUR In This World / In This Town Story Comp",3496,545442,0.33,60,"1440p",0,1],["top_30_longform","eozQpJcxOFU","@kenlayanimation","In This World/In This Town Story Compilation",778,514774,0.46,30,"1080p",6,1],["top_30_longform","R7T6gGoujdw","@ElectresReact","In This Town / In This World & Memes Story Anim",1505,495805,0.62,60,"1080p",19,1],["top_30_longform","E_wO8RhmUpc","@VoidCastRants","In This World Roblox Story Ultimate Comp",1265,488111,0.41,30,"1080p",10,1],["top_30_longform","wl0PhFDpGG4","@AzureBloxYT","THE LAST GUARDIAN – Full Movie (Roblox Anim)",861,462689,0.86,30,"4K",0,0],["top_30_longform","y2l7s0OMgGo","@SkepyReacts","In This World Roblox Animation Stories Comp",1280,449394,0.41,30,"1080p",0,1],["top_30_longform","cKdCglbtgGI","@Bloxplorer_02","In this World / Town Roblox Story Compilation",1595,442281,0.23,30,"1080p",12,1],["top_30_longform","ZjevJcMNo4Y","@GoofyReacts777","In This World Roblox Animation Stories Comp",1038,432615,0.52,30,"1080p",0,0],["top_30_longform","udgaeGl2KNg","@ZeroRobloxTV","Animal Hospital, Sad Story of Dr. Harlow",530,383121,0.93,60,"1080p",0,1],["top_30_longform","8S1DvMzvphE","@butterbloxe","I Survived 10,000 NIGHTS On The TALLEST BASE",1350,382416,1.05,60,"1080p",9,1],["top_30_longform","4W_lEBsBkJU","@shane_vv","Final Destination - A Roblox Animation",802,319335,1.69,30,"4K",9,1],["top_30_longform","DRyACRHfePc","@butterbloxe","99 Nights But ALL DROPS Are Random And OP!",1304,318487,0.76,60,"1080p",10,1],["top_30_longform","Dg56VHdSnzQ","@Builtinreacts","In This World Best Roblox Full Story Collection",1335,310752,2.33,60,"1080p",13,1],["top_30_longform","1xNb4b8KhsU","@butterbloxe","99 Nights But Every Drop Is RANDOM..",1608,292465,0.54,60,"1080p",8,1],["top_30_longform","BC3nO3gTjXs","@ItsBaseplate","Baseplate Shorts Compilation | Roblox Anim",1284,268435,1.07,60,"1080p",36,1],["top_30_longform","BaFw0CJPEzY","@ZeroRobloxTV","ANIMAL HOSPITAL, SAD STORY OF RATTINA",203,241122,0.86,60,"1080p",0,1],["top_30_longform","R_hho8RjG3c","@TinyPipStories","In This World / In This Town Roblox Story Comp",758,240589,0.48,60,"4K",8,1]];
+
+function drawCharts() {
+  const cs = getComputedStyle(document.documentElement);
+  const fg = cs.getPropertyValue('--foreground').trim() || '#e2e8f0';
+  const muted = cs.getPropertyValue('--muted-foreground').trim() || '#94a3b8';
+  const grid = cs.getPropertyValue('--border').trim() || '#334155';
+
+  // 1. Heatmap Curve Chart
+  const c1 = document.getElementById('hmChart');
+  const g1 = c1.getContext('2d');
+  g1.clearRect(0, 0, c1.width, c1.height);
+  const labels = ['0-10% Hook', '10-30%', '30-60% Mid', '60-85%', '85-100% Twist'];
+  const longVals = [0.241, 0.130, 0.113, 0.115, 0.104];
+  const shortVals = [0.221, 0.023, 0.011, 0.008, 0.017];
+  const pad = { l: 44, r: 16, t: 22, b: 32 };
+  const pw = c1.width - pad.l - pad.r, ph = c1.height - pad.t - pad.b;
+
+  g1.strokeStyle = grid; g1.lineWidth = 1;
+  for (let i = 0; i <= 4; i++) {
+    const y = pad.t + (ph / 4) * i;
+    g1.beginPath(); g1.moveTo(pad.l, y); g1.lineTo(c1.width - pad.r, y); g1.stroke();
+    g1.fillStyle = muted; g1.font = '11px monospace';
+    g1.fillText((0.28 - i * 0.07).toFixed(2), 6, y + 4);
+  }
+  const plotLine = (vals, col) => {
+    g1.strokeStyle = col; g1.lineWidth = 3; g1.beginPath();
+    vals.forEach((v, i) => {
+      const x = pad.l + (pw / (vals.length - 1)) * i;
+      const y = pad.t + ph * (1 - v / 0.28);
+      i === 0 ? g1.moveTo(x, y) : g1.lineTo(x, y);
+    });
+    g1.stroke();
+    vals.forEach((v, i) => {
+      const x = pad.l + (pw / (vals.length - 1)) * i;
+      const y = pad.t + ph * (1 - v / 0.28);
+      g1.fillStyle = col; g1.beginPath(); g1.arc(x, y, 4.5, 0, Math.PI * 2); g1.fill();
+    });
+  };
+  plotLine(longVals, '#38BDF8');
+  plotLine(shortVals, '#FACC15');
+  g1.fillStyle = muted; g1.font = '11px sans-serif'; g1.textAlign = 'center';
+  labels.forEach((lb, i) => g1.fillText(lb, pad.l + (pw / 4) * i, c1.height - 10));
+  g1.textAlign = 'left';
+  g1.fillStyle = '#38BDF8'; g1.fillRect(pad.l + 10, 6, 12, 4); g1.fillStyle = fg; g1.fillText('Longform (n=28)', pad.l + 26, 12);
+  g1.fillStyle = '#FACC15'; g1.fillRect(pad.l + 145, 6, 12, 4); g1.fillStyle = fg; g1.fillText('User Shorts (n=4, 2.1x End Surge)', pad.l + 161, 12);
+
+  // 2. Tech Fingerprint Bar Chart
+  const c2 = document.getElementById('techChart');
+  const g2 = c2.getContext('2d');
+  g2.clearRect(0, 0, c2.width, c2.height);
+  const groups = [
+    { name: 'User 36 Shorts', fps60: 80.6, uhd: 44.4 },
+    { name: 'Top 30 Shorts', fps60: 90.0, uhd: 36.7 },
+    { name: 'Top 30 Longform', fps60: 63.3, uhd: 20.0 },
+  ];
+  const pw2 = c2.width - pad.l - pad.r, ph2 = c2.height - pad.t - pad.b;
+  g2.strokeStyle = grid;
+  for (let i = 0; i <= 4; i++) {
+    const y = pad.t + (ph2 / 4) * i;
+    g2.beginPath(); g2.moveTo(pad.l, y); g2.lineTo(c2.width - pad.r, y); g2.stroke();
+    g2.fillStyle = muted; g2.font = '11px monospace'; g2.fillText(`${100 - i * 25}%`, 6, y + 4);
+  }
+  groups.forEach((gr, i) => {
+    const gx = pad.l + (pw2 / 3) * i + 28;
+    const h1 = (gr.fps60 / 100) * ph2, h2 = (gr.uhd / 100) * ph2;
+    g2.fillStyle = '#22C55E'; g2.fillRect(gx, pad.t + ph2 - h1, 42, h1);
+    g2.fillStyle = '#A855F7'; g2.fillRect(gx + 48, pad.t + ph2 - h2, 42, h2);
+    g2.fillStyle = fg; g2.font = '11px monospace'; g2.textAlign = 'center';
+    g2.fillText(`${gr.fps60}%`, gx + 21, pad.t + ph2 - h1 - 5);
+    g2.fillText(`${gr.uhd}%`, gx + 69, pad.t + ph2 - h2 - 5);
+    g2.fillStyle = muted; g2.font = '11px sans-serif';
+    g2.fillText(gr.name, gx + 45, c2.height - 10);
+  });
+  g2.textAlign = 'left';
+  g2.fillStyle = '#22C55E'; g2.fillRect(pad.l + 10, 6, 12, 8); g2.fillStyle = fg; g2.fillText('60 FPS Share', pad.l + 26, 13);
+  g2.fillStyle = '#A855F7'; g2.fillRect(pad.l + 125, 6, 12, 8); g2.fillStyle = fg; g2.fillText('4K (2160p) Share', pad.l + 141, 13);
+}
+
+function renderTable() {
+  const q = document.getElementById('qSearch').value.trim().toLowerCase();
+  const coh = document.getElementById('selCohort').value;
+  const sort = document.getElementById('selSort').value;
+  let rows = VIDEOS.filter((v) => (coh === 'all' || v[0] === coh) && (!q || v[2].toLowerCase().includes(q) || v[3].toLowerCase().includes(q)));
+  const idxMap = { views: 5, like: 6, dur: 4, fps: 7 };
+  rows.sort((a, b) => b[idxMap[sort]] - a[idxMap[sort]]);
+  document.getElementById('countLabel').textContent = `Showing ${rows.length} of 96 videos · Combined views: ${rows.reduce((s, r) => s + r[5], 0).toLocaleString()}`;
+  const badge = { user_36_shorts: 'User 36', top_30_shorts: 'Top 30S', top_30_longform: 'Top 30L' };
+  document.getElementById('tblBody').innerHTML = rows.map((r, i) => `
+    <tr class="hover:bg-[var(--secondary)]/40">
+      <td class="py-1.5 pr-2 font-mono text-[var(--muted-foreground)]">${i + 1}</td>
+      <td class="py-1.5 pr-2 whitespace-nowrap"><span class="px-1.5 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)] text-[11px]">${badge[r[0]]}</span></td>
+      <td class="py-1.5 pr-2 font-medium whitespace-nowrap">${r[2]}</td>
+      <td class="py-1.5 pr-2">${r[3]}</td>
+      <td class="py-1.5 pr-2 text-right font-mono tabular-nums">${r[5].toLocaleString()}</td>
+      <td class="py-1.5 pr-2 text-right font-mono tabular-nums">${r[6].toFixed(2)}%</td>
+      <td class="py-1.5 pr-2 text-right font-mono tabular-nums">${r[4]}</td>
+      <td class="py-1.5 pr-2 text-right font-mono tabular-nums">${r[7]}</td>
+      <td class="py-1.5 pr-2 font-mono">${r[8]}</td>
+      <td class="py-1.5 text-right font-mono">${r[9] || '-'}</td>
+    </tr>`).join('');
+}
+
+['qSearch', 'selCohort', 'selSort'].forEach((id) => document.getElementById(id).addEventListener('input', renderTable));
+window.addEventListener('themechange', drawCharts);
+drawCharts();
+renderTable();
+</script>
+</body>
+</html>

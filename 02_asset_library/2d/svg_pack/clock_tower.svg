@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 420" width="480" height="840">
+  <title>Iconic Town Clock Tower</title>
+  <rect x="52" y="340" width="136" height="68" fill="#C8BEB0" stroke="#1E293B" stroke-width="5"/>
+  <rect x="96" y="358" width="48" height="50" fill="#5C3A21" stroke="#1E293B" stroke-width="4"/>
+  <rect x="68" y="180" width="104" height="162" fill="#B59B7D" stroke="#1E293B" stroke-width="5"/>
+  <rect x="56" y="100" width="128" height="84" fill="#B59B7D" stroke="#1E293B" stroke-width="5"/>
+  <polygon points="44,102 120,16 196,102" fill="#2C4257" stroke="#1E293B" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="120" cy="142" r="34" fill="#FFFBEB" stroke="#FACC15" stroke-width="6"/>
+  <line x1="120" y1="142" x2="120" y2="116" stroke="#1E293B" stroke-width="5" stroke-linecap="round"/>
+  <line x1="120" y1="142" x2="138" y2="148" stroke="#1E293B" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="120" cy="142" r="4" fill="#FACC15"/>
+</svg>
