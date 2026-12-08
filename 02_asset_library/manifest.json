@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
+  "version": "3.0.0",
   "3d_modules": [
     "characters.js",
     "environments.js",
@@ -185,5 +185,21 @@
       "bytes": 91244
     }
   ],
-  "voice_profiles": "audio/voice_profiles.json"
+  "voice_profiles": "audio/voice_profiles.json",
+  "blender_tier1a": [
+    "blender/render_block_world_blender.py"
+  ],
+  "voice_profile_count": 10,
+  "camera_rigs": [
+    "dollyIn",
+    "orbitHero",
+    "giantReveal",
+    "combatShake",
+    "townFlyover",
+    "fovPunch",
+    "frame0Hook",
+    "playerCamera",
+    "vertigoDollyZoom",
+    "whipPunchZoom"
+  ]
 }

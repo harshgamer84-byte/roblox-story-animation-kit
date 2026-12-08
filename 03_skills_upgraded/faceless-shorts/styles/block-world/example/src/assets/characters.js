@@ -225,13 +225,23 @@ export class BlockCharacter {
 
     this.backAnchor = G(this.torso, 0, 0.35, -0.18, 'BackAnchor');
 
-    // Head (classic blocky bevel cylinder-box hybrid: 0.36 x 0.34 x 0.36)
-    this.head = G(this.torso, 0, 0.60, 0, 'Head');
+    // Dedicated Neck Cylinder (zero-clip clearance when head pitches/turns)
+    const neckMesh = new THREE.Mesh(new THREE.CylinderGeometry(0.085, 0.095, 0.10, 12), skinM);
+    neckMesh.position.y = 0.61;
+    neckMesh.castShadow = true;
+    neckMesh.name = 'NeckCylinder';
+    this.torso.add(neckMesh);
+
+    // Head (classic blocky bevel cylinder-box hybrid: 0.36 x 0.34 x 0.36, sits cleanly atop neck at y = 0.64)
+    this.head = G(this.torso, 0, 0.64, 0, 'Head');
     const faceTex = makeFaceTexture(base.emotion || 'neutral', base);
     this.faceMat = new THREE.MeshStandardMaterial({
       color: faceTex ? '#ffffff' : base.skin,
       map: faceTex,
       roughness: 0.42,
+      polygonOffset: true,
+      polygonOffsetFactor: -1,
+      polygonOffsetUnits: -1,
     });
     const headMats = [skinM, skinM, skinM, skinM, this.faceMat, skinM]; // +Z is index 4
     const headMesh = new THREE.Mesh(new THREE.BoxGeometry(0.36, 0.34, 0.36), headMats);
@@ -242,24 +252,24 @@ export class BlockCharacter {
     this.head.add(headMesh);
     this.headAnchor = G(this.head, 0, 0.35, 0, 'HeadAnchor');
 
-    // Hair / Hat / Horns / Antennae
+    // Hair / Hat / Horns / Antennae (external open-front shell r > head so zero forehead z-fighting)
     const hairM = MATERIALS.smoothPlastic(base.hair || '#2D1B10', 0.6);
     if (base.hairStyle === 'spiky') {
-      const cap = makeBox(0.39, 0.10, 0.39, hairM); cap.position.y = 0.33; this.head.add(cap);
+      const cap = makeBox(0.41, 0.10, 0.40, hairM); cap.position.set(0, 0.345, -0.01); this.head.add(cap);
       for (let i = -1; i <= 1; i++) {
         const sp = new THREE.Mesh(new THREE.ConeGeometry(0.08, 0.18, 4), hairM);
-        sp.position.set(i * 0.1, 0.42, 0.05); sp.rotation.x = 0.25; this.head.add(sp);
+        sp.position.set(i * 0.1, 0.435, 0.04); sp.rotation.x = 0.25; this.head.add(sp);
       }
-      const backH = makeBox(0.38, 0.24, 0.09, hairM); backH.position.set(0, 0.20, -0.18); this.head.add(backH);
+      const backH = makeBox(0.40, 0.25, 0.09, hairM); backH.position.set(0, 0.21, -0.195); this.head.add(backH);
     } else if (base.hairStyle === 'bob') {
-      const cap = makeBox(0.40, 0.12, 0.40, hairM); cap.position.y = 0.32; this.head.add(cap);
-      const backH = makeBox(0.40, 0.32, 0.12, hairM); backH.position.set(0, 0.17, -0.17); this.head.add(backH);
+      const cap = makeBox(0.42, 0.12, 0.41, hairM); cap.position.set(0, 0.335, -0.01); this.head.add(cap);
+      const backH = makeBox(0.42, 0.33, 0.12, hairM); backH.position.set(0, 0.175, -0.19); this.head.add(backH);
       for (const s of [-1, 1]) {
-        const side = makeBox(0.07, 0.26, 0.26, hairM); side.position.set(s * 0.19, 0.18, -0.02); this.head.add(side);
+        const side = makeBox(0.07, 0.26, 0.25, hairM); side.position.set(s * 0.205, 0.18, -0.04); this.head.add(side);
       }
     } else if (base.hairStyle === 'swept') {
-      const cap = makeBox(0.39, 0.10, 0.39, hairM); cap.position.y = 0.33; this.head.add(cap);
-      const swoop = makeBox(0.34, 0.09, 0.18, hairM); swoop.position.set(0.05, 0.36, 0.12); swoop.rotation.z = -0.18; this.head.add(swoop);
+      const cap = makeBox(0.41, 0.10, 0.40, hairM); cap.position.set(0, 0.345, -0.01); this.head.add(cap);
+      const swoop = makeBox(0.35, 0.09, 0.18, hairM); swoop.position.set(0.05, 0.375, 0.125); swoop.rotation.z = -0.18; this.head.add(swoop);
     } else if (base.hairStyle === 'crown') {
       const goldM = MATERIALS.metal('#FACC15', 0.2, 0.9);
       const band = new THREE.Mesh(new THREE.CylinderGeometry(0.21, 0.20, 0.08, 6), goldM);
@@ -482,7 +492,14 @@ export class BlockCharacter {
       case 'sit':
         this.pose({
           torso: [-4, 0, 0], hipL: [86, 0, 4], hipR: [86, 0, 4], knL: 86, knR: 86,
-          shL: [18, 0, 8], shR: [18, 0, 8], elL: 45, elR: 45, hipY: 0.34,
+          shL: [18, 0, 8], shR: [18, 0, 8], elL: 45, elR: 45, hipY: 0.38,
+        });
+        break;
+      case 'tpose':
+        this.pose({
+          torso: [0, 0, 0], head: [0, 0, 0],
+          shL: [0, 0, 88], elL: 0, shR: [0, 0, 88], elR: 0,
+          hipL: [0, 0, 0], hipR: [0, 0, 0], knL: 0, knR: 0, hipY: 0.60,
         });
         break;
       case 'victory':

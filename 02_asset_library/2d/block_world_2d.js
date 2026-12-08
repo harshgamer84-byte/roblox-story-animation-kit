@@ -253,3 +253,24 @@ export function drawViralCaption2D(ctx, w, h, words = [], activeIdx = 0, popScal
   });
   ctx.restore();
 }
+
+/** Draw viral comic stickers on spoken accent words ("???", "!!!", "ZZZ", "1 HOUR LATER", "AURA: 97%") */
+export function drawComicSticker2D(ctx, text = '???', x = 540, y = 420, scale = 1, t = 0, bg = '#FFE03D', fg = '#111827') {
+  ctx.save();
+  const pop = scale * (1 + 0.08 * Math.sin(t * 14));
+  ctx.translate(x, y);
+  ctx.rotate(Math.sin(t * 7) * 0.06 - 0.08);
+  ctx.scale(pop, pop);
+  ctx.font = '900 44px Inter, "Arial Black", sans-serif';
+  const tw = ctx.measureText(text).width;
+  const padX = 24, bw = tw + padX * 2, bh = 66;
+  ctx.fillStyle = '#0B0D12';
+  ctx.beginPath(); ctx.roundRect(-bw / 2 + 6, -bh / 2 + 6, bw, bh, 14); ctx.fill();
+  ctx.fillStyle = bg;
+  ctx.strokeStyle = '#0B0D12'; ctx.lineWidth = 6;
+  ctx.beginPath(); ctx.roundRect(-bw / 2, -bh / 2, bw, bh, 14); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = fg; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.fillText(text, 0, 2);
+  ctx.restore();
+}
+

@@ -89,6 +89,24 @@ def silences(x, thr=0.012, min_len=0.06):
     return out
 
 
+def tighten_pauses(x, max_pause_s=0.14, keep_s=0.075):
+    """vo_tighten: compress internal dead-air pauses longer than max_pause_s (140 ms) down to keep_s (75 ms)."""
+    ps = silences(x, thr=0.015, min_len=max_pause_s)
+    if not ps:
+        return x
+    chunks, cursor = [], 0
+    keep_n = int(keep_s * SR)
+    for a, b in ps:
+        ia, ib = int(a * SR), int(b * SR)
+        if ia > cursor:
+            chunks.append(x[cursor:ia])
+        chunks.append(x[ia:min(ib, ia + keep_n)])
+        cursor = ib
+    if cursor < len(x):
+        chunks.append(x[cursor:])
+    return np.concatenate(chunks) if chunks else x
+
+
 def apply_character_dsp(audio_f64, pitch_semitones=0.0, eq_ffmpeg=''):
     """Apply legal pitch-shift & studio EQ/reverb chain via ffmpeg (falls back gracefully if unavailable)."""
     if (abs(pitch_semitones) < 0.05 and not eq_ffmpeg) or not shutil.which('ffmpeg'):
@@ -146,6 +164,7 @@ def main():
     ap.add_argument('--download', action='store_true')
     ap.add_argument('--voice')
     ap.add_argument('--speed', type=float)
+    ap.add_argument('--tighten', action='store_true', help='Compress internal speech pauses > 140ms down to 75ms (vo_tighten)')
     a = ap.parse_args()
     profiles = load_profiles()
 
@@ -176,7 +195,10 @@ def main():
         v_arg, lang, spd, pitch_st, eq = resolve_voice_style(k, speaker_id, profiles, default_voice, default_speed)
         raw = np.asarray(k.create(text, voice=v_arg, speed=spd, lang=lang)[0], dtype=np.float64)
         raw = apply_character_dsp(raw, pitch_st, eq)
-        return trim(raw)
+        raw = trim(raw)
+        if a.tighten or S.get('vo_tighten') or profiles.get(speaker_id, {}).get('vo_tighten'):
+            raw = tighten_pauses(raw, max_pause_s=0.14, keep_s=0.075)
+        return raw
 
     # Group contiguous lines by BOTH sentence boundary AND same speaker so character switches get clean acting!
     groups, cur = [], []

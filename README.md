@@ -40,9 +40,17 @@ roblox-story-animation-kit/
     └── benchmark_dashboard_96.html            # Interactive 96-Video Benchmark & Retention Heatmap Dashboard
 ```
 
-## Key Data-Driven Discoveries (96 Videos · 370.1M Views)
+## Key Data-Driven Discoveries (100 Videos · 389.5M Views + MIT Frame-by-Frame Study)
 1. **3-Minute Shorts Mini-Movie Format**: User 36 Shorts median = **170s** (141–180s); Top 30 Niche Shorts median = **164s** (121–179s).
 2. **60 FPS Dominance**: **90.0%** of Top 30 Niche Shorts (27/30), **80.6%** of User 36 Shorts (29/36), and **63.3%** of Top 30 Longform (19/30) render at **60 FPS**.
 3. **4K Bitrate Unlock**: **40.9%** of all 66 Shorts (27/66) upload at `2160×3840` to force YouTube's high-bitrate AV1/VP9 codec tier.
 4. **Longform 108-Second Chapter Cadence**: Across **243 real chapters** in 22 top Longform videos, median chapter duration is **108.0s** (mean 118.6s), with post-hook rewatch peaking at **45.5%** into the video (median intensity `0.984`).
 5. **Shorts Twist Rewatch Surge**: Real YouTube heatmaps show a **2.1× replay jump** in the final `85–100%` twist/loop segment on User 36 Shorts.
+
+## v3 Studio Upgrades (Merged MIT `laSenu/roblox-in-this-town` + Cinema Directing)
+- **3-Tier Render Routing:** Tier 1A **Blender 4.x (`bpy`)** script (`02_asset_library/blender/render_block_world_blender.py` + Poly Haven HDRI/Nishita Sun + CMU/Mixamo BVH), Tier 1B **Roblox Studio MCP** (`laSenu/roblox-in-this-town`), Tier 2 **Three.js/HTML `block-world`**.
+- **Viral Camera & Hook Grammar:** `CAMERA_RIGS.frame0Hook()` (centered front-3/4 hero by 1.5s — 11/12 viral hits vs 0/5 flops), `playerCamera()` (`FOV 58–68°`, 2+ people in 25–60% of shots, 49–83% same-place continuity), `vertigoDollyZoom()` (`34°→62°` focal-compensated), and `whipPunchZoom()` (`easeOutExpo` + micro shake).
+- **Zero-Clip Rigs & Comic Stickers:** Dedicated neck cylinder, open-front hair shell, `polygonOffset` face decals, `tpose` freeze animation, and `drawComicSticker2D()` (`???`, `!!!`, `AURA: 100%`).
+- **Audio Precision:** `voice.py --tighten` (`vo_tighten` trims pauses `>140ms`), 10th profile `narrator_viral_lively` (210–255 WPM, F0 ~190 Hz), and hard `0 dB` `dead_silence` twist cutouts in `mix.py`.
+- **11-Tab Excel Workbook:** Expanded to **100 videos (389.5M views)** + Tab `11_MIT_Frame_Benchmarks`, plus radial optical-flow zoom divergence in `analyze_videos.py`.
+

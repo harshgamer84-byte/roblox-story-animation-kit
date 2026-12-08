@@ -353,7 +353,7 @@ def analyze_video_cv(mp4_path, vid, duration_meta, save_sheet=False, title_text=
     frame_diffs = []
     luma_list, sat_list, contrast_list, colorfulness_list, warm_list = [], [], [], [], []
     shadow_list, highlight_list, edge_list, center_ratio_list = [], [], [], []
-    motion_list = []
+    motion_list, pan_list, zoom_list = [], [], []
     cap_band_scores = {'top': [], 'middle': [], 'lower_third': [], 'bottom': []}
     color_samples = []
     sheet_frames = []
@@ -391,11 +391,17 @@ def analyze_video_cv(mp4_path, vid, duration_meta, save_sheet=False, title_text=
                 hist_diffs.append((ts, float(bhatt), float(1.0 - corr), fdiff))
                 frame_diffs.append(fdiff)
 
-                # Optical flow magnitude (every 2nd sample for speed)
+                # Optical flow magnitude + pan speed + radial zoom/dolly divergence
                 if sampled % 2 == 0:
                     flow = cv2.calcOpticalFlowFarneback(prev_gray, gray, None, 0.5, 2, 9, 2, 5, 1.1, 0)
-                    mag = np.sqrt(flow[..., 0] ** 2 + flow[..., 1] ** 2)
+                    fx, fy = flow[..., 0], flow[..., 1]
+                    mag = np.sqrt(fx ** 2 + fy ** 2)
                     motion_list.append(float(np.mean(mag)))
+                    pan_list.append(math.hypot(float(np.median(fx)), float(np.median(fy))))
+                    yy, xx = np.mgrid[0:sh, 0:sw]
+                    dx = (xx - sw / 2.0) / max(1.0, sw / 2.0)
+                    dy = (yy - sh / 2.0) / max(1.0, sh / 2.0)
+                    zoom_list.append(abs(float(np.mean(fx * dx + fy * dy))))
 
             prev_hist = hist
             prev_gray = gray
@@ -538,6 +544,9 @@ def analyze_video_cv(mp4_path, vid, duration_meta, save_sheet=False, title_text=
         'lighting_mood': mood,
         'motion_mag_mean': round(mean_motion, 3),
         'motion_mag_p90': round(float(np.percentile(motion_list, 90)), 3) if motion_list else 0.0,
+        'camera_pan_flow': round(float(np.mean(pan_list)), 3) if pan_list else 0.0,
+        'camera_zoom_flow': round(float(np.mean(zoom_list)), 3) if zoom_list else 0.0,
+        'static_shot_ratio_pct': round(float(np.mean(np.array(pan_list) < 0.35) * 100), 1) if pan_list else 0.0,
         'active_camera_pct': active_motion_pct,
         'edge_density_pct': round(float(np.mean(edge_list) * 100), 2),
         'center_saliency_ratio': round(float(np.mean(center_ratio_list)), 2),

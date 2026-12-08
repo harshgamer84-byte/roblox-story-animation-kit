@@ -2,9 +2,9 @@
  "duration": 15.6,
  "cues": [
   {
-   "t": 0.1,
+   "t": 0.05,
    "type": "whoosh",
-   "gain": 0.9
+   "gain": 0.85
   },
   {
    "t": 2.85,
@@ -18,16 +18,22 @@
   },
   {
    "t": 8.05,
-   "type": "power_up",
-   "gain": 1
+   "type": "tension_riser",
+   "dur": 1.9,
+   "gain": 0.9
   },
   {
    "t": 10.15,
-   "type": "sword_slash",
-   "gain": 1.1
+   "type": "dead_silence",
+   "dur": 1.4
   },
   {
-   "t": 10.700000000000001,
+   "t": 11.6,
+   "type": "sword_slash",
+   "gain": 1.15
+  },
+  {
+   "t": 11.8,
    "type": "vine_boom",
    "gain": 1.15
   },

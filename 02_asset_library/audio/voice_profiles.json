@@ -6,9 +6,22 @@
     "longform_lufs": -14.0,
     "true_peak_db": -1.0,
     "sample_rate_hz": 48000,
-    "bgm_duck_db": -7.5
+    "bgm_duck_db": -12.0,
+    "vo_tighten_max_pause_ms": 140
   },
   "profiles": {
+    "narrator_viral_lively": {
+      "label": "MIT-Calibrated Viral Lively Narrator (210-255 WPM / F0 ~190Hz)",
+      "kokoro_blend": { "am_puck": 0.60, "am_michael": 0.40 },
+      "fallback_voice": "am_puck",
+      "lang": "en-us",
+      "speed": 1.22,
+      "pitch_semitones": 2.4,
+      "target_wpm": [210, 255],
+      "gap_s": 0.09,
+      "vo_tighten": true,
+      "eq_ffmpeg": "highpass=f=95,equalizer=f=3000:width_type=q:width=1.2:g=3.2,acompressor=threshold=-17dB:ratio=3.2:attack=4:release=50"
+    },
     "narrator_fast": {
       "label": "Viral Shorts Story Narrator (Main)",
       "kokoro_blend": { "am_michael": 0.70, "am_puck": 0.30 },

@@ -26,6 +26,9 @@ you do" → **Stick Story** · a historical event, "how X happened" → **Paper 
 Each style = `styles/<style>/style-sheet.png` (the look in one image, drawn by the style's own code) + `STYLE.md` (the rules + the engine manual) +
 `example/` (a complete project that renders as-is). **Read the style's STYLE.md in full before planning.**
 
+
+> **v3 Studio Upgrades:** Supports 3-Tier rendering (Tier 1A Blender 4.x `render_block_world_blender.py`, Tier 1B Roblox Studio MCP via MIT `laSenu/roblox-in-this-town`, Tier 2 WebGL `block-world`), `voice.py --tighten` (`vo_tighten` >140ms pause trim + 10 calibrated multi-voice profiles), hard `0 dB` `dead_silence` twist drops in `mix.py`, Frame-0 front-3/4 hero hooks, Player Camera (`FOV 58-68°`), focal-compensated Vertigo dolly-zoom, and zero-clip rigs.
+
 ## 0. First use on a computer
 `bash SKILL/scripts/setup.sh` until it prints **All set** (checks Node 22+, ffmpeg, Chrome; builds `~/.faceless-shorts/venv`;
 downloads the Kokoro voice ~340 MB and Whisper small.en ~0.5 GB). Install anything missing the free, official way, and ask

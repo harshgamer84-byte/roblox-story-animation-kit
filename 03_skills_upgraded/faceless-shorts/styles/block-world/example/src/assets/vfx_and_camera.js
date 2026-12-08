@@ -221,4 +221,68 @@ export const CAMERA_RIGS = {
     cam.fov = baseFov + (punchFov - baseFov) * env;
     cam.updateProjectionMatrix();
   },
+
+  /**
+   * Frame-0 Character Hook (11/12 viral hits vs 0/5 flops):
+   * Starts centered front-3/4 on hero (never back of head), then pulls back to reveal lived-in town & landmark.
+   */
+  frame0Hook(cam, heroPos = [0, 1.05, 3.0], u = 0) {
+    const k = u * u * (3 - 2 * u);
+    cam.fov = 46 + k * 12; // 46° hero -> 58° wide town reveal
+    cam.updateProjectionMatrix();
+    cam.position.set(
+      heroPos[0] + 0.55 + k * 1.6,
+      heroPos[1] + 0.35 + k * 1.45,
+      heroPos[2] + 2.6 + k * 4.4
+    );
+    cam.lookAt(heroPos[0] - k * 0.4, heroPos[1] + 0.2 + k * 0.8, heroPos[2] - k * 4.0);
+  },
+
+  /**
+   * Viral Player-Camera Base (measured MIT benchmark: FOV 58-68°, height 2.2-3.6m looking down 15-28°, 2+ people in frame).
+   * Glides continuously from station A to station B within the same lived-in place.
+   */
+  playerCamera(cam, fromTarget, toTarget, u, { fov = 62, dist = 4.2, height = 2.6, sideOffset = 1.4 } = {}) {
+    const k = u * u * (3 - 2 * u);
+    const tx = fromTarget[0] + (toTarget[0] - fromTarget[0]) * k;
+    const ty = fromTarget[1] + (toTarget[1] - fromTarget[1]) * k;
+    const tz = fromTarget[2] + (toTarget[2] - fromTarget[2]) * k;
+    cam.fov = fov;
+    cam.updateProjectionMatrix();
+    cam.position.set(tx + sideOffset, ty + height, tz + dist);
+    cam.lookAt(tx, ty + 0.85, tz);
+  },
+
+  /**
+   * True Focal-Distance-Compensated Vertigo Dolly-Zoom (34° -> 62° while moving closer so subject height stays locked!).
+   * Warps background clock tower / street dramatically on dread or time-reset twists.
+   */
+  vertigoDollyZoom(cam, subjectPos, u, { startFov = 34, endFov = 62, startDist = 4.8, heightOffset = 0.25 } = {}) {
+    const k = u * u * (3 - 2 * u);
+    const fov = startFov + (endFov - startFov) * k;
+    const halfStart = Math.tan(THREE.MathUtils.degToRad(startFov * 0.5));
+    const halfCur = Math.tan(THREE.MathUtils.degToRad(fov * 0.5));
+    const dist = startDist * (halfStart / Math.max(0.05, halfCur));
+    cam.fov = fov;
+    cam.updateProjectionMatrix();
+    cam.position.set(subjectPos[0], subjectPos[1] + heightOffset, subjectPos[2] + dist);
+    cam.lookAt(subjectPos[0], subjectPos[1], subjectPos[2]);
+  },
+
+  /**
+   * Comedy Whip-Zoom (easeOutExpo 46° -> 27° over 0.28s + decaying micro impact shake).
+   */
+  whipPunchZoom(cam, basePos, lookAt, u, { startFov = 46, endFov = 27, shakeAmp = 0.05 } = {}) {
+    const c = Math.max(0, Math.min(1, u));
+    const expo = c === 1 ? 1 : 1 - Math.pow(2, -10 * c);
+    cam.fov = startFov + (endFov - startFov) * expo;
+    cam.updateProjectionMatrix();
+    const decay = Math.exp(-c * 8) * shakeAmp;
+    cam.position.set(
+      basePos[0] + Math.sin(c * 90) * decay,
+      basePos[1] + Math.cos(c * 75) * decay,
+      basePos[2]
+    );
+    cam.lookAt(...lookAt);
+  },
 };

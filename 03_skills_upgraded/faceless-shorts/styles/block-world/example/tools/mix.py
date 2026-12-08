@@ -49,7 +49,21 @@ if mus and mus != 'none':
         lev = np.abs(voice.mean(1))
         lev = signal.lfilter([1 - 0.9994], [1, -0.9994], lev)
         lev /= np.max(lev) + 1e-9
-        m_st *= (1.0 - 0.58 * np.clip(lev * 3.2, 0, 1))[:, None]
+        m_st *= (1.0 - 0.65 * np.clip(lev * 3.4, 0, 1))[:, None]
+    # Hard 0 dB Dead-Silence Twist / T-Pose Drops (from script.json "silence": [[s, e]] or cues type=="dead_silence")
+    sil_windows = list(script.get('silence') or [])
+    for c in cj.get('cues', []):
+        if c.get('type') == 'dead_silence':
+            sil_windows.append([float(c['t']), float(c['t']) + float(c.get('dur', 1.5))])
+    fade_n = int(0.015 * SR)
+    for s0, s1 in sil_windows:
+        i0, i1 = max(0, int(s0 * SR)), min(N, int(s1 * SR))
+        if i1 > i0:
+            m_st[i0:i1] = 0.0
+            if i0 >= fade_n:
+                m_st[i0 - fade_n:i0] *= np.linspace(1, 0, fade_n)[:, None]
+            if i1 + fade_n <= N:
+                m_st[i1:i1 + fade_n] *= np.linspace(0, 1, fade_n)[:, None]
     mix += m_st
 
 # 40+ SFX Cues
