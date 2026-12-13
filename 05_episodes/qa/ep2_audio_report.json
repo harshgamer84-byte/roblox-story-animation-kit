@@ -1,0 +1,296 @@
+{
+ "episode": "ep2",
+ "duration_s": 72.0,
+ "lufs_integrated": -14.0,
+ "true_peak_dbtp": -2.98,
+ "lines": [
+  {
+   "key": "e2_01",
+   "speaker": "narrator",
+   "text": "In this town, crying without a permit is a felony.",
+   "at": 0.05,
+   "dur": 2.309,
+   "end": 2.359,
+   "kokoro_speed": 1.163,
+   "tempo": 1.059
+  },
+  {
+   "key": "e2_02",
+   "speaker": "narrator",
+   "text": "Every tear goes straight into the neighborhood tax bucket.",
+   "at": 2.45,
+   "dur": 2.557,
+   "end": 5.007,
+   "kokoro_speed": 1.06,
+   "tempo": 1.0
+  },
+  {
+   "key": "e2_03",
+   "speaker": "pigeon",
+   "text": "Form 4-B verified, citizen. Proceed with your sadness!",
+   "at": 5.45,
+   "dur": 2.674,
+   "end": 8.124,
+   "kokoro_speed": 1.222,
+   "tempo": 1.0
+  },
+  {
+   "key": "e2_04",
+   "speaker": "narrator",
+   "text": "Happiness requires a license. Nostalgia costs twelve dollars an hour.",
+   "at": 8.25,
+   "dur": 2.465,
+   "end": 10.715,
+   "kokoro_speed": 1.355,
+   "tempo": 1.0
+  },
+  {
+   "key": "e2_05",
+   "speaker": "narrator",
+   "text": "After losing his soup at noon, Arthur kept his face legally neutral.",
+   "at": 11.25,
+   "dur": 2.254,
+   "end": 13.504,
+   "kokoro_speed": 1.491,
+   "tempo": 1.0
+  },
+  {
+   "key": "e2_06",
+   "speaker": "arthur",
+   "text": "Zero feelings. Just buying bread.",
+   "at": 13.85,
+   "dur": 1.966,
+   "end": 15.816,
+   "kokoro_speed": 1.03,
+   "tempo": 1.0
+  },
+  {
+   "key": "e2_07",
+   "speaker": "narrator",
+   "text": "Everything was going fine at Bloxy Mart.",
+   "at": 16.55,
+   "dur": 2.199,
+   "end": 18.749,
+   "kokoro_speed": 1.06,
+   "tempo": 1.0
+  },
+  {
+   "key": "e2_08",
+   "speaker": "printer",
+   "text": "One damp loaf. That'll be three minutes of mild eye contact.",
+   "at": 19.45,
+   "dur": 2.415,
+   "end": 21.865,
+   "kokoro_speed": 1.355,
+   "tempo": 1.0
+  },
+  {
+   "key": "e2_09",
+   "speaker": "narrator",
+   "text": "Then Arthur made one fatal mistake.",
+   "at": 22.25,
+   "dur": 1.943,
+   "end": 24.193,
+   "kokoro_speed": 1.06,
+   "tempo": 1.0
+  },
+  {
+   "key": "e2_10",
+   "speaker": "arthur",
+   "text": "Achoo! Oh\u2014bless me.",
+   "at": 24.85,
+   "dur": 1.077,
+   "end": 25.927,
+   "kokoro_speed": 1.03,
+   "tempo": 1.0
+  },
+  {
+   "key": "e2_11",
+   "speaker": "narrator",
+   "text": "Self-blessing violates probation as unlicensed optimism.",
+   "at": 27.05,
+   "dur": 2.065,
+   "end": 29.115,
+   "kokoro_speed": 1.509,
+   "tempo": 1.0
+  },
+  {
+   "key": "e2_12",
+   "speaker": "printer",
+   "text": "Code Yellow! We have a cheerful citizen on Aisle Four!",
+   "at": 29.65,
+   "dur": 2.702,
+   "end": 32.352,
+   "kokoro_speed": 1.12,
+   "tempo": 1.0
+  },
+  {
+   "key": "e2_13",
+   "speaker": "narrator",
+   "text": "In this town, the vibe police don't use sirens or handcuffs.",
+   "at": 32.55,
+   "dur": 2.734,
+   "end": 35.284,
+   "kokoro_speed": 1.255,
+   "tempo": 1.0
+  },
+  {
+   "key": "e2_14",
+   "speaker": "narrator",
+   "text": "They send two goldfish in rolling office chairs to repossess your mood.",
+   "at": 35.45,
+   "dur": 2.876,
+   "end": 38.326,
+   "kokoro_speed": 1.301,
+   "tempo": 1.043
+  },
+  {
+   "key": "e2_15",
+   "speaker": "arthur",
+   "text": "I only smiled for half a second!",
+   "at": 38.45,
+   "dur": 1.672,
+   "end": 40.122,
+   "kokoro_speed": 1.03,
+   "tempo": 1.0
+  },
+  {
+   "key": "e2_16",
+   "speaker": "narrator",
+   "text": "Within ten seconds, emergency court was in session under the cheddar.",
+   "at": 41.25,
+   "dur": 2.863,
+   "end": 44.113,
+   "kokoro_speed": 1.272,
+   "tempo": 1.0
+  },
+  {
+   "key": "e2_17",
+   "speaker": "judge",
+   "text": "Guilty of unauthorized cheer! Five seconds of mandatory mild disappointment.",
+   "at": 44.25,
+   "dur": 2.688,
+   "end": 46.938,
+   "kokoro_speed": 1.55,
+   "tempo": 1.076
+  },
+  {
+   "key": "e2_18",
+   "speaker": "narrator",
+   "text": "Instantly, his coffee turned lukewarm and his left shoelace untied itself.",
+   "at": 47.05,
+   "dur": 2.393,
+   "end": 49.443,
+   "kokoro_speed": 1.55,
+   "tempo": 1.0
+  },
+  {
+   "key": "e2_19",
+   "speaker": "arthur",
+   "text": "Oh, come on. I just double-knotted that.",
+   "at": 49.65,
+   "dur": 1.952,
+   "end": 51.602,
+   "kokoro_speed": 1.03,
+   "tempo": 1.0
+  },
+  {
+   "key": "e2_20",
+   "speaker": "narrator",
+   "text": "Wait\u2014mild annoyance is actually a tax-deductible emotion.",
+   "at": 52.05,
+   "dur": 3.07,
+   "end": 55.12,
+   "kokoro_speed": 1.165,
+   "tempo": 1.0
+  },
+  {
+   "key": "e2_21",
+   "speaker": "narrator",
+   "text": "His annoyance was so pure, the mayor owed him a four-hundred-percent vibe refund.",
+   "at": 55.25,
+   "dur": 2.733,
+   "end": 57.983,
+   "kokoro_speed": 1.55,
+   "tempo": 1.0
+  },
+  {
+   "key": "e2_22",
+   "speaker": "mayor",
+   "text": "Aura four hundred ninety-seven percent. Soup debt cleared. Carry on.",
+   "at": 58.25,
+   "dur": 2.566,
+   "end": 60.816,
+   "kokoro_speed": 1.472,
+   "tempo": 1.0
+  },
+  {
+   "key": "e2_23",
+   "speaker": "arthur",
+   "text": "Appreciate it. Don't forget my receipt.",
+   "at": 63.05,
+   "dur": 1.478,
+   "end": 64.528,
+   "kokoro_speed": 1.271,
+   "tempo": 1.0
+  },
+  {
+   "key": "e2_24",
+   "speaker": "narrator",
+   "text": "Arthur took one sip of his refunded coffee and felt proud of himself.",
+   "at": 64.65,
+   "dur": 3.075,
+   "end": 67.725,
+   "kokoro_speed": 1.219,
+   "tempo": 1.021
+  },
+  {
+   "key": "e2_25",
+   "speaker": "narrator",
+   "text": "Which\u2014unfortunately\u2014counts as pride.",
+   "at": 67.85,
+   "dur": 2.029,
+   "end": 69.879,
+   "kokoro_speed": 1.06,
+   "tempo": 1.0
+  },
+  {
+   "key": "e2_26",
+   "speaker": "printer",
+   "text": "Freeze! Unlicensed pride!",
+   "at": 70.25,
+   "dur": 1.436,
+   "end": 71.686,
+   "kokoro_speed": 1.12,
+   "tempo": 1.0
+  }
+ ],
+ "report": [
+  "e2_01  narrator  at=  0.05 dur= 2.31s slot= 2.34s kspd=1.16 atempo=1.06   260 WPM",
+  "e2_02  narrator  at=  2.45 dur= 2.56s slot= 2.93s kspd=1.06 atempo=1.00   211 WPM",
+  "e2_03  pigeon    at=  5.45 dur= 2.67s slot= 2.73s kspd=1.22 atempo=1.00   180 WPM",
+  "e2_04  narrator  at=  8.25 dur= 2.47s slot= 2.93s kspd=1.35 atempo=1.00   243 WPM",
+  "e2_05  narrator  at= 11.25 dur= 2.25s slot= 2.53s kspd=1.49 atempo=1.00   319 WPM",
+  "e2_06  arthur    at= 13.85 dur= 1.97s slot= 2.58s kspd=1.03 atempo=1.00   153 WPM",
+  "e2_07  narrator  at= 16.55 dur= 2.20s slot= 2.83s kspd=1.06 atempo=1.00   191 WPM",
+  "e2_08  printer   at= 19.45 dur= 2.41s slot= 2.73s kspd=1.35 atempo=1.00   273 WPM",
+  "e2_09  narrator  at= 22.25 dur= 1.94s slot= 2.53s kspd=1.06 atempo=1.00   185 WPM",
+  "e2_10  arthur    at= 24.85 dur= 1.08s slot= 2.13s kspd=1.03 atempo=1.00   167 WPM",
+  "e2_11  narrator  at= 27.05 dur= 2.07s slot= 2.53s kspd=1.51 atempo=1.00   174 WPM",
+  "e2_12  printer   at= 29.65 dur= 2.70s slot= 2.83s kspd=1.12 atempo=1.00   222 WPM",
+  "e2_13  narrator  at= 32.55 dur= 2.73s slot= 2.83s kspd=1.26 atempo=1.00   241 WPM",
+  "e2_14  narrator  at= 35.45 dur= 2.88s slot= 2.93s kspd=1.30 atempo=1.04   250 WPM",
+  "e2_15  arthur    at= 38.45 dur= 1.67s slot= 2.73s kspd=1.03 atempo=1.00   251 WPM",
+  "e2_16  narrator  at= 41.25 dur= 2.86s slot= 2.93s kspd=1.27 atempo=1.00   231 WPM",
+  "e2_17  judge     at= 44.25 dur= 2.69s slot= 2.73s kspd=1.55 atempo=1.08   223 WPM",
+  "e2_18  narrator  at= 47.05 dur= 2.39s slot= 2.53s kspd=1.55 atempo=1.00   276 WPM",
+  "e2_19  arthur    at= 49.65 dur= 1.95s slot= 2.33s kspd=1.03 atempo=1.00   215 WPM",
+  "e2_20  narrator  at= 52.05 dur= 3.07s slot= 3.13s kspd=1.17 atempo=1.00   137 WPM",
+  "e2_21  narrator  at= 55.25 dur= 2.73s slot= 2.93s kspd=1.55 atempo=1.00   285 WPM",
+  "e2_22  mayor     at= 58.25 dur= 2.57s slot= 2.73s kspd=1.47 atempo=1.00   234 WPM",
+  "e2_23  arthur    at= 63.05 dur= 1.48s slot= 1.54s kspd=1.27 atempo=1.00   244 WPM",
+  "e2_24  narrator  at= 64.65 dur= 3.08s slot= 3.13s kspd=1.22 atempo=1.02   254 WPM",
+  "e2_25  narrator  at= 67.85 dur= 2.03s slot= 2.33s kspd=1.06 atempo=1.00    89 WPM",
+  "e2_26  printer   at= 70.25 dur= 1.44s slot= 1.69s kspd=1.12 atempo=1.00   125 WPM"
+ ]
+}

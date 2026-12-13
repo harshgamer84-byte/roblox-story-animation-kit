@@ -35,9 +35,17 @@ roblox-story-animation-kit/
 │   ├── block-world-assets/                    # NEW standalone reusable asset-library skill
 │   ├── ai-video-editor/                       # Upgraded with 2026 viral retention guide & 108s chapter act resets
 │   └── stream-clips/                          # Upgraded with 180s extended Shorts mode, story-arc hooks & safe-zone cap_y=0.68
-└── 04_interactive_demos/
-    ├── block_world_studio.html                # Interactive 2D/2.5D Asset Explorer & Story Stage with live WebAudio SFX
-    └── benchmark_dashboard_96.html            # Interactive 96-Video Benchmark & Retention Heatmap Dashboard
+├── 04_interactive_demos/
+│   ├── block_world_studio.html                # Interactive 2D/2.5D Asset Explorer & Story Stage with live WebAudio SFX
+│   └── benchmark_dashboard_96.html            # Interactive 96-Video Benchmark & Retention Heatmap Dashboard
+└── 05_episodes/                               # v3.2 Ep 1 & Ep 2 Blender + Kokoro + Seamless Transition Pipeline & QA
+    ├── apply_v32_upgrades.py                  # Framing, pink-flyer bridge & vm540 render patcher
+    ├── ep1_gravity_optional_v3_2.py           # Ep 1 ("Gravity Is Optional", 42s, 16 shots) Blender 4.x script
+    ├── ep2_feelings_permit_v3_2.py            # Ep 2 ("Feelings Need a Permit", 72s, 26 shots) Blender 4.x script
+    ├── ep_audio_master.py                     # Multi-voice Kokoro-82M + SFX/BGM + -14 LUFS + ASS captions/stickers muxer
+    ├── make_seamless_ep1_ep2.py               # 0.40s pink-flyer wipe + audio crossfade seamless stitcher
+    ├── qa/                                    # Final contact sheets, transition strip & JSON audio reports
+    └── README.md                              # Honest measured specs, commands & Google Drive MP4 links
 ```
 
 ## Key Data-Driven Discoveries (100 Videos · 389.5M Views + MIT Frame-by-Frame Study)

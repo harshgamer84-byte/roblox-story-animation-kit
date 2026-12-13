@@ -1,0 +1,153 @@
+{
+ "episode": "ep1",
+ "duration_s": 42.0,
+ "lufs_integrated": -13.99,
+ "true_peak_dbtp": -3.29,
+ "lines": [
+  {
+   "key": "l01",
+   "speaker": "narrator",
+   "text": "In this town, breaking physics is legal. Just don't break traffic law.",
+   "at": 0.05,
+   "dur": 2.244,
+   "end": 2.293,
+   "kokoro_speed": 1.55,
+   "tempo": 1.0
+  },
+  {
+   "key": "l01b",
+   "speaker": "narrator",
+   "text": "The morning commute is peaceful. Everybody minds their business.",
+   "at": 2.45,
+   "dur": 1.945,
+   "end": 4.395,
+   "kokoro_speed": 1.401,
+   "tempo": 1.0
+  },
+  {
+   "key": "l02",
+   "speaker": "arthur",
+   "text": "Morning, neighborhood.",
+   "at": 4.85,
+   "dur": 0.93,
+   "end": 5.78,
+   "kokoro_speed": 1.03,
+   "tempo": 1.0
+  },
+  {
+   "key": "l03",
+   "speaker": "narrator",
+   "text": "Especially when the crosswalk tells you to obey the cheddar. Pedestrians always have the right of way.",
+   "at": 6.85,
+   "dur": 4.774,
+   "end": 11.624,
+   "kokoro_speed": 1.06,
+   "tempo": 1.0
+  },
+  {
+   "key": "l04",
+   "speaker": "pigeon",
+   "text": "Halt, citizen. Obey the cheddar!",
+   "at": 11.75,
+   "dur": 1.463,
+   "end": 13.213,
+   "kokoro_speed": 1.14,
+   "tempo": 1.0
+  },
+  {
+   "key": "l05",
+   "speaker": "narrator",
+   "text": "Forget your keys? Don't take the stairs. Just disagree with gravity until the door respects your confidence.",
+   "at": 13.55,
+   "dur": 5.093,
+   "end": 18.643,
+   "kokoro_speed": 1.06,
+   "tempo": 1.0
+  },
+  {
+   "key": "l06",
+   "speaker": "arthur",
+   "text": "Gravity is merely a polite suggestion.",
+   "at": 18.85,
+   "dur": 1.845,
+   "end": 20.695,
+   "kokoro_speed": 1.124,
+   "tempo": 1.034
+  },
+  {
+   "key": "l07",
+   "speaker": "narrator",
+   "text": "At noon, the mayor audits your aura. Three percent off, and your soup floats away out of embarrassment.",
+   "at": 20.85,
+   "dur": 4.708,
+   "end": 25.558,
+   "kokoro_speed": 1.06,
+   "tempo": 1.0
+  },
+  {
+   "key": "l08",
+   "speaker": "mayor",
+   "text": "Aura ninety-seven percent. Soup revoked. Emotion probation active.",
+   "at": 25.95,
+   "dur": 2.006,
+   "end": 27.956,
+   "kokoro_speed": 1.55,
+   "tempo": 1.308
+  },
+  {
+   "key": "l09",
+   "speaker": "gus",
+   "text": "Watch your head, fresh wax up here!",
+   "at": 28.05,
+   "dur": 1.853,
+   "end": 29.903,
+   "kokoro_speed": 1.1,
+   "tempo": 1.0
+  },
+  {
+   "key": "l10",
+   "speaker": "narrator",
+   "text": "Nobody asks why sidewalks breathe, or why time resets every Tuesday at 4:12 PM.",
+   "at": 30.25,
+   "dur": 4.55,
+   "end": 34.8,
+   "kokoro_speed": 1.171,
+   "tempo": 1.03
+  },
+  {
+   "key": "l11",
+   "speaker": "arthur",
+   "text": "Happy Tuesday. Guess I'm buying bread.",
+   "at": 35.1,
+   "dur": 1.662,
+   "end": 36.762,
+   "kokoro_speed": 1.15,
+   "tempo": 1.05
+  },
+  {
+   "key": "l12",
+   "speaker": "narrator",
+   "text": "Honestly, it's a great place to live. Just don't smile near the mailboxes.",
+   "at": 36.85,
+   "dur": 3.583,
+   "end": 40.433,
+   "kokoro_speed": 1.06,
+   "tempo": 1.0
+  }
+ ],
+ "report": [
+  "l01    narrator  at=  0.05 dur= 2.24s slot= 2.34s kspd=1.55 atempo=1.00   321 WPM",
+  "l01b   narrator  at=  2.45 dur= 1.95s slot= 2.33s kspd=1.40 atempo=1.00   278 WPM",
+  "l02    arthur    at=  4.85 dur= 0.93s slot= 1.88s kspd=1.03 atempo=1.00   129 WPM",
+  "l03    narrator  at=  6.85 dur= 4.77s slot= 4.78s kspd=1.06 atempo=1.00   214 WPM",
+  "l04    pigeon    at= 11.75 dur= 1.46s slot= 1.73s kspd=1.14 atempo=1.00   205 WPM",
+  "l05    narrator  at= 13.55 dur= 5.09s slot= 5.18s kspd=1.06 atempo=1.00   200 WPM",
+  "l06    arthur    at= 18.85 dur= 1.85s slot= 1.88s kspd=1.12 atempo=1.03   195 WPM",
+  "l07    narrator  at= 20.85 dur= 4.71s slot= 4.98s kspd=1.06 atempo=1.00   229 WPM",
+  "l08    mayor     at= 25.95 dur= 2.01s slot= 2.04s kspd=1.55 atempo=1.31   239 WPM",
+  "l09    gus       at= 28.05 dur= 1.85s slot= 2.08s kspd=1.10 atempo=1.00   227 WPM",
+  "l10    narrator  at= 30.25 dur= 4.55s slot= 4.63s kspd=1.17 atempo=1.03   185 WPM",
+  "l11    arthur    at= 35.10 dur= 1.66s slot= 1.68s kspd=1.15 atempo=1.05   217 WPM",
+  "l12    narrator  at= 36.85 dur= 3.58s slot= 4.98s kspd=1.06 atempo=1.00   218 WPM"
+ ]
+}
