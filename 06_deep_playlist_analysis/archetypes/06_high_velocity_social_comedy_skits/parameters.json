@@ -1,0 +1,168 @@
+{
+  "archetype_slug": "06_high_velocity_social_comedy_skits",
+  "title": "Archetype 06 \u2014 High-Velocity Social, School & Comedy POV Skits",
+  "playlist_video_count": 24,
+  "unique_channels": 20,
+  "expanded_channel_videos_count": 175,
+  "total_playlist_views": 90170026,
+  "total_expanded_views": 525863,
+  "share_60fps_pct": 87.5,
+  "share_4k_pct": 4.2,
+  "share_emoji_title_pct": 66.7,
+  "share_en_subs_pct": 95.8,
+  "duration_s": {
+    "n": 24,
+    "min": 44.0,
+    "p25": 106.5,
+    "median": 137.5,
+    "p75": 147.0,
+    "max": 176.0,
+    "mean": 124.375
+  },
+  "view_count": {
+    "n": 24,
+    "min": 10098,
+    "p25": 1172379.75,
+    "median": 3066437.5,
+    "p75": 4265061.5,
+    "max": 21462831,
+    "mean": 3757084.417
+  },
+  "expanded_view_count": {
+    "n": 10,
+    "min": 53,
+    "p25": 98.0,
+    "median": 472.0,
+    "p75": 53650.0,
+    "max": 335000,
+    "mean": 52586.3
+  },
+  "like_rate_pct": {
+    "n": 24,
+    "min": 1.376,
+    "p25": 2.228,
+    "median": 2.595,
+    "p75": 3.169,
+    "max": 3.986,
+    "mean": 2.729
+  },
+  "comment_rate_pct": {
+    "n": 24,
+    "min": 0.011,
+    "p25": 0.018,
+    "median": 0.036,
+    "p75": 0.1,
+    "max": 0.628,
+    "mean": 0.085
+  },
+  "fps": {
+    "n": 24,
+    "min": 30.0,
+    "p25": 60.0,
+    "median": 60.0,
+    "p75": 60.0,
+    "max": 60.0,
+    "mean": 56.25
+  },
+  "max_tbr_kbps": {
+    "n": 24,
+    "min": 2566.2,
+    "p25": 5538.45,
+    "median": 6210.9,
+    "p75": 6237.25,
+    "max": 18716.6,
+    "mean": 6872.867
+  },
+  "title_word_count": {
+    "n": 24,
+    "min": 2,
+    "p25": 3.0,
+    "median": 4.0,
+    "p75": 6.25,
+    "max": 14,
+    "mean": 4.958
+  },
+  "heatmap_hook_0_10": {
+    "n": 14,
+    "min": 0.204,
+    "p25": 0.231,
+    "median": 0.245,
+    "p75": 0.383,
+    "max": 0.618,
+    "mean": 0.306
+  },
+  "heatmap_mid_peak_pos": {
+    "n": 14,
+    "min": 0.15,
+    "p25": 0.15,
+    "median": 0.15,
+    "p75": 0.15,
+    "max": 0.39,
+    "mean": 0.178
+  },
+  "heatmap_mid_peak_val": {
+    "n": 14,
+    "min": 0.015,
+    "p25": 0.029,
+    "median": 0.04,
+    "p75": 0.085,
+    "max": 0.243,
+    "mean": 0.073
+  },
+  "heatmap_end_15": {
+    "n": 14,
+    "min": 0.001,
+    "p25": 0.004,
+    "median": 0.015,
+    "p75": 0.045,
+    "max": 0.178,
+    "mean": 0.037
+  },
+  "heatmap_end_surge_ratio": {
+    "n": 14,
+    "min": 0.322,
+    "p25": 0.752,
+    "median": 1.774,
+    "p75": 7.06,
+    "max": 14.724,
+    "mean": 4.528
+  },
+  "codecs": {
+    "avc1": 19,
+    "vp09": 5
+  },
+  "resolutions": {
+    "1080x1920": 16,
+    "1080x1440": 2,
+    "1440x2560": 2,
+    "2160x3840": 1,
+    "1800x2400": 1,
+    "720x1280": 1,
+    "1080x1080": 1
+  },
+  "channels": [
+    "onca",
+    "1RBLXray",
+    "R6Rants",
+    "Flicky",
+    "flower man",
+    "Jake\u2019s World",
+    "ItsRedBricks",
+    "Ashyyy",
+    "Cozva",
+    "RobloxKing",
+    "Wuiby",
+    "Skily",
+    "DweezUnreal",
+    "Naps",
+    "redfish",
+    "Senthron",
+    "Blockinator",
+    "RedTreeStories",
+    "Proppy Town",
+    "GingTheo"
+  ],
+  "why_viral": "Proves you do NOT need 170s world-building to hit 5M-21M views: wins via instant relatable social/crush/school/robbery hooks, rapid comedic dialogue, expressive face swaps, and punchy 44s-140s runtimes.",
+  "lighting_style": "Bright clean interior/school/suburban daylight, saturated character outfits, instant dark-tint meme freeze frames on punchlines",
+  "pacing_profile": "Immediate 0.0-1.5s conflict line, rapid shot-reverse-shot dialogue cuts (1.4-2.4s), abrupt comedic cutoff"
+}

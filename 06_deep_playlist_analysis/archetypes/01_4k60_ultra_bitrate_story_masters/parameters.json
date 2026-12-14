@@ -1,0 +1,154 @@
+{
+  "archetype_slug": "01_4k60_ultra_bitrate_story_masters",
+  "title": "Archetype 01 \u2014 4K 60 FPS Ultra-Bitrate 3-Min Story Masters",
+  "playlist_video_count": 40,
+  "unique_channels": 9,
+  "expanded_channel_videos_count": 159,
+  "total_playlist_views": 275219192,
+  "total_expanded_views": 586400,
+  "share_60fps_pct": 100.0,
+  "share_4k_pct": 100.0,
+  "share_emoji_title_pct": 90.0,
+  "share_en_subs_pct": 100.0,
+  "duration_s": {
+    "n": 40,
+    "min": 122.0,
+    "p25": 149.5,
+    "median": 165.0,
+    "p75": 173.25,
+    "max": 180.0,
+    "mean": 161.375
+  },
+  "view_count": {
+    "n": 40,
+    "min": 284130,
+    "p25": 2366553.5,
+    "median": 4674107.0,
+    "p75": 9856910.25,
+    "max": 22130130,
+    "mean": 6880479.8
+  },
+  "expanded_view_count": {
+    "n": 5,
+    "min": 3400,
+    "p25": 26000.0,
+    "median": 44000.0,
+    "p75": 243000.0,
+    "max": 270000,
+    "mean": 117280.0
+  },
+  "like_rate_pct": {
+    "n": 40,
+    "min": 0.0,
+    "p25": 2.552,
+    "median": 3.098,
+    "p75": 3.346,
+    "max": 4.332,
+    "mean": 2.977
+  },
+  "comment_rate_pct": {
+    "n": 40,
+    "min": 0.007,
+    "p25": 0.02,
+    "median": 0.029,
+    "p75": 0.046,
+    "max": 2.611,
+    "mean": 0.103
+  },
+  "fps": {
+    "n": 40,
+    "min": 60.0,
+    "p25": 60.0,
+    "median": 60.0,
+    "p75": 60.0,
+    "max": 60.0,
+    "mean": 60.0
+  },
+  "max_tbr_kbps": {
+    "n": 40,
+    "min": 14113.1,
+    "p25": 27196.85,
+    "median": 27993.7,
+    "p75": 28127.85,
+    "max": 28335.0,
+    "mean": 25663.202
+  },
+  "title_word_count": {
+    "n": 40,
+    "min": 2,
+    "p25": 3.0,
+    "median": 3.0,
+    "p75": 4.25,
+    "max": 15,
+    "mean": 4.075
+  },
+  "heatmap_hook_0_10": {
+    "n": 32,
+    "min": 0.187,
+    "p25": 0.21,
+    "median": 0.227,
+    "p75": 0.236,
+    "max": 0.296,
+    "mean": 0.227
+  },
+  "heatmap_mid_peak_pos": {
+    "n": 32,
+    "min": 0.15,
+    "p25": 0.15,
+    "median": 0.15,
+    "p75": 0.15,
+    "max": 0.84,
+    "mean": 0.193
+  },
+  "heatmap_mid_peak_val": {
+    "n": 32,
+    "min": 0.011,
+    "p25": 0.024,
+    "median": 0.027,
+    "p75": 0.04,
+    "max": 0.074,
+    "mean": 0.032
+  },
+  "heatmap_end_15": {
+    "n": 32,
+    "min": 0.0,
+    "p25": 0.001,
+    "median": 0.002,
+    "p75": 0.005,
+    "max": 0.205,
+    "mean": 0.014
+  },
+  "heatmap_end_surge_ratio": {
+    "n": 32,
+    "min": 0.146,
+    "p25": 0.354,
+    "median": 0.595,
+    "p75": 1.809,
+    "max": 9.461,
+    "mean": 1.545
+  },
+  "codecs": {
+    "vp09": 39,
+    "vp9": 1
+  },
+  "resolutions": {
+    "2160x3840": 32,
+    "2158x3840": 4,
+    "2160x3832": 3,
+    "2160x2880": 1
+  },
+  "channels": [
+    "GreenBroRants",
+    "Gneef",
+    "Noobified",
+    "ssalgoo",
+    "BreezyBEE",
+    "Brixy Animation ",
+    "Sir von but quizless ",
+    "Black Bunny Studios",
+    "Volze"
+  ],
+  "why_viral": "Uploads native/upscaled 2160x3840 (4K) @ 60 FPS to unlock YouTube's highest-bitrate AV1/VP9 tier, paired with ultra-expressive R6/R15 comedy-absurdity, 150-175s complete 3-act arcs, and punchy 1-3 word emoji titles.",
+  "lighting_style": "Bright high-contrast sunny/stylized Roblox Future lighting + clean rim highlights + vivid color-coded props",
+  "pacing_profile": "Fast 1.8-2.6s median shot cuts, constant micro-camera motion, tight 210-245 WPM narration"
+}

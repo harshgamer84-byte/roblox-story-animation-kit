@@ -1,0 +1,515 @@
+[
+  {
+    "id": "hero_hoodie_blue",
+    "name": "Hero (Blue Hoodie)",
+    "channels": [
+      "Baseplate",
+      "Gneef",
+      "GreenBroRants"
+    ],
+    "outfit": "hoodie",
+    "hair_style": "messy_sweep",
+    "accessories": [
+      "hoodie_strings"
+    ],
+    "scale": 1.0,
+    "glb": "character_roster/glb/hero_hoodie_blue.glb",
+    "glb_bytes": 3273316,
+    "rbxmx": "character_roster/rbxmx/hero_hoodie_blue.rbxmx"
+  },
+  {
+    "id": "hero_street_red",
+    "name": "Protagonist (Red Street)",
+    "channels": [
+      "Kinto",
+      "Tskye",
+      "Crownster"
+    ],
+    "outfit": "hoodie",
+    "hair_style": "spiky_anime",
+    "accessories": [
+      "backpack"
+    ],
+    "scale": 1.0,
+    "glb": "character_roster/glb/hero_street_red.glb",
+    "glb_bytes": 3277648,
+    "rbxmx": "character_roster/rbxmx/hero_street_red.rbxmx"
+  },
+  {
+    "id": "hero_classic_noob",
+    "name": "Classic Noob Underdog",
+    "channels": [
+      "PS44MOVIES",
+      "butter blox",
+      "Noobified"
+    ],
+    "outfit": "classic",
+    "hair_style": "none",
+    "accessories": [],
+    "scale": 1.0,
+    "glb": "character_roster/glb/hero_classic_noob.glb",
+    "glb_bytes": 2421036,
+    "rbxmx": "character_roster/rbxmx/hero_classic_noob.rbxmx"
+  },
+  {
+    "id": "rival_dark_jacket",
+    "name": "Rival (Dark Jacket)",
+    "channels": [
+      "00fer",
+      "Brixy Animation",
+      "Veezex"
+    ],
+    "outfit": "jacket",
+    "hair_style": "spiky_anime",
+    "accessories": [
+      "scarf_red"
+    ],
+    "scale": 1.03,
+    "glb": "character_roster/glb/rival_dark_jacket.glb",
+    "glb_bytes": 3814804,
+    "rbxmx": "character_roster/rbxmx/rival_dark_jacket.rbxmx"
+  },
+  {
+    "id": "popular_girl_pink",
+    "name": "Popular Girl / Crush",
+    "channels": [
+      "Jake's World",
+      "itsRedBear",
+      "Cozva",
+      "ssalgoo"
+    ],
+    "outfit": "jacket",
+    "hair_style": "long_flowing",
+    "accessories": [
+      "bow_ribbon"
+    ],
+    "scale": 0.96,
+    "glb": "character_roster/glb/popular_girl_pink.glb",
+    "glb_bytes": 3806696,
+    "rbxmx": "character_roster/rbxmx/popular_girl_pink.rbxmx"
+  },
+  {
+    "id": "best_friend_glasses",
+    "name": "Best Friend (Glasses)",
+    "channels": [
+      "Gneef",
+      "1RBLXray",
+      "GreenBroRants"
+    ],
+    "outfit": "sweater",
+    "hair_style": "curly_top",
+    "accessories": [
+      "glasses",
+      "backpack"
+    ],
+    "scale": 0.98,
+    "glb": "character_roster/glb/best_friend_glasses.glb",
+    "glb_bytes": 3281940,
+    "rbxmx": "character_roster/rbxmx/best_friend_glasses.rbxmx"
+  },
+  {
+    "id": "mayor_suit_tophat",
+    "name": "Mayor / Judge (Top Hat)",
+    "channels": [
+      "Baseplate",
+      "In This Town",
+      "butter blox"
+    ],
+    "outfit": "suit_tie",
+    "hair_style": "side_part",
+    "accessories": [
+      "top_hat",
+      "gold_badge"
+    ],
+    "scale": 1.05,
+    "glb": "character_roster/glb/mayor_suit_tophat.glb",
+    "glb_bytes": 92044,
+    "rbxmx": "character_roster/rbxmx/mayor_suit_tophat.rbxmx"
+  },
+  {
+    "id": "officer_tactical",
+    "name": "Town Officer / Enforcer",
+    "channels": [
+      "Baseplate",
+      "Crownster",
+      "PS44MOVIES"
+    ],
+    "outfit": "tactical_vest",
+    "hair_style": "short_crop",
+    "accessories": [
+      "police_cap",
+      "gold_badge"
+    ],
+    "scale": 1.04,
+    "glb": "character_roster/glb/officer_tactical.glb",
+    "glb_bytes": 2440788,
+    "rbxmx": "character_roster/rbxmx/officer_tactical.rbxmx"
+  },
+  {
+    "id": "blacksmith_apron",
+    "name": "Master Blacksmith",
+    "channels": [
+      "Baseplate",
+      "ZerO"
+    ],
+    "outfit": "apron",
+    "hair_style": "short_crop",
+    "accessories": [
+      "goggles",
+      "beard"
+    ],
+    "scale": 1.08,
+    "glb": "character_roster/glb/blacksmith_apron.glb",
+    "glb_bytes": 2437460,
+    "rbxmx": "character_roster/rbxmx/blacksmith_apron.rbxmx"
+  },
+  {
+    "id": "king_golden_crown",
+    "name": "S-Rank King / Monarch",
+    "channels": [
+      "Baseplate",
+      "N0vix",
+      "Tskye"
+    ],
+    "outfit": "royal_cape",
+    "hair_style": "messy_sweep",
+    "accessories": [
+      "crown",
+      "cape_red"
+    ],
+    "scale": 1.06,
+    "glb": "character_roster/glb/king_golden_crown.glb",
+    "glb_bytes": 3277092,
+    "rbxmx": "character_roster/rbxmx/king_golden_crown.rbxmx"
+  },
+  {
+    "id": "anime_swordsman_white",
+    "name": "Breathing / Blade Swordsman",
+    "channels": [
+      "ZerO",
+      "Brixy Animation",
+      "00fer"
+    ],
+    "outfit": "haori_robe",
+    "hair_style": "spiky_anime",
+    "accessories": [
+      "katana_back"
+    ],
+    "scale": 1.02,
+    "glb": "character_roster/glb/anime_swordsman_white.glb",
+    "glb_bytes": 3273540,
+    "rbxmx": "character_roster/rbxmx/anime_swordsman_white.rbxmx"
+  },
+  {
+    "id": "anime_sorcerer_blindfold",
+    "name": "Domain Master Mentor",
+    "channels": [
+      "00fer",
+      "Sir von",
+      "Brixy Animation"
+    ],
+    "outfit": "jacket",
+    "hair_style": "spiky_anime",
+    "accessories": [
+      "blindfold"
+    ],
+    "scale": 1.05,
+    "glb": "character_roster/glb/anime_sorcerer_blindfold.glb",
+    "glb_bytes": 3817288,
+    "rbxmx": "character_roster/rbxmx/anime_sorcerer_blindfold.rbxmx"
+  },
+  {
+    "id": "cursed_villain_crimson",
+    "name": "Cursed Overlord / Demon Boss",
+    "channels": [
+      "Negustory",
+      "Smurfy",
+      "Proppy Town"
+    ],
+    "outfit": "armor",
+    "hair_style": "spiky_anime",
+    "accessories": [
+      "horns",
+      "cape_dark"
+    ],
+    "scale": 1.15,
+    "glb": "character_roster/glb/cursed_villain_crimson.glb",
+    "glb_bytes": 1568656,
+    "rbxmx": "character_roster/rbxmx/cursed_villain_crimson.rbxmx"
+  },
+  {
+    "id": "shadow_entity_horror",
+    "name": "Shadow Stalker / SCP Horror",
+    "channels": [
+      "Ragoon",
+      "Volze",
+      "Kip Stories",
+      "Shadeyz"
+    ],
+    "outfit": "classic",
+    "hair_style": "none",
+    "accessories": [],
+    "scale": 1.18,
+    "glb": "character_roster/glb/shadow_entity_horror.glb",
+    "glb_bytes": 2421272,
+    "rbxmx": "character_roster/rbxmx/shadow_entity_horror.rbxmx"
+  },
+  {
+    "id": "weeping_giant_colossus",
+    "name": "Weeping Giant / Stone Titan",
+    "channels": [
+      "Ragoon",
+      "Wuiby",
+      "Doodlestorian"
+    ],
+    "outfit": "armor",
+    "hair_style": "none",
+    "accessories": [
+      "core_glow"
+    ],
+    "scale": 1.55,
+    "glb": "character_roster/glb/weeping_giant_colossus.glb",
+    "glb_bytes": 1549480,
+    "rbxmx": "character_roster/rbxmx/weeping_giant_colossus.rbxmx"
+  },
+  {
+    "id": "ancient_god_celestial",
+    "name": "Celestial God / Zenith",
+    "channels": [
+      "Smurfy",
+      "PS44MOVIES",
+      "Gneef"
+    ],
+    "outfit": "royal_cape",
+    "hair_style": "long_flowing",
+    "accessories": [
+      "halo",
+      "cape_gold"
+    ],
+    "scale": 1.14,
+    "glb": "character_roster/glb/ancient_god_celestial.glb",
+    "glb_bytes": 3268820,
+    "rbxmx": "character_roster/rbxmx/ancient_god_celestial.rbxmx"
+  },
+  {
+    "id": "mage_wizard_hat",
+    "name": "Arcane Mage / Illusionist",
+    "channels": [
+      "Bummer",
+      "Gneef",
+      "HeroStories"
+    ],
+    "outfit": "haori_robe",
+    "hair_style": "messy_sweep",
+    "accessories": [
+      "wizard_hat"
+    ],
+    "scale": 1.0,
+    "glb": "character_roster/glb/mage_wizard_hat.glb",
+    "glb_bytes": 3272192,
+    "rbxmx": "character_roster/rbxmx/mage_wizard_hat.rbxmx"
+  },
+  {
+    "id": "knight_golden_armor",
+    "name": "Golden Armor Knight",
+    "channels": [
+      "PotAnimations",
+      "ZerO",
+      "Bummer"
+    ],
+    "outfit": "armor",
+    "hair_style": "none",
+    "accessories": [
+      "knight_helm",
+      "cape_red"
+    ],
+    "scale": 1.08,
+    "glb": "character_roster/glb/knight_golden_armor.glb",
+    "glb_bytes": 1550680,
+    "rbxmx": "character_roster/rbxmx/knight_golden_armor.rbxmx"
+  },
+  {
+    "id": "scientist_labcoat",
+    "name": "System Scientist / Doctor",
+    "channels": [
+      "Gneef",
+      "TriangleSTORY",
+      "Spok Stories"
+    ],
+    "outfit": "suit_tie",
+    "hair_style": "side_part",
+    "accessories": [
+      "glasses",
+      "visor_cyan"
+    ],
+    "scale": 1.01,
+    "glb": "character_roster/glb/scientist_labcoat.glb",
+    "glb_bytes": 90120,
+    "rbxmx": "character_roster/rbxmx/scientist_labcoat.rbxmx"
+  },
+  {
+    "id": "school_student_uniform",
+    "name": "Academy Transfer Student",
+    "channels": [
+      "R6Rants",
+      "GoodBloxGoodDream",
+      "Jake's World"
+    ],
+    "outfit": "suit_tie",
+    "hair_style": "messy_sweep",
+    "accessories": [
+      "backpack"
+    ],
+    "scale": 0.96,
+    "glb": "character_roster/glb/school_student_uniform.glb",
+    "glb_bytes": 92012,
+    "rbxmx": "character_roster/rbxmx/school_student_uniform.rbxmx"
+  },
+  {
+    "id": "grandpa_elder_master",
+    "name": "Grandpa / Old Master",
+    "channels": [
+      "Negustory",
+      "Tskye",
+      "Ragoon"
+    ],
+    "outfit": "haori_robe",
+    "hair_style": "side_part",
+    "accessories": [
+      "beard",
+      "glasses"
+    ],
+    "scale": 0.97,
+    "glb": "character_roster/glb/grandpa_elder_master.glb",
+    "glb_bytes": 3267704,
+    "rbxmx": "character_roster/rbxmx/grandpa_elder_master.rbxmx"
+  },
+  {
+    "id": "shopkeeper_cashier",
+    "name": "Town Shopkeeper / Clerk",
+    "channels": [
+      "Baseplate",
+      "Gneef",
+      "bloxtales"
+    ],
+    "outfit": "apron",
+    "hair_style": "short_crop",
+    "accessories": [
+      "cap_visor"
+    ],
+    "scale": 1.0,
+    "glb": "character_roster/glb/shopkeeper_cashier.glb",
+    "glb_bytes": 2439652,
+    "rbxmx": "character_roster/rbxmx/shopkeeper_cashier.rbxmx"
+  },
+  {
+    "id": "thief_masked_bandit",
+    "name": "Masked Robber / Bandit",
+    "channels": [
+      "onca",
+      "angashi",
+      "RoStoriez"
+    ],
+    "outfit": "hoodie",
+    "hair_style": "none",
+    "accessories": [
+      "ski_mask",
+      "backpack"
+    ],
+    "scale": 1.02,
+    "glb": "character_roster/glb/thief_masked_bandit.glb",
+    "glb_bytes": 3257260,
+    "rbxmx": "character_roster/rbxmx/thief_masked_bandit.rbxmx"
+  },
+  {
+    "id": "cyber_glitch_avatar",
+    "name": "System Error / Glitch Entity",
+    "channels": [
+      "Black Bunny Studios",
+      "Plot glitch",
+      "MIRO"
+    ],
+    "outfit": "jacket",
+    "hair_style": "spiky_anime",
+    "accessories": [
+      "visor_cyan",
+      "core_glow"
+    ],
+    "scale": 1.03,
+    "glb": "character_roster/glb/cyber_glitch_avatar.glb",
+    "glb_bytes": 3821840,
+    "rbxmx": "character_roster/rbxmx/cyber_glitch_avatar.rbxmx"
+  },
+  {
+    "id": "zombie_walker",
+    "name": "Apocalypse Zombie",
+    "channels": [
+      "Kinto",
+      "Ragoon",
+      "Gneik"
+    ],
+    "outfit": "classic",
+    "hair_style": "messy_sweep",
+    "accessories": [],
+    "scale": 1.01,
+    "glb": "character_roster/glb/zombie_walker.glb",
+    "glb_bytes": 2438980,
+    "rbxmx": "character_roster/rbxmx/zombie_walker.rbxmx"
+  },
+  {
+    "id": "dragon_kin_fighter",
+    "name": "Dragon-Power Warrior",
+    "channels": [
+      "ZerO",
+      "butter blox",
+      "Loremaxing"
+    ],
+    "outfit": "armor",
+    "hair_style": "spiky_anime",
+    "accessories": [
+      "horns",
+      "core_glow"
+    ],
+    "scale": 1.06,
+    "glb": "character_roster/glb/dragon_kin_fighter.glb",
+    "glb_bytes": 1571164,
+    "rbxmx": "character_roster/rbxmx/dragon_kin_fighter.rbxmx"
+  },
+  {
+    "id": "lawyer_prosecutor",
+    "name": "Court Lawyer / Executive",
+    "channels": [
+      "butter blox",
+      "Baseplate",
+      "Blockinator"
+    ],
+    "outfit": "suit_tie",
+    "hair_style": "side_part",
+    "accessories": [
+      "glasses"
+    ],
+    "scale": 1.02,
+    "glb": "character_roster/glb/lawyer_prosecutor.glb",
+    "glb_bytes": 87964,
+    "rbxmx": "character_roster/rbxmx/lawyer_prosecutor.rbxmx"
+  },
+  {
+    "id": "kid_cap_backpack",
+    "name": "Kid / Little Brother",
+    "channels": [
+      "Baseplate",
+      "Gneef",
+      "OrangeJuiceRoblox"
+    ],
+    "outfit": "hoodie",
+    "hair_style": "curly_top",
+    "accessories": [
+      "cap_visor",
+      "backpack"
+    ],
+    "scale": 0.78,
+    "glb": "character_roster/glb/kid_cap_backpack.glb",
+    "glb_bytes": 3288000,
+    "rbxmx": "character_roster/rbxmx/kid_cap_backpack.rbxmx"
+  }
+]

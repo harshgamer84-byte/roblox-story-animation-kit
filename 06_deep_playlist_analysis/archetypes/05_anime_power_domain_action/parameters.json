@@ -1,0 +1,157 @@
+{
+  "archetype_slug": "05_anime_power_domain_action",
+  "title": "Archetype 05 \u2014 Anime Power-System & Domain Clash Action",
+  "playlist_video_count": 31,
+  "unique_channels": 11,
+  "expanded_channel_videos_count": 145,
+  "total_playlist_views": 59034684,
+  "total_expanded_views": 3520220,
+  "share_60fps_pct": 90.3,
+  "share_4k_pct": 6.5,
+  "share_emoji_title_pct": 54.8,
+  "share_en_subs_pct": 100.0,
+  "duration_s": {
+    "n": 31,
+    "min": 79.0,
+    "p25": 118.5,
+    "median": 164.0,
+    "p75": 170.5,
+    "max": 180.0,
+    "mean": 147.226
+  },
+  "view_count": {
+    "n": 31,
+    "min": 25665,
+    "p25": 456673.5,
+    "median": 782088.0,
+    "p75": 1611616.0,
+    "max": 15828772,
+    "mean": 1904344.645
+  },
+  "expanded_view_count": {
+    "n": 44,
+    "min": 238,
+    "p25": 1975.0,
+    "median": 10000.0,
+    "p75": 57000.0,
+    "max": 958000,
+    "mean": 80005.0
+  },
+  "like_rate_pct": {
+    "n": 31,
+    "min": 0.0,
+    "p25": 2.349,
+    "median": 2.768,
+    "p75": 3.686,
+    "max": 5.073,
+    "mean": 2.948
+  },
+  "comment_rate_pct": {
+    "n": 31,
+    "min": 0.006,
+    "p25": 0.025,
+    "median": 0.078,
+    "p75": 0.161,
+    "max": 0.345,
+    "mean": 0.109
+  },
+  "fps": {
+    "n": 31,
+    "min": 30.0,
+    "p25": 60.0,
+    "median": 60.0,
+    "p75": 60.0,
+    "max": 60.0,
+    "mean": 57.097
+  },
+  "max_tbr_kbps": {
+    "n": 31,
+    "min": 3567.5,
+    "p25": 6093.6,
+    "median": 6211.3,
+    "p75": 6249.75,
+    "max": 15800.8,
+    "mean": 6612.513
+  },
+  "title_word_count": {
+    "n": 31,
+    "min": 3,
+    "p25": 5.5,
+    "median": 8.0,
+    "p75": 10.0,
+    "max": 16,
+    "mean": 7.774
+  },
+  "heatmap_hook_0_10": {
+    "n": 16,
+    "min": 0.195,
+    "p25": 0.219,
+    "median": 0.242,
+    "p75": 0.326,
+    "max": 0.482,
+    "mean": 0.276
+  },
+  "heatmap_mid_peak_pos": {
+    "n": 16,
+    "min": 0.15,
+    "p25": 0.15,
+    "median": 0.15,
+    "p75": 0.282,
+    "max": 0.84,
+    "mean": 0.306
+  },
+  "heatmap_mid_peak_val": {
+    "n": 16,
+    "min": 0.024,
+    "p25": 0.034,
+    "median": 0.042,
+    "p75": 0.094,
+    "max": 0.172,
+    "mean": 0.069
+  },
+  "heatmap_end_15": {
+    "n": 16,
+    "min": 0.001,
+    "p25": 0.005,
+    "median": 0.029,
+    "p75": 0.192,
+    "max": 0.504,
+    "mean": 0.106
+  },
+  "heatmap_end_surge_ratio": {
+    "n": 16,
+    "min": 0.219,
+    "p25": 0.835,
+    "median": 2.76,
+    "p75": 5.099,
+    "max": 20.619,
+    "mean": 4.678
+  },
+  "codecs": {
+    "avc1": 25,
+    "vp09": 6
+  },
+  "resolutions": {
+    "1080x1920": 24,
+    "2160x2160": 2,
+    "1440x2560": 1,
+    "1080x1080": 2,
+    "1080x1440": 2
+  },
+  "channels": [
+    "butter blox",
+    "Bummer",
+    "GoodBloxGoodDream",
+    "Brixy Animation ",
+    "Smurfy",
+    "Pyramide-Ae",
+    "00fer",
+    "PotAnimations",
+    "MocStory",
+    "Veezex",
+    "Shakesblox"
+  ],
+  "why_viral": "Blends Roblox characters with anime tropes (Domain Clashes, Breathing Styles, Hunter Ranks, Underdog Zero-to-God). Notice 00fer wins with shorter ~120s high-octane clashes while Brixy/Bummer/Smurfy max out the full 175-180s arc.",
+  "lighting_style": "Dark sky/arena contrast so neon emissive auras, lightning, domain spheres, and impact shockwaves glow intensely",
+  "pacing_profile": "Ultra-fast 0.8-2.0s combat cuts, whip-pans, impact camera shakes, heavy bass/SFX transients"
+}

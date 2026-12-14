@@ -38,14 +38,27 @@ roblox-story-animation-kit/
 ├── 04_interactive_demos/
 │   ├── block_world_studio.html                # Interactive 2D/2.5D Asset Explorer & Story Stage with live WebAudio SFX
 │   └── benchmark_dashboard_96.html            # Interactive 96-Video Benchmark & Retention Heatmap Dashboard
-└── 05_episodes/                               # v3.2 Ep 1 & Ep 2 Blender + Kokoro + Seamless Transition Pipeline & QA
-    ├── apply_v32_upgrades.py                  # Framing, pink-flyer bridge & vm540 render patcher
-    ├── ep1_gravity_optional_v3_2.py           # Ep 1 ("Gravity Is Optional", 42s, 16 shots) Blender 4.x script
-    ├── ep2_feelings_permit_v3_2.py            # Ep 2 ("Feelings Need a Permit", 72s, 26 shots) Blender 4.x script
-    ├── ep_audio_master.py                     # Multi-voice Kokoro-82M + SFX/BGM + -14 LUFS + ASS captions/stickers muxer
-    ├── make_seamless_ep1_ep2.py               # 0.40s pink-flyer wipe + audio crossfade seamless stitcher
-    ├── qa/                                    # Final contact sheets, transition strip & JSON audio reports
-    └── README.md                              # Honest measured specs, commands & Google Drive MP4 links
+├── 05_episodes/                               # v3.2 Ep 1 & Ep 2 Blender + Kokoro + Seamless Transition Pipeline & QA
+│   ├── apply_v32_upgrades.py                  # Framing, pink-flyer bridge & vm540 render patcher
+│   ├── ep1_gravity_optional_v3_2.py           # Ep 1 ("Gravity Is Optional", 42s, 16 shots) Blender 4.x script
+│   ├── ep2_feelings_permit_v3_2.py            # Ep 2 ("Feelings Need a Permit", 72s, 26 shots) Blender 4.x script
+│   ├── ep_audio_master.py                     # Multi-voice Kokoro-82M + SFX/BGM + -14 LUFS + ASS captions/stickers muxer
+│   ├── make_seamless_ep1_ep2.py               # 0.40s pink-flyer wipe + audio crossfade seamless stitcher
+│   ├── qa/                                    # Final contact sheets, transition strip & JSON audio reports
+│   └── README.md                              # Honest measured specs, commands & Google Drive MP4 links
+├── 06_deep_playlist_analysis/                 # 245-Video Playlist + 32-Channel (981 Viral Vids) Multi-Archetype Analysis
+│   ├── 00_MASTER_OVERVIEW.md                  # Full 6-archetype comparison, 35-channel leaderboard & honest data audit
+│   ├── master_playlist_analysis.xlsx          # 6-tab Excel workbook (Archetypes, Channels, 220 Playlist + 981 Expanded, Gap Audit)
+│   ├── archetypes/                            # 6 SEPARATE viral archetype folders (ANALYSIS.md, parameters.json, CSVs)
+│   ├── gap_audit_our_videos/                  # Objective CV & audio Gap Audit of our Ep 1 & Ep 2 vs viral channels
+│   ├── LIGHTING_SHIFT_PLAYBOOK.md             # Exact lighting-shift parameters & triggers for 10 story occasions
+│   ├── ACTING_AND_EXPRESSION_BIBLE.md         # Facial expression timing, hair-flow physics & hand/head/leg acting rules
+│   ├── voices_and_voice_fx/                   # 16-preset FFmpeg Voice FX Rack + 16 verified demo WAVs + voice catalog
+│   └── scripts_library/                       # Remix templates, 220+981 hook catalog & local transcript extractor
+└── 07_roblox_studio_and_cinema_pipeline/      # Roblox Studio Future .rbxlx Kit + Upgraded Blender 4.x Cinema Pipeline
+    ├── roblox_studio/                         # InThisTown_Cinema_Template.rbxlx + 4 Luau Cinema Directors
+    ├── blender_cinema/                        # cinema_roblox_renderer.py + Golden Hour / Night Shift / Before-vs-After QA
+    └── README.md                              # Setup & usage guide for Windows/Mac Roblox Studio & Blender 4.x
 ```
 
 ## Key Data-Driven Discoveries (100 Videos · 389.5M Views + MIT Frame-by-Frame Study)

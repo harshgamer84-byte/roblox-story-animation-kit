@@ -1,0 +1,43 @@
+<roblox version="4">
+  <Item class="Model" referent="RBX0">
+    <Properties>
+      <string name="Name">vfx_rocks_debris</string>
+    </Properties>
+    <Item class="Part" referent="RBX1">
+      <Properties>
+        <string name="Name">VFXEmitterAnchor</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <float name="Transparency">1</float>
+        <Vector3 name="Size"><X>2</X><Y>2</Y><Z>2</Z></Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X><Y>2</Y><Z>0</Z>
+          <R00>1</R00><R01>0</R01><R02>0</R02>
+          <R10>0</R10><R11>1</R11><R12>0</R12>
+          <R20>0</R20><R21>0</R21><R22>1</R22>
+        </CoordinateFrame>
+      </Properties>
+      <Item class="ParticleEmitter" referent="RBX2">
+        <Properties>
+          <string name="Name">vfx_rocks_debris_Emitter</string>
+          <ColorSequence name="Color">0 0.471 0.439 0.408 0 1 1 1 1 0 </ColorSequence>
+          <float name="LightEmission">0.85</float>
+          <float name="Rate">40</float>
+          <NumberRange name="Speed">10 18 </NumberRange>
+          <NumberRange name="Lifetime">0.4 1.2 </NumberRange>
+          <Vector2 name="SpreadAngle"><X>45</X><Y>45</Y></Vector2>
+          <bool name="Enabled">true</bool>
+        </Properties>
+      </Item>
+      <Item class="PointLight" referent="RBX3">
+        <Properties>
+          <string name="Name">vfx_rocks_debris_Glow</string>
+          <Color3 name="Color"><R>0.471</R><G>0.439</G><B>0.408</B></Color3>
+          <float name="Brightness">2.4</float>
+          <float name="Range">18</float>
+          <bool name="Shadows">true</bool>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+</roblox>

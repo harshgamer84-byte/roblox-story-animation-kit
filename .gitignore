@@ -6,3 +6,10 @@ work_cache/
 *.tmp
 *.part
 *.mp4
+# Oversized (>80MB) binaries exceeding GitHub 100MB single-file limit (mirrored in Google Drive + reproducible via download_polyhaven_pack.py)
+02_asset_library/v4_cinema_assets/realistic_models/fir_tree_01/
+02_asset_library/v4_cinema_assets/realistic_models/jacaranda_tree/
+02_asset_library/v4_cinema_assets/realistic_models/tree_small_02/
+07_roblox_studio_and_cinema_pipeline/blender_cinema/v4_cinema_town_master.blend
+02_asset_library/v4_cinema_assets/vfx_library/qa_vfx_showcase_raw.jpg
+*.blend1

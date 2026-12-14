@@ -1,0 +1,162 @@
+{
+  "archetype_slug": "04_dark_horror_supernatural_scp",
+  "title": "Archetype 04 \u2014 Dark Horror, Supernatural & SCP Serials",
+  "playlist_video_count": 47,
+  "unique_channels": 16,
+  "expanded_channel_videos_count": 312,
+  "total_playlist_views": 116844652,
+  "total_expanded_views": 150500,
+  "share_60fps_pct": 80.9,
+  "share_4k_pct": 4.3,
+  "share_emoji_title_pct": 53.2,
+  "share_en_subs_pct": 100.0,
+  "duration_s": {
+    "n": 47,
+    "min": 94.0,
+    "p25": 150.0,
+    "median": 165.0,
+    "p75": 175.0,
+    "max": 180.0,
+    "mean": 158.957
+  },
+  "view_count": {
+    "n": 47,
+    "min": 5798,
+    "p25": 110803.0,
+    "median": 570986.0,
+    "p75": 3275654.5,
+    "max": 15551949,
+    "mean": 2486056.426
+  },
+  "expanded_view_count": {
+    "n": 10,
+    "min": 1100,
+    "p25": 3525.0,
+    "median": 9950.0,
+    "p75": 23500.0,
+    "max": 44000,
+    "mean": 15050.0
+  },
+  "like_rate_pct": {
+    "n": 47,
+    "min": 1.437,
+    "p25": 2.109,
+    "median": 2.44,
+    "p75": 2.709,
+    "max": 6.075,
+    "mean": 2.496
+  },
+  "comment_rate_pct": {
+    "n": 47,
+    "min": 0.0,
+    "p25": 0.011,
+    "median": 0.024,
+    "p75": 0.037,
+    "max": 0.226,
+    "mean": 0.031
+  },
+  "fps": {
+    "n": 47,
+    "min": 24.0,
+    "p25": 60.0,
+    "median": 60.0,
+    "p75": 60.0,
+    "max": 60.0,
+    "mean": 54.128
+  },
+  "max_tbr_kbps": {
+    "n": 47,
+    "min": 2569.4,
+    "p25": 6159.7,
+    "median": 6216.9,
+    "p75": 8551.55,
+    "max": 18755.7,
+    "mean": 7723.579
+  },
+  "title_word_count": {
+    "n": 47,
+    "min": 2,
+    "p25": 3.0,
+    "median": 4.0,
+    "p75": 5.5,
+    "max": 18,
+    "mean": 5.723
+  },
+  "heatmap_hook_0_10": {
+    "n": 23,
+    "min": 0.168,
+    "p25": 0.225,
+    "median": 0.235,
+    "p75": 0.255,
+    "max": 0.356,
+    "mean": 0.24
+  },
+  "heatmap_mid_peak_pos": {
+    "n": 23,
+    "min": 0.15,
+    "p25": 0.15,
+    "median": 0.15,
+    "p75": 0.15,
+    "max": 0.83,
+    "mean": 0.18
+  },
+  "heatmap_mid_peak_val": {
+    "n": 23,
+    "min": 0.014,
+    "p25": 0.024,
+    "median": 0.036,
+    "p75": 0.049,
+    "max": 0.07,
+    "mean": 0.037
+  },
+  "heatmap_end_15": {
+    "n": 23,
+    "min": 0.001,
+    "p25": 0.003,
+    "median": 0.009,
+    "p75": 0.021,
+    "max": 0.221,
+    "mean": 0.022
+  },
+  "heatmap_end_surge_ratio": {
+    "n": 23,
+    "min": 0.266,
+    "p25": 0.667,
+    "median": 1.419,
+    "p75": 3.552,
+    "max": 14.635,
+    "mean": 2.923
+  },
+  "codecs": {
+    "avc1": 25,
+    "vp09": 22
+  },
+  "resolutions": {
+    "1080x1920": 28,
+    "1440x2560": 14,
+    "1080x1440": 2,
+    "2160x3840": 2,
+    "720x1280": 1
+  },
+  "channels": [
+    "Crownster",
+    "RoStoriez",
+    "Shadeyz",
+    "Ragoon",
+    "Kinto",
+    "Spok Stories",
+    "Kip Stories",
+    "Gneik",
+    "PS44MOVIES",
+    "Negustory",
+    "Rinsly",
+    "angashi",
+    "MocStory",
+    "Volze",
+    "bloxtales",
+    "MrOttrix"
+  ],
+  "why_viral": "Dominates retention through escalating dread, mysterious giant creatures/SCP entities, multi-part serialization (Part 1/2/3), dark volumetric fog lighting, sudden silence drops before scares, and 60 FPS fluid tension.",
+  "lighting_style": "Low-luma dark/night atmosphere, heavy volumetric fog, cold blue/teal shadows, glowing white/red creature eyes & flashlight beams",
+  "pacing_profile": "Slower tension build (3.0-4.5s holds) broken by rapid 0.6-1.2s jump-cut reveals and 0 dB dead-silence beats"
+}

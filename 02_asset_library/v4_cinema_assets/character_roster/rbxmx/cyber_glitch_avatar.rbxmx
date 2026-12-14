@@ -1,0 +1,84 @@
+<roblox version="4">
+  <Item class="Model" referent="RBX0">
+    <Properties>
+      <string name="Name">cyber_glitch_avatar</string>
+      <Ref name="PrimaryPart">RBX2</Ref>
+    </Properties>
+    <Item class="Humanoid" referent="RBX1">
+      <Properties>
+        <string name="Name">Humanoid</string>
+        <float name="WalkSpeed">16</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX2">
+      <Properties>
+        <string name="Name">HumanoidRootPart</string>
+        <bool name="Anchored">true</bool>
+        <float name="Transparency">1</float>
+        <Vector3 name="Size"><X>2.06</X><Y>2.06</Y><Z>1.03</Z></Vector3>
+        <CoordinateFrame name="CFrame"><X>0</X><Y>3.09</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX3">
+      <Properties>
+        <string name="Name">Torso</string>
+        <bool name="Anchored">true</bool>
+        <Color3 name="Color"><R>0.080</R><G>0.100</G><B>0.160</B></Color3>
+        <Vector3 name="Size"><X>2.06</X><Y>2.06</Y><Z>1.03</Z></Vector3>
+        <CoordinateFrame name="CFrame"><X>0</X><Y>3.09</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX4">
+      <Properties>
+        <string name="Name">Head</string>
+        <bool name="Anchored">true</bool>
+        <Color3 name="Color"><R>0.120</R><G>0.140</G><B>0.200</B></Color3>
+        <Vector3 name="Size"><X>1.24</X><Y>1.24</Y><Z>1.24</Z></Vector3>
+        <CoordinateFrame name="CFrame"><X>0</X><Y>4.74</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+      </Properties>
+      <Item class="SpecialMesh" referent="RBX4M">
+        <Properties>
+          <string name="Name">Mesh</string>
+          <token name="MeshType">0</token>
+          <Vector3 name="Scale"><X>1.25</X><Y>1.25</Y><Z>1.25</Z></Vector3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX5">
+      <Properties>
+        <string name="Name">Left Arm</string>
+        <bool name="Anchored">true</bool>
+        <Color3 name="Color"><R>0.080</R><G>0.100</G><B>0.160</B></Color3>
+        <Vector3 name="Size"><X>1.03</X><Y>2.06</Y><Z>1.03</Z></Vector3>
+        <CoordinateFrame name="CFrame"><X>-1.54</X><Y>3.09</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX6">
+      <Properties>
+        <string name="Name">Right Arm</string>
+        <bool name="Anchored">true</bool>
+        <Color3 name="Color"><R>0.080</R><G>0.100</G><B>0.160</B></Color3>
+        <Vector3 name="Size"><X>1.03</X><Y>2.06</Y><Z>1.03</Z></Vector3>
+        <CoordinateFrame name="CFrame"><X>1.54</X><Y>3.09</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX7">
+      <Properties>
+        <string name="Name">Left Leg</string>
+        <bool name="Anchored">true</bool>
+        <Color3 name="Color"><R>0.080</R><G>0.090</G><B>0.140</B></Color3>
+        <Vector3 name="Size"><X>1.03</X><Y>2.06</Y><Z>1.03</Z></Vector3>
+        <CoordinateFrame name="CFrame"><X>-0.52</X><Y>1.03</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX8">
+      <Properties>
+        <string name="Name">Right Leg</string>
+        <bool name="Anchored">true</bool>
+        <Color3 name="Color"><R>0.080</R><G>0.090</G><B>0.140</B></Color3>
+        <Vector3 name="Size"><X>1.03</X><Y>2.06</Y><Z>1.03</Z></Vector3>
+        <CoordinateFrame name="CFrame"><X>0.52</X><Y>1.03</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+      </Properties>
+    </Item>
+  </Item>
+</roblox>

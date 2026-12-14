@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "vfx_water_splash",
+    "label": "Water Splash",
+    "glb": "vfx_library/glb/vfx_water_splash.glb",
+    "glb_bytes": 75220,
+    "rbxmx": "vfx_library/rbxmx/vfx_water_splash.rbxmx"
+  },
+  {
+    "slug": "vfx_lightning_bolt",
+    "label": "Lightning Arcs",
+    "glb": "vfx_library/glb/vfx_lightning_bolt.glb",
+    "glb_bytes": 17716,
+    "rbxmx": "vfx_library/rbxmx/vfx_lightning_bolt.rbxmx"
+  },
+  {
+    "slug": "vfx_fire_flame",
+    "label": "Fire & Embers",
+    "glb": "vfx_library/glb/vfx_fire_flame.glb",
+    "glb_bytes": 26724,
+    "rbxmx": "vfx_library/rbxmx/vfx_fire_flame.rbxmx"
+  },
+  {
+    "slug": "vfx_flowing_water",
+    "label": "Water & Rain",
+    "glb": "vfx_library/glb/vfx_flowing_water.glb",
+    "glb_bytes": 37508,
+    "rbxmx": "vfx_library/rbxmx/vfx_flowing_water.rbxmx"
+  },
+  {
+    "slug": "vfx_rocks_debris",
+    "label": "Rocks & Crater",
+    "glb": "vfx_library/glb/vfx_rocks_debris.glb",
+    "glb_bytes": 41964,
+    "rbxmx": "vfx_library/rbxmx/vfx_rocks_debris.rbxmx"
+  },
+  {
+    "slug": "vfx_gas_smoke_air",
+    "label": "Gas / Smoke / Air",
+    "glb": "vfx_library/glb/vfx_gas_smoke_air.glb",
+    "glb_bytes": 32632,
+    "rbxmx": "vfx_library/rbxmx/vfx_gas_smoke_air.rbxmx"
+  },
+  {
+    "slug": "vfx_shatter_crack",
+    "label": "Shatter & Crack",
+    "glb": "vfx_library/glb/vfx_shatter_crack.glb",
+    "glb_bytes": 31416,
+    "rbxmx": "vfx_library/rbxmx/vfx_shatter_crack.rbxmx"
+  },
+  {
+    "slug": "vfx_bobbing_float",
+    "label": "Bobbing / Float",
+    "glb": "vfx_library/glb/vfx_bobbing_float.glb",
+    "glb_bytes": 50412,
+    "rbxmx": "vfx_library/rbxmx/vfx_bobbing_float.rbxmx"
+  },
+  {
+    "slug": "vfx_burn_smoke_char",
+    "label": "Burn / Smoke / Char",
+    "glb": "vfx_library/glb/vfx_burn_smoke_char.glb",
+    "glb_bytes": 37656,
+    "rbxmx": "vfx_library/rbxmx/vfx_burn_smoke_char.rbxmx"
+  },
+  {
+    "slug": "vfx_power_aura",
+    "label": "Power Aura",
+    "glb": "vfx_library/glb/vfx_power_aura.glb",
+    "glb_bytes": 25404,
+    "rbxmx": "vfx_library/rbxmx/vfx_power_aura.rbxmx"
+  },
+  {
+    "slug": "vfx_portal_vortex",
+    "label": "Portal Vortex",
+    "glb": "vfx_library/glb/vfx_portal_vortex.glb",
+    "glb_bytes": 32576,
+    "rbxmx": "vfx_library/rbxmx/vfx_portal_vortex.rbxmx"
+  },
+  {
+    "slug": "vfx_shockwave_impact",
+    "label": "Shockwave Impact",
+    "glb": "vfx_library/glb/vfx_shockwave_impact.glb",
+    "glb_bytes": 32456,
+    "rbxmx": "vfx_library/rbxmx/vfx_shockwave_impact.rbxmx"
+  }
+]

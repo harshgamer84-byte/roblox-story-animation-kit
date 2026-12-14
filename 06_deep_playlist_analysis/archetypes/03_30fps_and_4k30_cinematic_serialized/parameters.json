@@ -1,0 +1,162 @@
+{
+  "archetype_slug": "03_30fps_and_4k30_cinematic_serialized",
+  "title": "Archetype 03 \u2014 30 FPS & 4K30 Cinematic Serialized Storytellers",
+  "playlist_video_count": 37,
+  "unique_channels": 18,
+  "expanded_channel_videos_count": 214,
+  "total_playlist_views": 80702748,
+  "total_expanded_views": 4154219,
+  "share_60fps_pct": 16.2,
+  "share_4k_pct": 24.3,
+  "share_emoji_title_pct": 67.6,
+  "share_en_subs_pct": 100.0,
+  "duration_s": {
+    "n": 37,
+    "min": 103.0,
+    "p25": 146.0,
+    "median": 166.0,
+    "p75": 177.0,
+    "max": 179.0,
+    "mean": 158.081
+  },
+  "view_count": {
+    "n": 37,
+    "min": 15333,
+    "p25": 392331.0,
+    "median": 766632.0,
+    "p75": 2179161.0,
+    "max": 20255864,
+    "mean": 2181155.351
+  },
+  "expanded_view_count": {
+    "n": 24,
+    "min": 919,
+    "p25": 22250.0,
+    "median": 89500.0,
+    "p75": 160000.0,
+    "max": 1500000,
+    "mean": 173092.458
+  },
+  "like_rate_pct": {
+    "n": 37,
+    "min": 1.332,
+    "p25": 2.147,
+    "median": 2.643,
+    "p75": 3.07,
+    "max": 4.4,
+    "mean": 2.629
+  },
+  "comment_rate_pct": {
+    "n": 37,
+    "min": 0.007,
+    "p25": 0.014,
+    "median": 0.031,
+    "p75": 0.065,
+    "max": 1.094,
+    "mean": 0.072
+  },
+  "fps": {
+    "n": 37,
+    "min": 24.0,
+    "p25": 30.0,
+    "median": 30.0,
+    "p75": 30.0,
+    "max": 60.0,
+    "mean": 33.892
+  },
+  "max_tbr_kbps": {
+    "n": 37,
+    "min": 2455.0,
+    "p25": 5190.5,
+    "median": 5722.9,
+    "p75": 6232.0,
+    "max": 18905.4,
+    "mean": 8580.714
+  },
+  "title_word_count": {
+    "n": 37,
+    "min": 2,
+    "p25": 7.0,
+    "median": 9.0,
+    "p75": 13.0,
+    "max": 19,
+    "mean": 9.486
+  },
+  "heatmap_hook_0_10": {
+    "n": 21,
+    "min": 0.19,
+    "p25": 0.217,
+    "median": 0.258,
+    "p75": 0.279,
+    "max": 0.399,
+    "mean": 0.26
+  },
+  "heatmap_mid_peak_pos": {
+    "n": 21,
+    "min": 0.15,
+    "p25": 0.15,
+    "median": 0.15,
+    "p75": 0.15,
+    "max": 0.75,
+    "mean": 0.182
+  },
+  "heatmap_mid_peak_val": {
+    "n": 21,
+    "min": 0.008,
+    "p25": 0.028,
+    "median": 0.036,
+    "p75": 0.063,
+    "max": 0.109,
+    "mean": 0.047
+  },
+  "heatmap_end_15": {
+    "n": 21,
+    "min": 0.001,
+    "p25": 0.008,
+    "median": 0.024,
+    "p75": 0.051,
+    "max": 0.131,
+    "mean": 0.034
+  },
+  "heatmap_end_surge_ratio": {
+    "n": 21,
+    "min": 0.332,
+    "p25": 0.727,
+    "median": 1.761,
+    "p75": 8.085,
+    "max": 33.321,
+    "mean": 6.608
+  },
+  "codecs": {
+    "vp09": 28,
+    "avc1": 9
+  },
+  "resolutions": {
+    "1080x1920": 26,
+    "2160x3840": 9,
+    "1080x1440": 2
+  },
+  "channels": [
+    "rofusion",
+    "Ryo",
+    "Haro Talks",
+    "Kyreblx",
+    "OrangeJuiceRoblox",
+    "itsRedBear",
+    "PS44MOVIES",
+    "ZerO",
+    "Loremaxing",
+    "Negustory",
+    "YellowBoys",
+    "HeroStories",
+    "Let Me Explain Blox",
+    "Horizana's Stories",
+    "N0vix",
+    "MIRO",
+    "Jackson",
+    "BucketClip"
+  ],
+  "why_viral": "Proves 60 FPS is NOT mandatory to go viral (2M-20M views at 30 FPS!): compensates with 4K cinematic rendering (ZerO, OrangeJuiceRoblox), heavy particle VFX, dramatic depth-of-field, explicit 'In this world...' titles, and multi-part Part 1-7 cliffhanger sagas.",
+  "lighting_style": "High-contrast cinematic chiaroscuro, sunset/dusk skies, strong emissive glow/bloom, moody color grading",
+  "pacing_profile": "Slightly longer 2.4-3.8s cinematic beats, dramatic slow-mo reveals, hard cliffhanger endings"
+}

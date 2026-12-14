@@ -1,0 +1,27 @@
+{
+  "version": "4.0",
+  "expression_triggers": {
+    "neutral_blink": {"interval_s": [2.6, 4.2], "closed_s": 0.08, "pupil_scale": 1.0, "brow_deg": 0},
+    "shock_wide": {"lead_before_audio_s": 0.05, "hold_s": [0.45, 0.90], "pupil_scale": 0.70, "sclera_scale": 1.25, "brow_y_offset_m": 0.035, "mouth": "O_tall"},
+    "deadpan_half_lid": {"snap_frames": 1, "lid_cover_pct": 55, "brow_deg": 0, "mouth": "flat_tight"},
+    "angry_glare": {"ease_s": 0.10, "brow_deg": -22, "lower_lid_pct": 20, "mouth": "grit_or_shout"},
+    "smug_smirk": {"hold_s": [0.8, 1.4], "brow_l_deg": 15, "brow_r_deg": -8, "mouth": "asym_smirk"},
+    "fear_tremble": {"jitter_px": 1.5, "jitter_hz": 12, "pupil_scale": 0.65, "brow_deg": 18, "mouth": "wavy_open"},
+    "sad_betrayed": {"ease_s": 0.40, "brow_deg": 18, "lid_cover_pct": 35, "head_pitch_deg": 24, "tear_mesh": true}
+  },
+  "hair_flow_physics": {
+    "lag_frames_at_60fps": 4,
+    "idle_breeze": {"back_pitch_deg": [4, 10], "side_splay_deg": 3, "freq_hz": 0.7},
+    "walk_cycle": {"back_pitch_deg": 8, "side_splay_deg": 4, "freq_hz": 2.0},
+    "sprint_run": {"back_pitch_deg": [32, 45], "side_splay_deg": 12, "freq_hz": 4.2},
+    "jump_ascent": {"back_pitch_deg": -18, "side_splay_deg": 5},
+    "fall_descent": {"back_pitch_deg": 52, "side_splay_deg": 28},
+    "whip_head_turn": {"lag_s": 0.07, "overshoot_deg": 18, "damp_s": 0.25},
+    "power_aura_updraft": {"back_pitch_deg": [45, 68], "side_splay_deg": [28, 40], "freq_hz": 10.0}
+  },
+  "body_acting_situations": [
+    "idle_breathing", "casual_dialogue", "pointing_accuse", "shock_recoil",
+    "walk_normal", "sprint_run", "power_up_aura", "betrayal_slump",
+    "horror_creep", "melee_strike", "levitation_bob", "laughing_mock"
+  ]
+}
