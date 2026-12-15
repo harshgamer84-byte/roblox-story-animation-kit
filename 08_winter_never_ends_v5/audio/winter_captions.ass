@@ -1,0 +1,245 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,CVE archivo-800,74,&H00FFFFFF,&H00FFFFFF,&H00080D14,&HA0000000,0,0,0,0,100,100,1,0,1,7,3,2,60,60,508,1
+Style: Tag,CVE archivo-800,34,&H00FFFFFF,&H00FFFFFF,&H00080D14,&HA0000000,0,0,0,0,100,100,3,0,1,5,2,2,60,60,617,1
+Style: Badge,CVE anton-400,68,&H00FFFFFF,&H00FFFFFF,&H00080D14,&H90000000,0,0,0,0,100,100,4,0,1,6,3,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.27,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}IN{\c&H00FFFFFF&\fscx100\fscy100} THIS TOWN,
+Dialogue: 0,0:00:00.27,0:00:00.52,Cap,,0,0,0,,{\fscx100}IN {\c&H00FDE6BA&\fscx112\fscy113}THIS{\c&H00FFFFFF&\fscx100\fscy100} TOWN,
+Dialogue: 0,0:00:00.52,0:00:00.90,Cap,,0,0,0,,{\fscx100}IN THIS {\c&H00FDE6BA&\fscx112\fscy113}TOWN,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:00.90,0:00:01.23,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}WINTER{\c&H00FFFFFF&\fscx100\fscy100} DROPS TO
+Dialogue: 0,0:00:01.23,0:00:01.53,Cap,,0,0,0,,{\fscx100}WINTER {\c&H00FDE6BA&\fscx112\fscy113}DROPS{\c&H00FFFFFF&\fscx100\fscy100} TO
+Dialogue: 0,0:00:01.53,0:00:01.69,Cap,,0,0,0,,{\fscx100}WINTER DROPS {\c&H00FDE6BA&\fscx112\fscy113}TO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.69,0:00:01.99,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}MINUS{\c&H00FFFFFF&\fscx100\fscy100} FORTY— AND
+Dialogue: 0,0:00:01.99,0:00:02.41,Cap,,0,0,0,,{\fscx100}MINUS {\c&H00FDE6BA&\fscx112\fscy113}FORTY—{\c&H00FFFFFF&\fscx100\fscy100} AND
+Dialogue: 0,0:00:02.41,0:00:02.62,Cap,,0,0,0,,{\fscx100}MINUS FORTY— {\c&H00FDE6BA&\fscx112\fscy113}AND{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.62,0:00:03.04,Cap,,0,0,0,,{\fscx88}{\c&H00FDE6BA&\fscx99\fscy113}BREAKING{\c&H00FFFFFF&\fscx88\fscy100} THREE SNOW
+Dialogue: 0,0:00:03.04,0:00:03.33,Cap,,0,0,0,,{\fscx88}BREAKING {\c&H00FDE6BA&\fscx99\fscy113}THREE{\c&H00FFFFFF&\fscx88\fscy100} SNOW
+Dialogue: 0,0:00:03.33,0:00:03.58,Cap,,0,0,0,,{\fscx88}BREAKING THREE {\c&H00FDE6BA&\fscx99\fscy113}SNOW{\c&H00FFFFFF&\fscx88\fscy100}
+Dialogue: 0,0:00:03.58,0:00:03.88,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}RULES{\c&H00FFFFFF&\fscx100\fscy100} WILL GET
+Dialogue: 0,0:00:03.88,0:00:04.13,Cap,,0,0,0,,{\fscx100}RULES {\c&H00FDE6BA&\fscx112\fscy113}WILL{\c&H00FFFFFF&\fscx100\fscy100} GET
+Dialogue: 0,0:00:04.13,0:00:04.34,Cap,,0,0,0,,{\fscx100}RULES WILL {\c&H00FDE6BA&\fscx112\fscy113}GET{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.34,0:00:04.55,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}YOU{\c&H00FFFFFF&\fscx100\fscy100} ERASED FROM
+Dialogue: 0,0:00:04.55,0:00:04.88,Cap,,0,0,0,,{\fscx100}YOU {\c&H00FDE6BA&\fscx112\fscy113}ERASED{\c&H00FFFFFF&\fscx100\fscy100} FROM
+Dialogue: 0,0:00:04.88,0:00:05.13,Cap,,0,0,0,,{\fscx100}YOU ERASED {\c&H00FDE6BA&\fscx112\fscy113}FROM{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.13,0:00:05.34,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}THE{\c&H00FFFFFF&\fscx100\fscy100} MAP.
+Dialogue: 0,0:00:05.34,0:00:05.68,Cap,,0,0,0,,{\fscx100}THE {\c&H00FDE6BA&\fscx112\fscy113}MAP.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.80,0:00:06.11,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}RULE{\c&H00FFFFFF&\fscx100\fscy100} ONE: NEVER
+Dialogue: 0,0:00:06.11,0:00:06.37,Cap,,0,0,0,,{\fscx100}RULE {\c&H00FDE6BA&\fscx112\fscy113}ONE:{\c&H00FFFFFF&\fscx100\fscy100} NEVER
+Dialogue: 0,0:00:06.37,0:00:06.73,Cap,,0,0,0,,{\fscx100}RULE ONE: {\c&H00FDE6BA&\fscx112\fscy113}NEVER{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.73,0:00:07.09,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}CARRY{\c&H00FFFFFF&\fscx100\fscy100} GLASS INTO
+Dialogue: 0,0:00:07.09,0:00:07.46,Cap,,0,0,0,,{\fscx100}CARRY {\c&H00FDE6BA&\fscx112\fscy113}GLASS{\c&H00FFFFFF&\fscx100\fscy100} INTO
+Dialogue: 0,0:00:07.46,0:00:07.77,Cap,,0,0,0,,{\fscx100}CARRY GLASS {\c&H00FDE6BA&\fscx112\fscy113}INTO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.77,0:00:08.03,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}THE{\c&H00FFFFFF&\fscx100\fscy100} PINES. EVEN
+Dialogue: 0,0:00:08.03,0:00:08.55,Cap,,0,0,0,,{\fscx100}THE {\c&H00FDE6BA&\fscx112\fscy113}PINES.{\c&H00FFFFFF&\fscx100\fscy100} EVEN
+Dialogue: 0,0:00:08.55,0:00:08.86,Cap,,0,0,0,,{\fscx100}THE PINES. {\c&H00FDE6BA&\fscx112\fscy113}EVEN{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.86,0:00:09.01,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}A{\c&H00FFFFFF&\fscx100\fscy100} TINY LENS
+Dialogue: 0,0:00:09.01,0:00:09.32,Cap,,0,0,0,,{\fscx100}A {\c&H00FDE6BA&\fscx112\fscy113}TINY{\c&H00FFFFFF&\fscx100\fscy100} LENS
+Dialogue: 0,0:00:09.32,0:00:09.63,Cap,,0,0,0,,{\fscx100}A TINY {\c&H00FDE6BA&\fscx112\fscy113}LENS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.63,0:00:10.15,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}REFLECTS{\c&H00FFFFFF&\fscx100\fscy100} THE PALE
+Dialogue: 0,0:00:10.15,0:00:10.41,Cap,,0,0,0,,{\fscx100}REFLECTS {\c&H00FDE6BA&\fscx112\fscy113}THE{\c&H00FFFFFF&\fscx100\fscy100} PALE
+Dialogue: 0,0:00:10.41,0:00:10.72,Cap,,0,0,0,,{\fscx100}REFLECTS THE {\c&H00FDE6BA&\fscx112\fscy113}PALE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.72,0:00:11.14,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}SUN.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.60,0:00:11.88,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}RULE{\c&H00FFFFFF&\fscx100\fscy100} TWO: NEVER
+Dialogue: 0,0:00:11.88,0:00:12.11,Cap,,0,0,0,,{\fscx100}RULE {\c&H00FDE6BA&\fscx112\fscy113}TWO:{\c&H00FFFFFF&\fscx100\fscy100} NEVER
+Dialogue: 0,0:00:12.11,0:00:12.44,Cap,,0,0,0,,{\fscx100}RULE TWO: {\c&H00FDE6BA&\fscx112\fscy113}NEVER{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.44,0:00:12.67,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}LET{\c&H00FFFFFF&\fscx100\fscy100} YOUR BREATH
+Dialogue: 0,0:00:12.67,0:00:12.95,Cap,,0,0,0,,{\fscx100}LET {\c&H00FDE6BA&\fscx112\fscy113}YOUR{\c&H00FFFFFF&\fscx100\fscy100} BREATH
+Dialogue: 0,0:00:12.95,0:00:13.32,Cap,,0,0,0,,{\fscx100}LET YOUR {\c&H00FDE6BA&\fscx112\fscy113}BREATH{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.32,0:00:13.60,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}TURN{\c&H00FFFFFF&\fscx100\fscy100} TO STEAM.
+Dialogue: 0,0:00:13.60,0:00:13.78,Cap,,0,0,0,,{\fscx100}TURN {\c&H00FDE6BA&\fscx112\fscy113}TO{\c&H00FFFFFF&\fscx100\fscy100} STEAM.
+Dialogue: 0,0:00:13.78,0:00:14.25,Cap,,0,0,0,,{\fscx100}TURN TO {\c&H00FDE6BA&\fscx112\fscy113}STEAM.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.25,0:00:14.43,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}IN{\c&H00FFFFFF&\fscx100\fscy100} THIS FOREST,
+Dialogue: 0,0:00:14.43,0:00:14.71,Cap,,0,0,0,,{\fscx100}IN {\c&H00FDE6BA&\fscx112\fscy113}THIS{\c&H00FFFFFF&\fscx100\fscy100} FOREST,
+Dialogue: 0,0:00:14.71,0:00:15.22,Cap,,0,0,0,,{\fscx100}IN THIS {\c&H00FDE6BA&\fscx112\fscy113}FOREST,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.22,0:00:15.55,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}WHITE{\c&H00FFFFFF&\fscx100\fscy100} MIST MEANS
+Dialogue: 0,0:00:15.55,0:00:15.83,Cap,,0,0,0,,{\fscx100}WHITE {\c&H00FDE6BA&\fscx112\fscy113}MIST{\c&H00FFFFFF&\fscx100\fscy100} MEANS
+Dialogue: 0,0:00:15.83,0:00:16.15,Cap,,0,0,0,,{\fscx100}WHITE MIST {\c&H00FDE6BA&\fscx112\fscy113}MEANS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.15,0:00:16.57,Cap,,0,0,0,,{\fscx87}{\c&H00FDE6BA&\fscx98\fscy113}SOMEONE{\c&H00FFFFFF&\fscx87\fscy100} IS WATCHING.
+Dialogue: 0,0:00:16.57,0:00:16.76,Cap,,0,0,0,,{\fscx87}SOMEONE {\c&H00FDE6BA&\fscx98\fscy113}IS{\c&H00FFFFFF&\fscx87\fscy100} WATCHING.
+Dialogue: 0,0:00:16.76,0:00:17.36,Cap,,0,0,0,,{\fscx87}SOMEONE IS {\c&H00FDE6BA&\fscx98\fscy113}WATCHING.{\c&H00FFFFFF&\fscx87\fscy100}
+Dialogue: 0,0:00:17.50,0:00:17.78,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}RULE{\c&H00FFFFFF&\fscx100\fscy100} THREE: IF
+Dialogue: 0,0:00:17.78,0:00:18.10,Cap,,0,0,0,,{\fscx100}RULE {\c&H00FDE6BA&\fscx112\fscy113}THREE:{\c&H00FFFFFF&\fscx100\fscy100} IF
+Dialogue: 0,0:00:18.10,0:00:18.29,Cap,,0,0,0,,{\fscx100}RULE THREE: {\c&H00FDE6BA&\fscx112\fscy113}IF{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.29,0:00:18.52,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}YOU{\c&H00FFFFFF&\fscx100\fscy100} SEE A
+Dialogue: 0,0:00:18.52,0:00:18.75,Cap,,0,0,0,,{\fscx100}YOU {\c&H00FDE6BA&\fscx112\fscy113}SEE{\c&H00FFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:18.75,0:00:18.89,Cap,,0,0,0,,{\fscx100}YOU SEE {\c&H00FDE6BA&\fscx112\fscy113}A{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.89,0:00:19.21,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}QUIET{\c&H00FFFFFF&\fscx100\fscy100} FARMER STEP
+Dialogue: 0,0:00:19.21,0:00:19.58,Cap,,0,0,0,,{\fscx100}QUIET {\c&H00FDE6BA&\fscx112\fscy113}FARMER{\c&H00FFFFFF&\fscx100\fscy100} STEP
+Dialogue: 0,0:00:19.58,0:00:19.86,Cap,,0,0,0,,{\fscx100}QUIET FARMER {\c&H00FDE6BA&\fscx112\fscy113}STEP{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.86,0:00:20.14,Cap,,0,0,0,,{\fscx86}{\c&H00FDE6BA&\fscx97\fscy113}INTO{\c&H00FFFFFF&\fscx86\fscy100} THE SNOWDRIFTS...
+Dialogue: 0,0:00:20.14,0:00:20.37,Cap,,0,0,0,,{\fscx86}INTO {\c&H00FDE6BA&\fscx97\fscy113}THE{\c&H00FFFFFF&\fscx86\fscy100} SNOWDRIFTS...
+Dialogue: 0,0:00:20.37,0:00:21.07,Cap,,0,0,0,,{\fscx86}INTO THE {\c&H00FDE6BA&\fscx97\fscy113}SNOWDRIFTS...{\c&H00FFFFFF&\fscx86\fscy100}
+Dialogue: 0,0:00:21.07,0:00:21.35,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}TURN{\c&H00FFFFFF&\fscx100\fscy100} YOUR WHOLE
+Dialogue: 0,0:00:21.35,0:00:21.62,Cap,,0,0,0,,{\fscx100}TURN {\c&H00FDE6BA&\fscx112\fscy113}YOUR{\c&H00FFFFFF&\fscx100\fscy100} WHOLE
+Dialogue: 0,0:00:21.62,0:00:21.95,Cap,,0,0,0,,{\fscx100}TURN YOUR {\c&H00FDE6BA&\fscx112\fscy113}WHOLE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:21.95,0:00:22.23,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}ARMY{\c&H00FFFFFF&\fscx100\fscy100} AROUND.
+Dialogue: 0,0:00:22.23,0:00:22.74,Cap,,0,0,0,,{\fscx100}ARMY {\c&H00FDE6BA&\fscx112\fscy113}AROUND.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:23.40,0:00:27.26,Tag,,0,0,0,,{\c&H003C92FB&}COMMANDER
+Dialogue: 0,0:00:23.40,0:00:23.63,Cap,,0,0,0,,{\fscx100}{\c&H003C92FB&\fscx112\fscy113}IT'S{\c&H00FFFFFF&\fscx100\fscy100} ONE FARMER
+Dialogue: 0,0:00:23.63,0:00:23.85,Cap,,0,0,0,,{\fscx100}IT'S {\c&H003C92FB&\fscx112\fscy113}ONE{\c&H00FFFFFF&\fscx100\fscy100} FARMER
+Dialogue: 0,0:00:23.85,0:00:24.22,Cap,,0,0,0,,{\fscx100}IT'S ONE {\c&H003C92FB&\fscx112\fscy113}FARMER{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:24.22,0:00:24.49,Cap,,0,0,0,,{\fscx100}{\c&H003C92FB&\fscx112\fscy113}WITH{\c&H00FFFFFF&\fscx100\fscy100} AN OLD
+Dialogue: 0,0:00:24.49,0:00:24.67,Cap,,0,0,0,,{\fscx100}WITH {\c&H003C92FB&\fscx112\fscy113}AN{\c&H00FFFFFF&\fscx100\fscy100} OLD
+Dialogue: 0,0:00:24.67,0:00:24.90,Cap,,0,0,0,,{\fscx100}WITH AN {\c&H003C92FB&\fscx112\fscy113}OLD{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:24.90,0:00:25.26,Cap,,0,0,0,,{\fscx90}{\c&H003C92FB&\fscx101\fscy113}WOODEN{\c&H00FFFFFF&\fscx90\fscy100} RIFLE. MARCH
+Dialogue: 0,0:00:25.26,0:00:25.72,Cap,,0,0,0,,{\fscx90}WOODEN {\c&H003C92FB&\fscx101\fscy113}RIFLE.{\c&H00FFFFFF&\fscx90\fscy100} MARCH
+Dialogue: 0,0:00:25.72,0:00:26.03,Cap,,0,0,0,,{\fscx90}WOODEN RIFLE. {\c&H003C92FB&\fscx101\fscy113}MARCH{\c&H00FFFFFF&\fscx90\fscy100}
+Dialogue: 0,0:00:26.03,0:00:26.44,Cap,,0,0,0,,{\fscx84}{\c&H003C92FB&\fscx94\fscy113}THROUGH{\c&H00FFFFFF&\fscx84\fscy100} THE TREELINE.
+Dialogue: 0,0:00:26.44,0:00:26.67,Cap,,0,0,0,,{\fscx84}THROUGH {\c&H003C92FB&\fscx94\fscy113}THE{\c&H00FFFFFF&\fscx84\fscy100} TREELINE.
+Dialogue: 0,0:00:26.67,0:00:27.26,Cap,,0,0,0,,{\fscx84}THROUGH THE {\c&H003C92FB&\fscx94\fscy113}TREELINE.{\c&H00FFFFFF&\fscx84\fscy100}
+Dialogue: 0,0:00:28.00,0:00:28.30,Cap,,0,0,0,,{\fscx80}{\c&H00FDE6BA&\fscx90\fscy113}FIVE{\c&H00FFFFFF&\fscx80\fscy100} HUNDRED THOUSAND
+Dialogue: 0,0:00:28.30,0:00:28.75,Cap,,0,0,0,,{\fscx80}FIVE {\c&H00FDE6BA&\fscx90\fscy113}HUNDRED{\c&H00FFFFFF&\fscx80\fscy100} THOUSAND
+Dialogue: 0,0:00:28.75,0:00:29.25,Cap,,0,0,0,,{\fscx80}FIVE HUNDRED {\c&H00FDE6BA&\fscx90\fscy113}THOUSAND{\c&H00FFFFFF&\fscx80\fscy100}
+Dialogue: 0,0:00:29.25,0:00:29.74,Cap,,0,0,0,,{\fscx89}{\c&H00FDE6BA&\fscx100\fscy113}SOLDIERS{\c&H00FFFFFF&\fscx89\fscy100} IGNORED ALL
+Dialogue: 0,0:00:29.74,0:00:30.19,Cap,,0,0,0,,{\fscx89}SOLDIERS {\c&H00FDE6BA&\fscx100\fscy113}IGNORED{\c&H00FFFFFF&\fscx89\fscy100} ALL
+Dialogue: 0,0:00:30.19,0:00:30.44,Cap,,0,0,0,,{\fscx89}SOLDIERS IGNORED {\c&H00FDE6BA&\fscx100\fscy113}ALL{\c&H00FFFFFF&\fscx89\fscy100}
+Dialogue: 0,0:00:30.44,0:00:30.79,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}THREE{\c&H00FFFFFF&\fscx100\fscy100} RULES.
+Dialogue: 0,0:00:30.79,0:00:31.29,Cap,,0,0,0,,{\fscx100}THREE {\c&H00FDE6BA&\fscx112\fscy113}RULES.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:31.50,0:00:31.72,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}OUT{\c&H00FFFFFF&\fscx100\fscy100} IN THE
+Dialogue: 0,0:00:31.72,0:00:31.90,Cap,,0,0,0,,{\fscx100}OUT {\c&H00FDE6BA&\fscx112\fscy113}IN{\c&H00FFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:31.90,0:00:32.12,Cap,,0,0,0,,{\fscx100}OUT IN {\c&H00FDE6BA&\fscx112\fscy113}THE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:32.12,0:00:32.47,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}FROZEN{\c&H00FFFFFF&\fscx100\fscy100} WOODS OF
+Dialogue: 0,0:00:32.47,0:00:32.78,Cap,,0,0,0,,{\fscx100}FROZEN {\c&H00FDE6BA&\fscx112\fscy113}WOODS{\c&H00FFFFFF&\fscx100\fscy100} OF
+Dialogue: 0,0:00:32.78,0:00:32.96,Cap,,0,0,0,,{\fscx100}FROZEN WOODS {\c&H00FDE6BA&\fscx112\fscy113}OF{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:32.96,0:00:33.45,Cap,,0,0,0,,{\fscx97}{\c&H00FDE6BA&\fscx109\fscy113}KOLLAA,{\c&H00FFFFFF&\fscx97\fscy100} THE FARMER
+Dialogue: 0,0:00:33.45,0:00:33.67,Cap,,0,0,0,,{\fscx97}KOLLAA, {\c&H00FDE6BA&\fscx109\fscy113}THE{\c&H00FFFFFF&\fscx97\fscy100} FARMER
+Dialogue: 0,0:00:33.67,0:00:34.02,Cap,,0,0,0,,{\fscx97}KOLLAA, THE {\c&H00FDE6BA&\fscx109\fscy113}FARMER{\c&H00FFFFFF&\fscx97\fscy100}
+Dialogue: 0,0:00:34.02,0:00:34.24,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}PUT{\c&H00FFFFFF&\fscx100\fscy100} ON A
+Dialogue: 0,0:00:34.24,0:00:34.42,Cap,,0,0,0,,{\fscx100}PUT {\c&H00FDE6BA&\fscx112\fscy113}ON{\c&H00FFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:34.42,0:00:34.55,Cap,,0,0,0,,{\fscx100}PUT ON {\c&H00FDE6BA&\fscx112\fscy113}A{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:34.55,0:00:34.86,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}PLAIN{\c&H00FFFFFF&\fscx100\fscy100} WHITE COAT
+Dialogue: 0,0:00:34.86,0:00:35.17,Cap,,0,0,0,,{\fscx100}PLAIN {\c&H00FDE6BA&\fscx112\fscy113}WHITE{\c&H00FFFFFF&\fscx100\fscy100} COAT
+Dialogue: 0,0:00:35.17,0:00:35.44,Cap,,0,0,0,,{\fscx100}PLAIN WHITE {\c&H00FDE6BA&\fscx112\fscy113}COAT{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:35.44,0:00:35.66,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}AND{\c&H00FFFFFF&\fscx100\fscy100} VANISHED.
+Dialogue: 0,0:00:35.66,0:00:36.23,Cap,,0,0,0,,{\fscx100}AND {\c&H00FDE6BA&\fscx112\fscy113}VANISHED.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:36.80,0:00:37.00,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}HE{\c&H00FFFFFF&\fscx100\fscy100} THREW AWAY
+Dialogue: 0,0:00:37.00,0:00:37.34,Cap,,0,0,0,,{\fscx100}HE {\c&H00FDE6BA&\fscx112\fscy113}THREW{\c&H00FFFFFF&\fscx100\fscy100} AWAY
+Dialogue: 0,0:00:37.34,0:00:37.63,Cap,,0,0,0,,{\fscx100}HE THREW {\c&H00FDE6BA&\fscx112\fscy113}AWAY{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:37.63,0:00:37.98,Cap,,0,0,0,,{\fscx94}{\c&H00FDE6BA&\fscx106\fscy113}EVERY{\c&H00FFFFFF&\fscx94\fscy100} SCOPE— USING
+Dialogue: 0,0:00:37.98,0:00:38.47,Cap,,0,0,0,,{\fscx94}EVERY {\c&H00FDE6BA&\fscx106\fscy113}SCOPE—{\c&H00FFFFFF&\fscx94\fscy100} USING
+Dialogue: 0,0:00:38.47,0:00:38.81,Cap,,0,0,0,,{\fscx94}EVERY SCOPE— {\c&H00FDE6BA&\fscx106\fscy113}USING{\c&H00FFFFFF&\fscx94\fscy100}
+Dialogue: 0,0:00:38.81,0:00:39.11,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}ONLY{\c&H00FFFFFF&\fscx100\fscy100} COLD IRON
+Dialogue: 0,0:00:39.11,0:00:39.40,Cap,,0,0,0,,{\fscx100}ONLY {\c&H00FDE6BA&\fscx112\fscy113}COLD{\c&H00FFFFFF&\fscx100\fscy100} IRON
+Dialogue: 0,0:00:39.40,0:00:39.69,Cap,,0,0,0,,{\fscx100}ONLY COLD {\c&H00FDE6BA&\fscx112\fscy113}IRON{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:39.69,0:00:40.09,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}SIGHTS{\c&H00FFFFFF&\fscx100\fscy100} SO THE
+Dialogue: 0,0:00:40.09,0:00:40.28,Cap,,0,0,0,,{\fscx100}SIGHTS {\c&H00FDE6BA&\fscx112\fscy113}SO{\c&H00FFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:40.28,0:00:40.53,Cap,,0,0,0,,{\fscx100}SIGHTS SO {\c&H00FDE6BA&\fscx112\fscy113}THE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:40.53,0:00:40.77,Cap,,0,0,0,,{\fscx93}{\c&H00FDE6BA&\fscx105\fscy113}SUN{\c&H00FFFFFF&\fscx93\fscy100} NEVER BETRAYED
+Dialogue: 0,0:00:40.77,0:00:41.12,Cap,,0,0,0,,{\fscx93}SUN {\c&H00FDE6BA&\fscx105\fscy113}NEVER{\c&H00FFFFFF&\fscx93\fscy100} BETRAYED
+Dialogue: 0,0:00:41.12,0:00:41.61,Cap,,0,0,0,,{\fscx93}SUN NEVER {\c&H00FDE6BA&\fscx105\fscy113}BETRAYED{\c&H00FFFFFF&\fscx93\fscy100}
+Dialogue: 0,0:00:41.61,0:00:42.00,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}HIM.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:42.20,0:00:42.38,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}HE{\c&H00FFFFFF&\fscx100\fscy100} PACKED FRESH
+Dialogue: 0,0:00:42.38,0:00:42.75,Cap,,0,0,0,,{\fscx100}HE {\c&H00FDE6BA&\fscx112\fscy113}PACKED{\c&H00FFFFFF&\fscx100\fscy100} FRESH
+Dialogue: 0,0:00:42.75,0:00:43.08,Cap,,0,0,0,,{\fscx100}HE PACKED {\c&H00FDE6BA&\fscx112\fscy113}FRESH{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:43.08,0:00:43.35,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}SNOW{\c&H00FFFFFF&\fscx100\fscy100} INSIDE HIS
+Dialogue: 0,0:00:43.35,0:00:43.72,Cap,,0,0,0,,{\fscx100}SNOW {\c&H00FDE6BA&\fscx112\fscy113}INSIDE{\c&H00FFFFFF&\fscx100\fscy100} HIS
+Dialogue: 0,0:00:43.72,0:00:43.95,Cap,,0,0,0,,{\fscx100}SNOW INSIDE {\c&H00FDE6BA&\fscx112\fscy113}HIS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:43.95,0:00:44.41,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}MOUTH...{\c&H00FFFFFF&\fscx100\fscy100} SO NOT
+Dialogue: 0,0:00:44.41,0:00:44.60,Cap,,0,0,0,,{\fscx100}MOUTH... {\c&H00FDE6BA&\fscx112\fscy113}SO{\c&H00FFFFFF&\fscx100\fscy100} NOT
+Dialogue: 0,0:00:44.60,0:00:44.83,Cap,,0,0,0,,{\fscx100}MOUTH... SO {\c&H00FDE6BA&\fscx112\fscy113}NOT{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:44.83,0:00:45.11,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}EVEN{\c&H00FFFFFF&\fscx100\fscy100} A SINGLE
+Dialogue: 0,0:00:45.11,0:00:45.24,Cap,,0,0,0,,{\fscx100}EVEN {\c&H00FDE6BA&\fscx112\fscy113}A{\c&H00FFFFFF&\fscx100\fscy100} SINGLE
+Dialogue: 0,0:00:45.24,0:00:45.61,Cap,,0,0,0,,{\fscx100}EVEN A {\c&H00FDE6BA&\fscx112\fscy113}SINGLE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:45.61,0:00:45.89,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}PUFF{\c&H00FFFFFF&\fscx100\fscy100} OF BREATH
+Dialogue: 0,0:00:45.89,0:00:46.08,Cap,,0,0,0,,{\fscx100}PUFF {\c&H00FDE6BA&\fscx112\fscy113}OF{\c&H00FFFFFF&\fscx100\fscy100} BREATH
+Dialogue: 0,0:00:46.08,0:00:46.44,Cap,,0,0,0,,{\fscx100}PUFF OF {\c&H00FDE6BA&\fscx112\fscy113}BREATH{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:46.44,0:00:46.72,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}GAVE{\c&H00FFFFFF&\fscx100\fscy100} HIM AWAY.
+Dialogue: 0,0:00:46.72,0:00:46.95,Cap,,0,0,0,,{\fscx100}GAVE {\c&H00FDE6BA&\fscx112\fscy113}HIM{\c&H00FFFFFF&\fscx100\fscy100} AWAY.
+Dialogue: 0,0:00:46.95,0:00:47.37,Cap,,0,0,0,,{\fscx100}GAVE HIM {\c&H00FDE6BA&\fscx112\fscy113}AWAY.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:47.50,0:00:49.52,Tag,,0,0,0,,{\c&H008571FB&}INVADING SCOUT
+Dialogue: 0,0:00:47.50,0:00:47.83,Cap,,0,0,0,,{\fscx100}{\c&H008571FB&\fscx112\fscy113}WAIT—{\c&H00FFFFFF&\fscx100\fscy100} STOP! DID
+Dialogue: 0,0:00:47.83,0:00:48.16,Cap,,0,0,0,,{\fscx100}WAIT— {\c&H008571FB&\fscx112\fscy113}STOP!{\c&H00FFFFFF&\fscx100\fscy100} DID
+Dialogue: 0,0:00:48.16,0:00:48.35,Cap,,0,0,0,,{\fscx100}WAIT— STOP! {\c&H008571FB&\fscx112\fscy113}DID{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:48.35,0:00:48.57,Cap,,0,0,0,,{\fscx92}{\c&H008571FB&\fscx103\fscy113}THAT{\c&H00FFFFFF&\fscx92\fscy100} SNOWBANK JUST
+Dialogue: 0,0:00:48.57,0:00:48.94,Cap,,0,0,0,,{\fscx92}THAT {\c&H008571FB&\fscx103\fscy113}SNOWBANK{\c&H00FFFFFF&\fscx92\fscy100} JUST
+Dialogue: 0,0:00:48.94,0:00:49.16,Cap,,0,0,0,,{\fscx92}THAT SNOWBANK {\c&H008571FB&\fscx103\fscy113}JUST{\c&H00FFFFFF&\fscx92\fscy100}
+Dialogue: 0,0:00:49.16,0:00:49.52,Cap,,0,0,0,,{\fscx100}{\c&H008571FB&\fscx112\fscy113}BLINK?{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:50.40,0:00:50.68,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}THEY{\c&H00FFFFFF&\fscx100\fscy100} CALLED IN
+Dialogue: 0,0:00:50.68,0:00:51.04,Cap,,0,0,0,,{\fscx100}THEY {\c&H00FDE6BA&\fscx112\fscy113}CALLED{\c&H00FFFFFF&\fscx100\fscy100} IN
+Dialogue: 0,0:00:51.04,0:00:51.23,Cap,,0,0,0,,{\fscx100}THEY CALLED {\c&H00FDE6BA&\fscx112\fscy113}IN{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:51.23,0:00:51.74,Cap,,0,0,0,,{\fscx49}{\c&H00FDE6BA&\fscx55\fscy113}ARTILLERY{\c&H00FFFFFF&\fscx49\fscy100} BARRAGES. COUNTER-SNIPERS.
+Dialogue: 0,0:00:51.74,0:00:52.33,Cap,,0,0,0,,{\fscx49}ARTILLERY {\c&H00FDE6BA&\fscx55\fscy113}BARRAGES.{\c&H00FFFFFF&\fscx49\fscy100} COUNTER-SNIPERS.
+Dialogue: 0,0:00:52.33,0:00:53.21,Cap,,0,0,0,,{\fscx49}ARTILLERY BARRAGES. {\c&H00FDE6BA&\fscx55\fscy113}COUNTER-SNIPERS.{\c&H00FFFFFF&\fscx49\fscy100}
+Dialogue: 0,0:00:53.21,0:00:53.58,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}ENTIRE{\c&H00FFFFFF&\fscx100\fscy100} COMPANIES.
+Dialogue: 0,0:00:53.58,0:00:54.22,Cap,,0,0,0,,{\fscx100}ENTIRE {\c&H00FDE6BA&\fscx112\fscy113}COMPANIES.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:54.40,0:00:54.62,Cap,,0,0,0,,{\fscx96}{\c&H00FDE6BA&\fscx108\fscy113}THE{\c&H00FFFFFF&\fscx96\fscy100} SMOKE CLEARED.
+Dialogue: 0,0:00:54.62,0:00:54.93,Cap,,0,0,0,,{\fscx96}THE {\c&H00FDE6BA&\fscx108\fscy113}SMOKE{\c&H00FFFFFF&\fscx96\fscy100} CLEARED.
+Dialogue: 0,0:00:54.93,0:00:55.46,Cap,,0,0,0,,{\fscx96}THE SMOKE {\c&H00FDE6BA&\fscx108\fscy113}CLEARED.{\c&H00FFFFFF&\fscx96\fscy100}
+Dialogue: 0,0:00:55.46,0:00:55.86,Cap,,0,0,0,,{\fscx91}{\c&H00FDE6BA&\fscx102\fscy113}NOTHING{\c&H00FFFFFF&\fscx91\fscy100} MOVED. THEY
+Dialogue: 0,0:00:55.86,0:00:56.31,Cap,,0,0,0,,{\fscx91}NOTHING {\c&H00FDE6BA&\fscx102\fscy113}MOVED.{\c&H00FFFFFF&\fscx91\fscy100} THEY
+Dialogue: 0,0:00:56.31,0:00:56.57,Cap,,0,0,0,,{\fscx91}NOTHING MOVED. {\c&H00FDE6BA&\fscx102\fscy113}THEY{\c&H00FFFFFF&\fscx91\fscy100}
+Dialogue: 0,0:00:56.57,0:00:56.84,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}GAVE{\c&H00FFFFFF&\fscx100\fscy100} THE GHOST
+Dialogue: 0,0:00:56.84,0:00:57.06,Cap,,0,0,0,,{\fscx100}GAVE {\c&H00FDE6BA&\fscx112\fscy113}THE{\c&H00FFFFFF&\fscx100\fscy100} GHOST
+Dialogue: 0,0:00:57.06,0:00:57.37,Cap,,0,0,0,,{\fscx100}GAVE THE {\c&H00FDE6BA&\fscx112\fscy113}GHOST{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:57.37,0:00:57.50,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}A{\c&H00FFFFFF&\fscx100\fscy100} NAME: THE
+Dialogue: 0,0:00:57.50,0:00:57.77,Cap,,0,0,0,,{\fscx100}A {\c&H00FDE6BA&\fscx112\fscy113}NAME:{\c&H00FFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:57.77,0:00:57.99,Cap,,0,0,0,,{\fscx100}A NAME: {\c&H00FDE6BA&\fscx112\fscy113}THE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:57.99,0:00:58.30,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}WHITE{\c&H00FFFFFF&\fscx100\fscy100} DEATH.
+Dialogue: 0,0:00:58.30,0:00:58.74,Cap,,0,0,0,,{\fscx100}WHITE {\c&H00FDE6BA&\fscx112\fscy113}DEATH.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:01:01.00,0:01:01.16,Cap,,0,0,0,,{\fscx95}{\c&H00FDE6BA&\fscx107\fscy113}ON{\c&H00FFFFFF&\fscx95\fscy100} DAY NINETY-EIGHT,
+Dialogue: 0,0:01:01.16,0:01:01.36,Cap,,0,0,0,,{\fscx95}ON {\c&H00FDE6BA&\fscx107\fscy113}DAY{\c&H00FFFFFF&\fscx95\fscy100} NINETY-EIGHT,
+Dialogue: 0,0:01:01.36,0:01:02.01,Cap,,0,0,0,,{\fscx95}ON DAY {\c&H00FDE6BA&\fscx107\fscy113}NINETY-EIGHT,{\c&H00FFFFFF&\fscx95\fscy100}
+Dialogue: 0,0:01:02.01,0:01:02.18,Cap,,0,0,0,,{\fscx96}{\c&H00FDE6BA&\fscx108\fscy113}AN{\c&H00FFFFFF&\fscx96\fscy100} EXPLOSIVE ROUND
+Dialogue: 0,0:01:02.18,0:01:02.62,Cap,,0,0,0,,{\fscx96}AN {\c&H00FDE6BA&\fscx108\fscy113}EXPLOSIVE{\c&H00FFFFFF&\fscx96\fscy100} ROUND
+Dialogue: 0,0:01:02.62,0:01:02.91,Cap,,0,0,0,,{\fscx96}AN EXPLOSIVE {\c&H00FDE6BA&\fscx108\fscy113}ROUND{\c&H00FFFFFF&\fscx96\fscy100}
+Dialogue: 0,0:01:02.91,0:01:03.27,Cap,,0,0,0,,{\fscx93}{\c&H00FDE6BA&\fscx105\fscy113}FINALLY{\c&H00FFFFFF&\fscx93\fscy100} BROUGHT HIM
+Dialogue: 0,0:01:03.27,0:01:03.64,Cap,,0,0,0,,{\fscx93}FINALLY {\c&H00FDE6BA&\fscx105\fscy113}BROUGHT{\c&H00FFFFFF&\fscx93\fscy100} HIM
+Dialogue: 0,0:01:03.64,0:01:03.84,Cap,,0,0,0,,{\fscx93}FINALLY BROUGHT {\c&H00FDE6BA&\fscx105\fscy113}HIM{\c&H00FFFFFF&\fscx93\fscy100}
+Dialogue: 0,0:01:03.84,0:01:04.20,Cap,,0,0,0,,{\fscx75}{\c&H00FDE6BA&\fscx84\fscy113}DOWN.{\c&H00FFFFFF&\fscx75\fscy100} EVERYONE THOUGHT
+Dialogue: 0,0:01:04.20,0:01:04.61,Cap,,0,0,0,,{\fscx75}DOWN. {\c&H00FDE6BA&\fscx84\fscy113}EVERYONE{\c&H00FFFFFF&\fscx75\fscy100} THOUGHT
+Dialogue: 0,0:01:04.61,0:01:04.97,Cap,,0,0,0,,{\fscx75}DOWN. EVERYONE {\c&H00FDE6BA&\fscx84\fscy113}THOUGHT{\c&H00FFFFFF&\fscx75\fscy100}
+Dialogue: 0,0:01:04.97,0:01:05.18,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}THE{\c&H00FFFFFF&\fscx100\fscy100} WINTER RULES
+Dialogue: 0,0:01:05.18,0:01:05.50,Cap,,0,0,0,,{\fscx100}THE {\c&H00FDE6BA&\fscx112\fscy113}WINTER{\c&H00FFFFFF&\fscx100\fscy100} RULES
+Dialogue: 0,0:01:05.50,0:01:05.78,Cap,,0,0,0,,{\fscx100}THE WINTER {\c&H00FDE6BA&\fscx112\fscy113}RULES{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:01:05.78,0:01:06.03,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}WERE{\c&H00FFFFFF&\fscx100\fscy100} OVER.
+Dialogue: 0,0:01:06.03,0:01:06.39,Cap,,0,0,0,,{\fscx100}WERE {\c&H00FDE6BA&\fscx112\fscy113}OVER.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:01:06.55,0:01:06.83,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}SEVEN{\c&H00FFFFFF&\fscx100\fscy100} DAYS LATER,
+Dialogue: 0,0:01:06.83,0:01:07.07,Cap,,0,0,0,,{\fscx100}SEVEN {\c&H00FDE6BA&\fscx112\fscy113}DAYS{\c&H00FFFFFF&\fscx100\fscy100} LATER,
+Dialogue: 0,0:01:07.07,0:01:07.46,Cap,,0,0,0,,{\fscx100}SEVEN DAYS {\c&H00FDE6BA&\fscx112\fscy113}LATER,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:01:07.46,0:01:07.62,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}HE{\c&H00FFFFFF&\fscx100\fscy100} OPENED HIS
+Dialogue: 0,0:01:07.62,0:01:07.94,Cap,,0,0,0,,{\fscx100}HE {\c&H00FDE6BA&\fscx112\fscy113}OPENED{\c&H00FFFFFF&\fscx100\fscy100} HIS
+Dialogue: 0,0:01:07.94,0:01:08.14,Cap,,0,0,0,,{\fscx100}HE OPENED {\c&H00FDE6BA&\fscx112\fscy113}HIS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:01:08.14,0:01:08.50,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}EYES—{\c&H00FFFFFF&\fscx100\fscy100} ON THE
+Dialogue: 0,0:01:08.50,0:01:08.65,Cap,,0,0,0,,{\fscx100}EYES— {\c&H00FDE6BA&\fscx112\fscy113}ON{\c&H00FFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:01:08.65,0:01:08.85,Cap,,0,0,0,,{\fscx100}EYES— ON {\c&H00FDE6BA&\fscx112\fscy113}THE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:01:08.85,0:01:09.13,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}EXACT{\c&H00FFFFFF&\fscx100\fscy100} MORNING THE
+Dialogue: 0,0:01:09.13,0:01:09.49,Cap,,0,0,0,,{\fscx100}EXACT {\c&H00FDE6BA&\fscx112\fscy113}MORNING{\c&H00FFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:01:09.49,0:01:09.69,Cap,,0,0,0,,{\fscx100}EXACT MORNING {\c&H00FDE6BA&\fscx112\fscy113}THE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:01:09.69,0:01:09.88,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}WAR{\c&H00FFFFFF&\fscx100\fscy100} ENDED.
+Dialogue: 0,0:01:09.88,0:01:10.28,Cap,,0,0,0,,{\fscx100}WAR {\c&H00FDE6BA&\fscx112\fscy113}ENDED.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:01:10.40,0:01:12.33,Tag,,0,0,0,,{\c&H0033E0FF&}SIMO
+Dialogue: 0,0:01:10.40,0:01:10.69,Cap,,0,0,0,,{\fscx91}{\c&H0033E0FF&\fscx102\fscy113}QUIET{\c&H00FFFFFF&\fscx91\fscy100} MORNING. GOOD
+Dialogue: 0,0:01:10.69,0:01:11.18,Cap,,0,0,0,,{\fscx91}QUIET {\c&H0033E0FF&\fscx102\fscy113}MORNING.{\c&H00FFFFFF&\fscx91\fscy100} GOOD
+Dialogue: 0,0:01:11.18,0:01:11.43,Cap,,0,0,0,,{\fscx91}QUIET MORNING. {\c&H0033E0FF&\fscx102\fscy113}GOOD{\c&H00FFFFFF&\fscx91\fscy100}
+Dialogue: 0,0:01:11.43,0:01:11.64,Cap,,0,0,0,,{\fscx100}{\c&H0033E0FF&\fscx112\fscy113}DAY{\c&H00FFFFFF&\fscx100\fscy100} TO GO
+Dialogue: 0,0:01:11.64,0:01:11.80,Cap,,0,0,0,,{\fscx100}DAY {\c&H0033E0FF&\fscx112\fscy113}TO{\c&H00FFFFFF&\fscx100\fscy100} GO
+Dialogue: 0,0:01:11.80,0:01:11.96,Cap,,0,0,0,,{\fscx100}DAY TO {\c&H0033E0FF&\fscx112\fscy113}GO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:01:11.96,0:01:12.34,Cap,,0,0,0,,{\fscx100}{\c&H0033E0FF&\fscx112\fscy113}HOME.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:01:12.42,0:01:12.57,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}HE{\c&H00FFFFFF&\fscx100\fscy100} WALKED BACK
+Dialogue: 0,0:01:12.57,0:01:12.87,Cap,,0,0,0,,{\fscx100}HE {\c&H00FDE6BA&\fscx112\fscy113}WALKED{\c&H00FFFFFF&\fscx100\fscy100} BACK
+Dialogue: 0,0:01:12.87,0:01:13.10,Cap,,0,0,0,,{\fscx100}HE WALKED {\c&H00FDE6BA&\fscx112\fscy113}BACK{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:01:13.10,0:01:13.25,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}TO{\c&H00FFFFFF&\fscx100\fscy100} HIS FARM...
+Dialogue: 0,0:01:13.25,0:01:13.44,Cap,,0,0,0,,{\fscx100}TO {\c&H00FDE6BA&\fscx112\fscy113}HIS{\c&H00FFFFFF&\fscx100\fscy100} FARM...
+Dialogue: 0,0:01:13.44,0:01:13.78,Cap,,0,0,0,,{\fscx100}TO HIS {\c&H00FDE6BA&\fscx112\fscy113}FARM...{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:01:13.78,0:01:13.97,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}AND{\c&H00FFFFFF&\fscx100\fscy100} LIVED TO
+Dialogue: 0,0:01:13.97,0:01:14.23,Cap,,0,0,0,,{\fscx100}AND {\c&H00FDE6BA&\fscx112\fscy113}LIVED{\c&H00FFFFFF&\fscx100\fscy100} TO
+Dialogue: 0,0:01:14.23,0:01:14.38,Cap,,0,0,0,,{\fscx100}AND LIVED {\c&H00FDE6BA&\fscx112\fscy113}TO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:01:14.38,0:01:14.91,Cap,,0,0,0,,{\fscx100}{\c&H00FDE6BA&\fscx112\fscy113}NINETY-SIX.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:05.80,0:00:08.50,Badge,,0,0,0,,{\an5\pos(540,249)\fs69\c&H00FDE6BA&\fad(160,180)}RULE 01 — NO GLASS
+Dialogue: 2,0:00:11.60,0:00:14.50,Badge,,0,0,0,,{\an5\pos(540,249)\fs69\c&H00FDE6BA&\fad(160,180)}RULE 02 — NO BREATH
+Dialogue: 2,0:00:17.50,0:00:20.30,Badge,,0,0,0,,{\an5\pos(540,249)\fs69\c&H0033E0FF&\fad(160,180)}RULE 03 — THE FARMER
+Dialogue: 2,0:00:28.00,0:00:31.30,Badge,,0,0,0,,{\an5\pos(540,268)\fs84\c&H003C92FB&\fad(160,180)}500,000 SOLDIERS
+Dialogue: 2,0:00:56.85,0:00:58.95,Badge,,0,0,0,,{\an5\pos(540,288)\fs107\c&H00FFFFFF&\fad(160,180)}THE WHITE DEATH
+Dialogue: 2,0:01:01.00,0:01:04.00,Badge,,0,0,0,,{\an5\pos(540,249)\fs80\c&H00E1D5CB&\fad(160,180)}DAY 98
+Dialogue: 2,0:01:06.85,0:01:11.00,Badge,,0,0,0,,{\an5\pos(540,249)\fs80\c&H008AE6FD&\fad(160,180)}MARCH 13, 1940
+Dialogue: 2,0:01:13.40,0:01:15.00,Badge,,0,0,0,,{\an5\pos(540,288)\fs69\c&H0033E0FF&\fad(160,180)}SIMO HÄYHÄ • 1905–2002

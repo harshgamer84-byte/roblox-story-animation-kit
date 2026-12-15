@@ -55,10 +55,18 @@ roblox-story-animation-kit/
 │   ├── ACTING_AND_EXPRESSION_BIBLE.md         # Facial expression timing, hair-flow physics & hand/head/leg acting rules
 │   ├── voices_and_voice_fx/                   # 16-preset FFmpeg Voice FX Rack + 16 verified demo WAVs + voice catalog
 │   └── scripts_library/                       # Remix templates, 220+981 hook catalog & local transcript extractor
-└── 07_roblox_studio_and_cinema_pipeline/      # Roblox Studio Future .rbxlx Kit + Upgraded Blender 4.x Cinema Pipeline
-    ├── roblox_studio/                         # InThisTown_Cinema_Template.rbxlx + 4 Luau Cinema Directors
-    ├── blender_cinema/                        # cinema_roblox_renderer.py + Golden Hour / Night Shift / Before-vs-After QA
-    └── README.md                              # Setup & usage guide for Windows/Mac Roblox Studio & Blender 4.x
+├── 07_roblox_studio_and_cinema_pipeline/      # Roblox Studio Future .rbxlx Kit + Upgraded Blender 4.x Cinema Pipeline
+│   ├── roblox_studio/                         # InThisTown_Cinema_Template.rbxlx + 4 Luau Cinema Directors
+│   ├── blender_cinema/                        # cinema_roblox_renderer.py + Golden Hour / Night Shift / Before-vs-After QA
+│   └── README.md                              # Setup & usage guide for Windows/Mac Roblox Studio & Blender 4.x
+└── 08_winter_never_ends_v5/                   # "In This Town, Winter Never Ends" (75s, 25-Shot Simo Häyhä Cinema Production)
+    ├── blender_winter_cinema_v5.py            # 25-shot Blender 4.x EEVEE Cinema Renderer (Poly Haven HDRI/PBR + v4 3D VFX)
+    ├── winter_audio_master.py                 # Kokoro-82M multi-voice + arctic foley/score + 0 dB dead silence + ASS pop-word captions
+    ├── characters/                            # Board-accurate Simo White Death, Peaceful Farmer, Scout, Commander & Infantry (.glb)
+    ├── reference_boards/                      # User's 75s script + 8 Simo Häyhä character & cabin design boards
+    ├── audio/                                 # Synced pop-word ASS captions
+    ├── qa/                                    # Character turnaround, 25-shot pre-QA & burned-in final MP4 25-shot QA sheets
+    └── README.md                              # Verified specs, workstation 2K 60fps commands & Google Drive MP4 links
 ```
 
 ## Key Data-Driven Discoveries (100 Videos · 389.5M Views + MIT Frame-by-Frame Study)

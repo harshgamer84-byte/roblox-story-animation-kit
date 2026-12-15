@@ -1,0 +1,192 @@
+{
+  "title": "In This Town, Winter Never Ends",
+  "duration_s": 75.0,
+  "lufs_integrated": -14.03,
+  "true_peak_dbtp": -4.0,
+  "dead_silence_window": [
+    [
+      59.0,
+      60.8
+    ]
+  ],
+  "lines": [
+    {
+      "key": "rx_01",
+      "speaker": "narrator",
+      "text": "In this town, winter drops to minus forty\u2014and breaking three snow rules will get you erased from the map.",
+      "at": 0.1,
+      "dur": 5.58,
+      "end": 5.68,
+      "kokoro_speed": 1.1,
+      "tempo": 1.0
+    },
+    {
+      "key": "rx_02",
+      "speaker": "narrator",
+      "text": "Rule one: never carry glass into the pines. Even a tiny lens reflects the pale sun.",
+      "at": 5.8,
+      "dur": 5.335,
+      "end": 11.135,
+      "kokoro_speed": 0.99,
+      "tempo": 1.0
+    },
+    {
+      "key": "rx_03",
+      "speaker": "narrator",
+      "text": "Rule two: never let your breath turn to steam. In this forest, white mist means someone is watching.",
+      "at": 11.6,
+      "dur": 5.761,
+      "end": 17.361,
+      "kokoro_speed": 0.99,
+      "tempo": 1.0
+    },
+    {
+      "key": "rx_04",
+      "speaker": "narrator",
+      "text": "Rule three: if you see a quiet farmer step into the snowdrifts... turn your whole army around.",
+      "at": 17.5,
+      "dur": 5.235,
+      "end": 22.735,
+      "kokoro_speed": 0.99,
+      "tempo": 1.0
+    },
+    {
+      "key": "rx_05",
+      "speaker": "commander",
+      "text": "It's one farmer with an old wooden rifle. March through the treeline.",
+      "at": 23.4,
+      "dur": 3.861,
+      "end": 27.261,
+      "kokoro_speed": 0.93,
+      "tempo": 1.0
+    },
+    {
+      "key": "rx_06",
+      "speaker": "narrator",
+      "text": "Five hundred thousand soldiers ignored all three rules.",
+      "at": 28.0,
+      "dur": 3.29,
+      "end": 31.29,
+      "kokoro_speed": 1.083,
+      "tempo": 1.0
+    },
+    {
+      "key": "rx_07",
+      "speaker": "narrator",
+      "text": "Out in the frozen woods of Kollaa, the farmer put on a plain white coat and vanished.",
+      "at": 31.5,
+      "dur": 4.733,
+      "end": 36.233,
+      "kokoro_speed": 0.99,
+      "tempo": 1.0
+    },
+    {
+      "key": "rx_08",
+      "speaker": "narrator",
+      "text": "He threw away every scope\u2014using only cold iron sights so the sun never betrayed him.",
+      "at": 36.8,
+      "dur": 5.199,
+      "end": 41.999,
+      "kokoro_speed": 0.99,
+      "tempo": 1.0
+    },
+    {
+      "key": "rx_09",
+      "speaker": "narrator",
+      "text": "He packed fresh snow inside his mouth... so not even a single puff of breath gave him away.",
+      "at": 42.2,
+      "dur": 5.167,
+      "end": 47.367,
+      "kokoro_speed": 0.99,
+      "tempo": 1.0
+    },
+    {
+      "key": "rx_10",
+      "speaker": "scout",
+      "text": "Wait\u2014stop! Did that snowbank just blink?",
+      "at": 47.5,
+      "dur": 2.024,
+      "end": 49.524,
+      "kokoro_speed": 1.04,
+      "tempo": 1.0
+    },
+    {
+      "key": "rx_11",
+      "speaker": "narrator",
+      "text": "They called in artillery barrages. Counter-snipers. Entire companies.",
+      "at": 50.4,
+      "dur": 3.822,
+      "end": 54.222,
+      "kokoro_speed": 1.221,
+      "tempo": 1.024
+    },
+    {
+      "key": "rx_12",
+      "speaker": "narrator",
+      "text": "The smoke cleared. Nothing moved. They gave the ghost a name: The White Death.",
+      "at": 54.4,
+      "dur": 4.345,
+      "end": 58.745,
+      "kokoro_speed": 0.99,
+      "tempo": 1.0
+    },
+    {
+      "key": "rx_13",
+      "speaker": "narrator",
+      "text": "On day ninety-eight, an explosive round finally brought him down. Everyone thought the winter rules were over.",
+      "at": 61.0,
+      "dur": 5.392,
+      "end": 66.392,
+      "kokoro_speed": 1.124,
+      "tempo": 1.049
+    },
+    {
+      "key": "rx_14",
+      "speaker": "narrator",
+      "text": "Seven days later, he opened his eyes\u2014on the exact morning the war ended.",
+      "at": 66.55,
+      "dur": 3.732,
+      "end": 70.282,
+      "kokoro_speed": 1.236,
+      "tempo": 1.056
+    },
+    {
+      "key": "rx_15",
+      "speaker": "farmer",
+      "text": "Quiet morning. Good day to go home.",
+      "at": 70.4,
+      "dur": 1.935,
+      "end": 72.335,
+      "kokoro_speed": 1.113,
+      "tempo": 1.0
+    },
+    {
+      "key": "rx_16",
+      "speaker": "narrator",
+      "text": "He walked back to his farm... and lived to ninety-six.",
+      "at": 72.42,
+      "dur": 2.493,
+      "end": 74.913,
+      "kokoro_speed": 1.25,
+      "tempo": 1.05
+    }
+  ],
+  "report": [
+    "rx_01  narrator  at=  0.10 end=  5.68 slot= 5.59s kspd=1.10   204 WPM",
+    "rx_02  narrator  at=  5.80 end= 11.14 slot= 5.69s kspd=0.99   180 WPM",
+    "rx_03  narrator  at= 11.60 end= 17.36 slot= 5.79s kspd=0.99   187 WPM",
+    "rx_04  narrator  at= 17.50 end= 22.73 slot= 5.74s kspd=0.99   195 WPM",
+    "rx_05  commander at= 23.40 end= 27.26 slot= 4.49s kspd=0.93   187 WPM",
+    "rx_06  narrator  at= 28.00 end= 31.29 slot= 3.39s kspd=1.08   146 WPM",
+    "rx_07  narrator  at= 31.50 end= 36.23 slot= 5.19s kspd=0.99   215 WPM",
+    "rx_08  narrator  at= 36.80 end= 42.00 slot= 5.29s kspd=0.99   173 WPM",
+    "rx_09  narrator  at= 42.20 end= 47.37 slot= 5.19s kspd=0.99   209 WPM",
+    "rx_10  scout     at= 47.50 end= 49.52 slot= 2.79s kspd=1.04   178 WPM",
+    "rx_11  narrator  at= 50.40 end= 54.22 slot= 3.89s kspd=1.22   126 WPM",
+    "rx_12  narrator  at= 54.40 end= 58.75 slot= 4.39s kspd=0.99   193 WPM",
+    "rx_13  narrator  at= 61.00 end= 66.39 slot= 5.49s kspd=1.12   189 WPM",
+    "rx_14  narrator  at= 66.55 end= 70.28 slot= 3.79s kspd=1.24   209 WPM",
+    "rx_15  farmer    at= 70.40 end= 72.33 slot= 1.96s kspd=1.11   217 WPM",
+    "rx_16  narrator  at= 72.42 end= 74.91 slot= 2.53s kspd=1.25   241 WPM"
+  ]
+}
