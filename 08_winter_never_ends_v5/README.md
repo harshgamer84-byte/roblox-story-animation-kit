@@ -54,11 +54,16 @@ python3 winter_audio_master.py --frames ./frames_2k60 --fps 60 --width 1440 --he
 ```
 
 ## Final Verified Delivery (Google Drive)
-- **Final MP4 (`05_Episodes_Rendered_MP4s`):** https://drive.google.com/file/d/1C93uSdSZGia1VO7DFccjGaUUb7aIUUSl/view
+- **Upgraded v5.2 Expressive-Cast MP4 (`05_Episodes_Rendered_MP4s`):** https://drive.google.com/file/d/1hHFzu5IBchdAs9c2QNqe6RZOFO_gEyjS/view
+- **Original v5.0 MP4 (`05_Episodes_Rendered_MP4s`):** https://drive.google.com/file/d/1C93uSdSZGia1VO7DFccjGaUUb7aIUUSl/view
 - **Full Production Folder (`08_Winter_Never_Ends_v5`):** https://drive.google.com/drive/folders/1RiE7TB-3Q_ToUxThx9cWO9e-kbY8qwk5
+- **v5.2 Character Appeal & Expression Upgrades:**
+  - Distinct per-character silhouettes, palettes & headgear: `Simo White Death` (continuous curved draped snow hood + knee patch + piercing Arctic-blue eyes), `Simo Peaceful Farmer` (lush multi-lock parted golden-chestnut hair, 3D braided cable-knit sweater, warm rosy cheeks & curved Roblox smile), `Invading Scout` (`0.94×` rookie build, fluffy ushanka with animated floppy ear-flaps, crimson-and-cream striped scarf & hanging tail, big amber-hazel eyes, comic sweat drop), `Invading Commander` (`1.09×` broad officer silhouette, sculpted thick handlebar mustache, crimson cap band + gold chin-cord + epaulettes + Sam Browne strap + medals), `Infantry Soldier` (domed matte steel-olive helmet + rolled wool bedroll).
+  - Full 6-shape sculpted 3D mouth rig (`smile`, `calm`, `smirk`, `talk_open` with teeth & tongue, `shock_o`, `shiver` chattering teeth) + upper/lower eyelids + vertical/rotational brows + animated eye-look + live syllable lip-sync (`Shots 09, 24`) + `O_shock` snap (`Shot 15`).
+  - Visual QA: Turnaround (`qa/qa_winter_cast_turnaround.jpg`), 4×3 Expressions Matrix (`qa/qa_winter_expressions_sheet.jpg`), and final burned-in 25-shot MP4 sheet (`qa/winter_final_mp4_qa.jpg`).
 - **Verified Stream Telemetry (`ffprobe` + `ebur128`):**
-  - Video: `1080×1920` (9:16 vertical), `24 fps`, `75.00s` (`1,800` frames rendered at `432×768` `vm_turbo` on CPU VM and Lanczos-upscaled + unsharp-mastered), H.264 High (`77.13 MB`).
+  - Video: `1080×1920` (9:16 vertical), `24 fps`, `75.00s` (`1,800` frames rendered at `432×768` `vm_turbo` on CPU VM and Lanczos-upscaled + unsharp-mastered), H.264 High (`78.04 MB`).
   - Audio: AAC Stereo `48 kHz` (`245 kbps`), **`-14.0 LUFS`** integrated loudness, **`3.3 LU`** LRA, **`-3.9 dBFS`** true peak, **0 VO overlaps**.
   - Dead Silence Check (`59.1–60.7s`, Shot 19–20): **`-240.0 dBFS`** digital zero (true `0 dB` dead silence + zero on-screen text).
-  - Visual QA: Burned-in 25-shot contact sheet saved at `qa/winter_final_mp4_qa.jpg`.
+
 

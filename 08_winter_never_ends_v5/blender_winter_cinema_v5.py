@@ -523,7 +523,7 @@ def build_entire_world(fps: int, samples: int, soft_shadows: bool):
         godrays.append(gr)
 
     scout, face_scout, bino_scout = wc.build_invading_soldier(
-        "Scout_Hero", role="scout", loc=Z_PINE + Vector((0.0, 2.5, 0.0)), rot_z=0.0, scale=1.0, with_bino=True, bino_glint=True
+        "Scout_Hero", role="scout", loc=Z_PINE + Vector((0.0, 2.5, 0.0)), rot_z=0.0, scale=0.94, with_bino=True, bino_glint=True
     )
     glint_obj = bpy.data.objects.get("Scout_Hero_Binoculars_GlintStar")
     if glint_obj:
@@ -598,7 +598,7 @@ def build_entire_world(fps: int, samples: int, soft_shadows: bool):
         build_kollaa_spruce(f"RidgePine_{i}", Z_RIDGE + Vector((side * (10.5 + (i % 3) * 2.5), -4.0 + i * 3.8, -0.3)), 9.5, 2.3, seed=400 + i)
 
     commander, face_cmd, _ = wc.build_invading_soldier(
-        "Commander_Hero", role="commander", loc=Z_RIDGE + Vector((0.0, 0.0, 0.0)), rot_z=0.0, scale=1.06
+        "Commander_Hero", role="commander", loc=Z_RIDGE + Vector((0.0, 0.0, 0.0)), rot_z=0.0, scale=1.09
     )
     cmd_table = import_gltf_light(MODELS_DIR / "wooden_table_02/wooden_table_02_1k.gltf", loc=Z_RIDGE + Vector((0.0, -1.25, 0.0)), scale=1.15, name="Cmd_MapTable")
     cmd_barrel = import_gltf_light(MODELS_DIR / "Barrel_01/Barrel_01_1k.gltf", loc=Z_RIDGE + Vector((1.65, -0.6, 0.0)), scale=1.1, name="Cmd_Barrel")
@@ -905,12 +905,25 @@ def evaluate_frame(ctx, frame_idx: int, fps: int):
             sd["arm_l"].rotation_euler.x = -stride * 0.30
             sd["arm_r"].rotation_euler.x = stride * 0.30
 
+    def auto_blink(local_u: float, trigger_u: float = 0.55) -> float:
+        d = abs(local_u - trigger_u)
+        return max(0.0, 1.0 - d / 0.045) if d < 0.045 else 0.0
+
+    # Baseline clean states + soft arctic HairFlow breeze
     wc.set_blink(ctx["face_white"], 0.0)
     wc.set_blink(ctx["face_farm"], 0.0)
     wc.set_blink(ctx["face_scout"], 0.0)
-    wc.set_expression(ctx["face_scout"], "calm")
-    wc.set_expression(ctx["face_cmd"], "arrogant")
-    wc.set_expression(ctx["face_farm"], "calm" if shot_id < 20 else "warm_smile")
+    wc.set_blink(ctx["face_cmd"], 0.0)
+    wc.set_expression(ctx["face_white"], "sniper_focus")
+    wc.set_expression(ctx["face_scout"], "nervous_scan")
+    wc.set_expression(ctx["face_cmd"], "smug_sneer", look=(-0.35, 0.0))
+    wc.set_expression(ctx["face_farm"], "warm_smile")
+
+    # Gentle natural HairFlow sway on Simo Farmer & floppy EarFlap sway on Scout
+    breeze = math.sin(t * 2.6) * 0.06
+    pose_bone(simo_f, "HairFlow_Back", rx=0.06 + breeze * 0.8)
+    pose_bone(simo_f, "HairFlow_L", rz=breeze); pose_bone(simo_f, "HairFlow_R", rz=-breeze)
+    pose_bone(scout, "HairFlow_L", rz=breeze * 1.4); pose_bone(scout, "HairFlow_R", rz=-breeze * 1.4)
 
     vfov, fstop, focus_dist = 42.0, 2.4, 6.0
     LOOP_CAM_POS = Z_FARM + Vector((-2.8, -10.8, 2.55))
@@ -918,6 +931,8 @@ def evaluate_frame(ctx, frame_idx: int, fps: int):
 
     if shot_id == 1:
         vfov = 44.0; fstop = 2.4
+        wc.set_expression(ctx["face_farm"], "warm_smile", look=(-0.12, 0.02))
+        wc.set_blink(ctx["face_farm"], auto_blink(u, 0.62))
         pos = vlerp(LOOP_CAM_POS, Z_FARM + Vector((-1.9, -7.8, 2.25)), ease_in_out(u))
         tgt = vlerp(LOOP_CAM_TGT, Z_FARM + Vector((0.0, 2.2, 2.35)), ease_in_out(u))
         aim_camera(cam, pos, tgt)
@@ -935,11 +950,12 @@ def evaluate_frame(ctx, frame_idx: int, fps: int):
         # Macro Glint Insert: crisp view of Scout + twin binoculars + razor starburst glint!
         vfov = 30.0; fstop = 1.8
         scout.rotation_euler.z = 0.0
+        wc.set_expression(ctx["face_scout"], "nervous_scan", look=(math.sin(t * 2.4) * 0.45, 0.05))
         pose_bone(scout, "Arm_L", rx=-1.35, rz=0.32); pose_bone(scout, "Forearm_L", rx=-0.95)
         pose_bone(scout, "Arm_R", rx=-1.35, rz=-0.32); pose_bone(scout, "Forearm_R", rx=-0.95)
         eu = ease_out_expo(u)
-        pos = vlerp(Z_PINE + Vector((0.95, -0.85, 2.12)), Z_PINE + Vector((0.68, -0.05, 2.06)), eu)
-        tgt = Z_PINE + Vector((0.04, 2.20, 2.04))
+        pos = vlerp(Z_PINE + Vector((0.95, -0.85, 2.02)), Z_PINE + Vector((0.68, -0.05, 1.96)), eu)
+        tgt = Z_PINE + Vector((0.04, 2.20, 1.94))
         aim_camera(cam, pos, tgt)
         focus_dist = (tgt - pos).length
         if ctx["glint_obj"]:
@@ -950,9 +966,10 @@ def evaluate_frame(ctx, frame_idx: int, fps: int):
     elif shot_id == 4:
         vfov = 36.0; fstop = 2.0
         scout.rotation_euler.z = 0.0
+        wc.set_expression(ctx["face_scout"], "nervous_scan", look=(math.sin(t * 3.1) * 0.55, 0.0))
         pose_bone(scout, "Arm_L", rx=-1.35, rz=0.32); pose_bone(scout, "Arm_R", rx=-1.35, rz=-0.32)
-        pos = Z_PINE + Vector((-2.4 + math.sin(t * 2.4) * 0.14, -6.2 + u * 1.5, 2.25 + math.cos(t * 1.9) * 0.07))
-        tgt = Z_PINE + Vector((0.0, 2.4, 2.04))
+        pos = Z_PINE + Vector((-2.4 + math.sin(t * 2.4) * 0.14, -6.2 + u * 1.5, 2.15 + math.cos(t * 1.9) * 0.07))
+        tgt = Z_PINE + Vector((0.0, 2.4, 1.94))
         aim_camera(cam, pos, tgt)
         focus_dist = (tgt - pos).length
         if ctx["glint_obj"]:
@@ -960,29 +977,39 @@ def evaluate_frame(ctx, frame_idx: int, fps: int):
             ctx["glint_obj"].scale = (gs, gs, gs)
 
     elif shot_id == 5:
-        # Clean Side Profile CU of shivering Scout & soft billowing frost breath (NO binoculars!)
-        vfov = 34.0; fstop = 1.8
+        # Expressive 3/4 CU of freezing shivering Scout: chattering teeth, frost blush & rattling floppy ear-flaps!
+        vfov = 33.0; fstop = 1.8
         scout.rotation_euler.z = 0.0
-        pose_bone(scout, "Torso", ry=math.sin(t * 28.0) * 0.025)
-        pose_bone(scout, "Arm_L", rx=-0.55, rz=0.25); pose_bone(scout, "Arm_R", rx=-0.55, rz=-0.25)
-        pos = vlerp(Z_PINE + Vector((-2.35, 1.25, 2.06)), Z_PINE + Vector((-1.80, 1.45, 2.02)), ease_in_out(u))
-        tgt = Z_PINE + Vector((-0.08, 2.20, 1.96))
+        shiv = math.sin(t * 30.0)
+        wc.set_expression(ctx["face_scout"], "shiver_cold", look=(-0.35 + shiv * 0.08, 0.06))
+        wc.set_blink(ctx["face_scout"], auto_blink(u, 0.48))
+        pose_bone(scout, "Torso", ry=shiv * 0.028, rx=0.06)
+        pose_bone(scout, "Head", rz=0.22 + shiv * 0.025)
+        pose_bone(scout, "HairFlow_L", rz=0.14 + shiv * 0.16); pose_bone(scout, "HairFlow_R", rz=-0.14 - shiv * 0.16)
+        pose_bone(scout, "Arm_L", rx=-0.65, rz=0.32); pose_bone(scout, "Arm_R", rx=-0.65, rz=-0.32)
+        pos = vlerp(Z_PINE + Vector((-2.05, 0.95, 1.98)), Z_PINE + Vector((-1.55, 1.15, 1.94)), ease_in_out(u))
+        tgt = Z_PINE + Vector((-0.05, 2.25, 1.88))
         aim_camera(cam, pos, tgt)
         focus_dist = (tgt - pos).length
 
     elif shot_id == 6:
         vfov = 40.0; fstop = 2.0
         scout.rotation_euler.z = math.pi
-        pos = Z_PINE + Vector((-1.15, 0.8, 2.05))
+        wc.set_expression(ctx["face_white"], "sniper_focus")
+        pos = Z_PINE + Vector((-1.15, 0.8, 2.00))
         tgt = Z_PINE + Vector((0.0, 22.0, 1.55))
         aim_camera(cam, pos, tgt)
         focus_dist = lerp(2.2, 21.2, ease_in_out(clamp01((u - 0.15) / 0.65)))
 
     elif shot_id == 7:
         vfov = 38.0; fstop = 2.2
+        wc.set_expression(ctx["face_farm"], "warm_smile" if u < 0.38 else "quiet_resolve", look=(-0.20 + u * 0.40, 0.0))
+        wc.set_blink(ctx["face_farm"], auto_blink(u, 0.42))
         pose_bone(simo_f, "Arm_R", rx=-0.25 + u * 0.35)
         pose_bone(simo_f, "Arm_L", rx=-0.30 - u * 0.85, rz=0.20)
-        pose_bone(simo_f, "Head", rz=lerp(0.15, -0.25, ease_in_out(u)))
+        head_turn = lerp(0.18, -0.26, ease_in_out(u))
+        pose_bone(simo_f, "Head", rz=head_turn)
+        pose_bone(simo_f, "HairFlow_Back", rx=0.10, rz=-head_turn * 0.45)
         ctx["cloak_prop"].location = Vector((-1.35, -3.85, 1.12 + ease_in_out(clamp01((u - 0.35) / 0.6)) * 0.45))
         pos = vlerp(Z_FARM + Vector((-2.9, -4.1, 1.75)), Z_FARM + Vector((0.8, -4.2, 1.72)), ease_in_out(u))
         tgt = Z_FARM + Vector((-0.65, -0.35, 1.52))
@@ -991,26 +1018,35 @@ def evaluate_frame(ctx, frame_idx: int, fps: int):
 
     elif shot_id == 8:
         vfov = 50.0; fstop = 3.2
+        wc.set_expression(ctx["face_cmd"], "smug_sneer", look=(0.0, 0.05))
         pos = vlerp(Z_RIDGE + Vector((0.0, -2.5, 3.2)), Z_RIDGE + Vector((-2.5, -9.5, 6.2)), ease_in_out(u))
         tgt = Z_RIDGE + Vector((0.0, 10.5, 1.6))
         aim_camera(cam, pos, tgt)
         focus_dist = 13.0
 
     elif shot_id == 9:
+        # Arrogant Commander: smug sneer -> furious shouting bark with live syllable lip-sync!
         eu = ease_out_expo(u)
         vfov = lerp(42.0, 32.0, eu); fstop = 2.0
         wave = math.sin(u * math.pi * 2.0) * 0.45
+        lip = 0.5 + 0.5 * math.sin(t * 26.0) * math.cos(t * 9.5)
+        if u < 0.16:
+            wc.set_expression(ctx["face_cmd"], "smug_sneer", look=(-0.35, -0.05))
+        elif u < 0.88:
+            wc.set_expression(ctx["face_cmd"], "angry_shout", look=(0.05, -0.08), talk_open=0.35 + 0.65 * lip)
+        else:
+            wc.set_expression(ctx["face_cmd"], "determined", look=(0.10, -0.05))
+        pose_bone(cmd, "Torso", rx=0.10 if u > 0.2 else 0.02)
         pose_bone(cmd, "Arm_R", rx=-1.15, rz=-0.35 + wave)
         pose_bone(cmd, "Forearm_R", rx=-0.45)
         pose_bone(cmd, "Arm_L", rx=-0.75)
-        pose_bone(cmd, "Head", rx=0.14, rz=-0.12 + wave * 0.25)
-        pos = vlerp(Z_RIDGE + Vector((1.95, -4.15, 2.08)), Z_RIDGE + Vector((1.25, -3.15, 1.98)), eu)
-        tgt = Z_RIDGE + Vector((0.0, -0.35, 1.62))
+        pose_bone(cmd, "Head", rx=0.14 + lip * 0.05, rz=-0.12 + wave * 0.25)
+        pos = vlerp(Z_RIDGE + Vector((1.95, -4.15, 2.22)), Z_RIDGE + Vector((1.25, -3.15, 2.12)), eu)
+        tgt = Z_RIDGE + Vector((0.0, -0.35, 1.82))
         aim_camera(cam, pos, tgt)
         focus_dist = (tgt - pos).length
 
     elif shot_id == 10:
-        # Low Tracking Wide ahead of crunching boots (Commander hidden, unobstructed view of army boots!)
         vfov = 46.0; fstop = 2.4
         pos = vlerp(Z_RIDGE + Vector((0.4, -0.5, 0.52)), Z_RIDGE + Vector((0.6, -2.8, 0.62)), u)
         tgt = Z_RIDGE + Vector((0.0, 5.2, 0.72))
@@ -1019,6 +1055,8 @@ def evaluate_frame(ctx, frame_idx: int, fps: int):
 
     elif shot_id == 11:
         vfov = lerp(38.0, 32.0, ease_in_out(u)); fstop = 2.0
+        wc.set_expression(ctx["face_white"], "sniper_focus", look=(math.sin(u * math.pi) * 0.22, 0.0))
+        wc.set_blink(ctx["face_white"], auto_blink(u, 0.70))
         simo_w.location = Z_PINE + Vector((0.0, 22.0, lerp(0.05, -0.38, ease_in_out(u))))
         pose_bone(simo_w, "Torso", rx=lerp(0.05, 0.24, ease_in_out(u)))
         pose_bone(simo_w, "Arm_L", rx=-1.05, rz=0.22); pose_bone(simo_w, "Arm_R", rx=-1.05, rz=-0.22)
@@ -1029,6 +1067,7 @@ def evaluate_frame(ctx, frame_idx: int, fps: int):
 
     elif shot_id == 12:
         vfov = 26.0; fstop = 1.8
+        wc.set_expression(ctx["face_white"], "sniper_focus", look=(0.0, -0.05))
         simo_w.location = Z_PINE + Vector((0.0, 22.0, -0.32))
         pose_bone(simo_w, "Arm_L", rx=-1.28, rz=0.35); pose_bone(simo_w, "Arm_R", rx=-1.22, rz=-0.25)
         pose_bone(simo_w, "Head", rx=0.10, rz=0.06)
@@ -1039,6 +1078,8 @@ def evaluate_frame(ctx, frame_idx: int, fps: int):
 
     elif shot_id == 13:
         vfov = 30.0; fstop = 1.8
+        wc.set_expression(ctx["face_white"], "determined", look=(-0.10, -0.08))
+        wc.set_blink(ctx["face_white"], auto_blink(u, 0.45))
         simo_w.location = Z_PINE + Vector((0.0, 22.0, -0.32))
         lift = ease_in_out(clamp01(u * 1.25))
         pose_bone(simo_w, "Arm_L", rx=lerp(-0.45, -1.55, lift), rz=lerp(0.10, 0.42, lift))
@@ -1051,6 +1092,7 @@ def evaluate_frame(ctx, frame_idx: int, fps: int):
 
     elif shot_id == 14:
         vfov = 36.0; fstop = 2.0
+        wc.set_expression(ctx["face_white"], "sniper_focus")
         simo_w.location = Z_PINE + Vector((0.0, 22.0, -0.32))
         pose_bone(simo_w, "Arm_L", rx=-1.2, rz=0.3); pose_bone(simo_w, "Arm_R", rx=-1.2, rz=-0.2)
         pos = Z_PINE + Vector((0.82, 23.65, 1.75))
@@ -1059,16 +1101,23 @@ def evaluate_frame(ctx, frame_idx: int, fps: int):
         focus_dist = (Z_PINE + Vector((0.0, 22.0, 1.68)) - pos).length
 
     elif shot_id == 15:
-        # Scout Whip-Zoom: wide-eyed panicked expression (binoculars hidden!)
+        # Scout Whip-Zoom: 1-frame snap into VIRAL O-SHOCK with trembling shrunk pupils, sweat drop & bouncing ear-flaps!
         eu = ease_out_expo(u)
         vfov = lerp(44.0, 28.0, eu); fstop = 1.8
         scout.rotation_euler.z = 0.0
-        wc.set_expression(ctx["face_scout"], "shock")
-        pose_bone(scout, "Arm_L", rx=-1.05, rz=-0.35); pose_bone(scout, "Arm_R", rx=-0.95, rz=0.35)
-        pose_bone(scout, "Torso", rx=-0.16)
+        jitter = math.sin(t * 48.0) * 0.08
+        if u < 0.08:
+            wc.set_expression(ctx["face_scout"], "nervous_scan", look=(0.0, 0.0))
+        else:
+            wc.set_expression(ctx["face_scout"], "O_shock", look=(jitter, jitter * 0.6))
+        recoil = math.exp(-u * 6.5)
+        pose_bone(scout, "Arm_L", rx=-1.12, rz=-0.38); pose_bone(scout, "Arm_R", rx=-1.02, rz=0.38)
+        pose_bone(scout, "Torso", rx=-0.18)
+        pose_bone(scout, "Head", rx=-0.12 - recoil * 0.14)
+        pose_bone(scout, "HairFlow_L", rz=-0.32 - recoil * 0.35); pose_bone(scout, "HairFlow_R", rz=0.32 + recoil * 0.35)
         shake = math.exp(-u * 9.0) * 0.08 * math.sin(t * 58.0)
-        pos = vlerp(Z_PINE + Vector((0.95, -0.8, 2.05)), Z_PINE + Vector((0.45, 0.35, 2.02)), eu) + Vector((shake, 0, shake * 0.6))
-        tgt = Z_PINE + Vector((0.0, 2.45, 2.02))
+        pos = vlerp(Z_PINE + Vector((0.95, -0.8, 1.96)), Z_PINE + Vector((0.45, 0.35, 1.94)), eu) + Vector((shake, 0, shake * 0.6))
+        tgt = Z_PINE + Vector((0.0, 2.45, 1.93))
         aim_camera(cam, pos, tgt, roll_deg=shake * 28.0)
         focus_dist = (tgt - pos).length
 
@@ -1086,6 +1135,8 @@ def evaluate_frame(ctx, frame_idx: int, fps: int):
 
     elif shot_id == 17:
         vfov = 36.0; fstop = 2.0
+        wc.set_expression(ctx["face_white"], "determined", look=(-0.18, -0.10))
+        wc.set_blink(ctx["face_white"], auto_blink(u, 0.50))
         simo_w.location = Z_PINE + Vector((0.0, 22.0, -0.25))
         brush = math.sin(u * math.pi * 2.0) * 0.35
         pose_bone(simo_w, "Arm_L", rx=-1.15, rz=0.55 + brush)
@@ -1096,10 +1147,11 @@ def evaluate_frame(ctx, frame_idx: int, fps: int):
         focus_dist = (tgt - pos).length
 
     elif shot_id == 18:
-        # EXACT HITCHCOCK DOLLY-ZOOM (32° -> 62°) locking Simo's eyes!
+        # EXACT HITCHCOCK DOLLY-ZOOM (32° -> 62°) locking Simo's piercing blue eyes!
         eu = ease_in_out(u)
         vfov0, vfov1 = 32.0, 62.0
         vfov = lerp(vfov0, vfov1, eu); fstop = 1.8
+        wc.set_expression(ctx["face_white"], "sniper_focus", look=(0.0, 0.04))
         simo_w.location = Z_PINE + Vector((0.0, 22.0, -0.20))
         d0 = 3.25
         d_cur = d0 * math.tan(math.radians(vfov0 * 0.5)) / math.tan(math.radians(vfov * 0.5))
@@ -1109,7 +1161,6 @@ def evaluate_frame(ctx, frame_idx: int, fps: int):
         focus_dist = d_cur
 
     elif shot_id == 19:
-        # March 6 Stylized Shockwave Flash (-6° Dutch roll — crisp shock rings & snow burst, NOT clipped white!)
         vfov = 42.0; fstop = 2.2
         shx = math.sin(t * 68.0) * 0.22
         pos = Z_PINE + Vector((shx, 16.8, 1.65 + shx * 0.4))
@@ -1129,7 +1180,6 @@ def evaluate_frame(ctx, frame_idx: int, fps: int):
         focus_dist = (tgt - pos).length
 
     elif shot_id == 21:
-        # Somber elevated crane drift cleanly ABOVE treetops over silent twilight Kollaa valley!
         vfov = 46.0; fstop = 2.8
         pos = vlerp(Z_PINE + Vector((-1.5, -5.5, 11.2)), Z_PINE + Vector((1.5, 1.0, 12.2)), ease_in_out(u))
         tgt = Z_PINE + Vector((0.0, 25.0, 3.0))
@@ -1137,8 +1187,8 @@ def evaluate_frame(ctx, frame_idx: int, fps: int):
         focus_dist = 26.0
 
     elif shot_id == 22:
-        # Field Hospital Medium: slow respectful dolly-in onto sunlit bedside & resting Simo silhouette!
         vfov = 36.0; fstop = 2.0
+        wc.set_expression(ctx["face_bed"], "calm")
         wc.set_blink(ctx["face_bed"], 1.0)
         pos = vlerp(Z_HOSP + Vector((1.95, -0.85, 2.35)), Z_HOSP + Vector((1.45, -0.25, 2.15)), ease_in_out(u))
         tgt = Z_HOSP + Vector((-0.4, 1.45, 1.25))
@@ -1146,19 +1196,22 @@ def evaluate_frame(ctx, frame_idx: int, fps: int):
         focus_dist = (tgt - pos).length
 
     elif shot_id == 23:
-        # Golden Dawn CU: Steel-blue -> radiant March 13 gold as Simo's calm eyes slowly open!
-        vfov = 30.0; fstop = 1.8
+        # Golden Dawn CU: Steel-blue -> radiant March 13 gold as Simo's eyes slowly open into a gentle warm smile!
+        vfov = 34.0; fstop = 1.8
         open_p = ease_in_out(clamp01((u - 0.22) / 0.34))
+        wc.set_expression(ctx["face_bed"], "warm_smile" if u > 0.56 else "calm", look=(0.05, 0.08))
         wc.set_blink(ctx["face_bed"], 1.0 - open_p)
-        wc.set_expression(ctx["face_bed"], "warm_smile" if u > 0.62 else "calm")
-        pos = vlerp(Z_HOSP + Vector((0.45, 0.95, 2.55)), Z_HOSP + Vector((0.20, 1.25, 2.32)), ease_in_out(u))
-        tgt = Z_HOSP + Vector((-0.4, 1.82, 1.28))
+        pos = vlerp(Z_HOSP + Vector((0.35, 0.72, 2.92)), Z_HOSP + Vector((0.15, 0.98, 2.68)), ease_in_out(u))
+        tgt = Z_HOSP + Vector((-0.4, 1.76, 1.30))
         aim_camera(cam, pos, tgt)
         focus_dist = (tgt - pos).length
 
     elif shot_id == 24:
+        # Heartwarming Epilogue CU: radiant curved smile + live gentle lip-sync on "Good to be home."!
         vfov = 34.0; fstop = 2.0
-        wc.set_expression(ctx["face_farm"], "warm_smile")
+        lip = (0.5 + 0.5 * math.sin(t * 22.0)) if (0.28 < u < 0.80) else 0.0
+        wc.set_expression(ctx["face_farm"], "warm_smile", look=(-0.10 + u * 0.14, 0.04), talk_open=lip * 0.72)
+        wc.set_blink(ctx["face_farm"], auto_blink(u, 0.86))
         pose_bone(simo_f, "Arm_R", rx=lerp(-0.20, -0.78, ease_in_out(u)))
         pose_bone(simo_f, "Head", rz=lerp(-0.14, 0.08, ease_in_out(u)))
         pos = vlerp(Z_FARM + Vector((-1.75, -3.25, 1.92)), Z_FARM + Vector((-1.25, -2.75, 1.88)), ease_in_out(u))
@@ -1168,7 +1221,7 @@ def evaluate_frame(ctx, frame_idx: int, fps: int):
 
     elif shot_id == 25:
         vfov = 44.0; fstop = 2.4
-        wc.set_expression(ctx["face_farm"], "warm_smile")
+        wc.set_expression(ctx["face_farm"], "warm_smile", look=(-0.12, 0.02))
         pose_bone(simo_f, "Arm_R", rx=-0.35)
         pos = vlerp(Z_FARM + Vector((-1.9, -7.8, 2.25)), LOOP_CAM_POS, ease_in_out(u))
         tgt = vlerp(Z_FARM + Vector((0.0, 2.2, 2.35)), LOOP_CAM_TGT, ease_in_out(u))
