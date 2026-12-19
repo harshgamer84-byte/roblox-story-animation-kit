@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repo": "harshgamer84-byte/roblox-story-animation-kit",
   "branch": "main",
-  "generatedAt": "2026-12-19T05:25:25.502980+00:00",
+  "generatedAt": "2026-12-19T05:29:09.217374+00:00",
   "totalAssets": 130,
   "categories": [
     {
@@ -775,8 +775,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/vehicles/armored_swat_van.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/vehicles/armored_swat_van.glb",
-      "sizeBytes": 153028,
-      "sizeKb": 149.4
+      "sizeBytes": 153900,
+      "sizeKb": 150.3
     },
     {
       "id": "blender-vehicles-city-pickup-truck",
@@ -792,8 +792,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/vehicles/city_pickup_truck.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/vehicles/city_pickup_truck.glb",
-      "sizeBytes": 130800,
-      "sizeKb": 127.7
+      "sizeBytes": 131616,
+      "sizeKb": 128.5
     },
     {
       "id": "blender-vehicles-military-tank",
@@ -810,8 +810,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/vehicles/military_tank.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/vehicles/military_tank.glb",
-      "sizeBytes": 84688,
-      "sizeKb": 82.7
+      "sizeBytes": 85232,
+      "sizeKb": 83.2
     },
     {
       "id": "blender-vehicles-police-cruiser",
@@ -828,8 +828,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/vehicles/police_cruiser.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/vehicles/police_cruiser.glb",
-      "sizeBytes": 173700,
-      "sizeKb": 169.6
+      "sizeBytes": 174680,
+      "sizeKb": 170.6
     },
     {
       "id": "blender-vehicles-rescue-helicopter",
@@ -845,8 +845,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/vehicles/rescue_helicopter.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/vehicles/rescue_helicopter.glb",
-      "sizeBytes": 94172,
-      "sizeKb": 92.0
+      "sizeBytes": 94700,
+      "sizeKb": 92.5
     },
     {
       "id": "blender-vehicles-school-bus",
@@ -862,8 +862,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/vehicles/school_bus.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/vehicles/school_bus.glb",
-      "sizeBytes": 186312,
-      "sizeKb": 181.9
+      "sizeBytes": 187372,
+      "sizeKb": 183.0
     },
     {
       "id": "blender-vehicles-speed-motorcycle",
@@ -879,8 +879,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/vehicles/speed_motorcycle.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/vehicles/speed_motorcycle.glb",
-      "sizeBytes": 57760,
-      "sizeKb": 56.4
+      "sizeBytes": 58084,
+      "sizeKb": 56.7
     },
     {
       "id": "blender-vehicles-sports-supercar",
@@ -897,8 +897,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/vehicles/sports_supercar.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/vehicles/sports_supercar.glb",
-      "sizeBytes": 139528,
-      "sizeKb": 136.3
+      "sizeBytes": 140304,
+      "sizeKb": 137.0
     },
     {
       "id": "blender-buildings-sets-city-skyscraper-block",
@@ -914,8 +914,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/buildings_sets/city_skyscraper_block.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/buildings_sets/city_skyscraper_block.glb",
-      "sizeBytes": 85632,
-      "sizeKb": 83.6
+      "sizeBytes": 86124,
+      "sizeKb": 84.1
     },
     {
       "id": "blender-buildings-sets-bank-building-vault",
@@ -931,8 +931,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/buildings_sets/bank_building_vault.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/buildings_sets/bank_building_vault.glb",
-      "sizeBytes": 112800,
-      "sizeKb": 110.2
+      "sizeBytes": 113564,
+      "sizeKb": 110.9
     },
     {
       "id": "blender-buildings-sets-clock-tower",
@@ -965,8 +965,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/buildings_sets/finnish_snow_cabin.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/buildings_sets/finnish_snow_cabin.glb",
-      "sizeBytes": 285112,
-      "sizeKb": 278.4
+      "sizeBytes": 286560,
+      "sizeKb": 279.8
     },
     {
       "id": "blender-buildings-sets-hospital-clinic",
@@ -982,8 +982,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/buildings_sets/hospital_clinic.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/buildings_sets/hospital_clinic.glb",
-      "sizeBytes": 106624,
-      "sizeKb": 104.1
+      "sizeBytes": 107228,
+      "sizeKb": 104.7
     },
     {
       "id": "blender-buildings-sets-house-medieval",
@@ -1033,8 +1033,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/buildings_sets/medieval_castle_tower.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/buildings_sets/medieval_castle_tower.glb",
-      "sizeBytes": 141824,
-      "sizeKb": 138.5
+      "sizeBytes": 142648,
+      "sizeKb": 139.3
     },
     {
       "id": "blender-buildings-sets-police-station",
@@ -1050,8 +1050,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/buildings_sets/police_station.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/buildings_sets/police_station.glb",
-      "sizeBytes": 92980,
-      "sizeKb": 90.8
+      "sizeBytes": 93544,
+      "sizeKb": 91.4
     },
     {
       "id": "blender-buildings-sets-prison-cell-block",
@@ -1067,8 +1067,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/buildings_sets/prison_cell_block.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/buildings_sets/prison_cell_block.glb",
-      "sizeBytes": 101612,
-      "sizeKb": 99.2
+      "sizeBytes": 102516,
+      "sizeKb": 100.1
     },
     {
       "id": "blender-buildings-sets-roblox-school-building",
@@ -1083,8 +1083,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/buildings_sets/roblox_school_building.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/buildings_sets/roblox_school_building.glb",
-      "sizeBytes": 141916,
-      "sizeKb": 138.6
+      "sizeBytes": 142792,
+      "sizeKb": 139.4
     },
     {
       "id": "blender-buildings-sets-stone-guardian-statue",
@@ -1134,8 +1134,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/interiors_furniture/bank_vault_door.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/interiors_furniture/bank_vault_door.glb",
-      "sizeBytes": 78312,
-      "sizeKb": 76.5
+      "sizeBytes": 78728,
+      "sizeKb": 76.9
     },
     {
       "id": "blender-interiors-furniture-classroom-desk-chair",
@@ -1150,8 +1150,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/interiors_furniture/classroom_desk_chair.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/interiors_furniture/classroom_desk_chair.glb",
-      "sizeBytes": 62952,
-      "sizeKb": 61.5
+      "sizeBytes": 63440,
+      "sizeKb": 62.0
     },
     {
       "id": "blender-interiors-furniture-courtroom-judge-bench",
@@ -1167,8 +1167,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/interiors_furniture/courtroom_judge_bench.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/interiors_furniture/courtroom_judge_bench.glb",
-      "sizeBytes": 63196,
-      "sizeKb": 61.7
+      "sizeBytes": 63536,
+      "sizeKb": 62.0
     },
     {
       "id": "blender-interiors-furniture-cozy-bedroom-set",
@@ -1184,8 +1184,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/interiors_furniture/cozy_bedroom_set.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/interiors_furniture/cozy_bedroom_set.glb",
-      "sizeBytes": 69680,
-      "sizeKb": 68.0
+      "sizeBytes": 70092,
+      "sizeKb": 68.4
     },
     {
       "id": "blender-interiors-furniture-office-boss-desk",
@@ -1201,8 +1201,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/interiors_furniture/office_boss_desk.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/interiors_furniture/office_boss_desk.glb",
-      "sizeBytes": 86464,
-      "sizeKb": 84.4
+      "sizeBytes": 86908,
+      "sizeKb": 84.9
     },
     {
       "id": "blender-interiors-furniture-hospital-bed-monitor",
@@ -1217,8 +1217,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/interiors_furniture/hospital_bed_monitor.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/interiors_furniture/hospital_bed_monitor.glb",
-      "sizeBytes": 76352,
-      "sizeKb": 74.6
+      "sizeBytes": 76832,
+      "sizeKb": 75.0
     },
     {
       "id": "blender-interiors-furniture-cinema-couch-tv-set",
@@ -1234,8 +1234,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/interiors_furniture/cinema_couch_tv_set.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/interiors_furniture/cinema_couch_tv_set.glb",
-      "sizeBytes": 70924,
-      "sizeKb": 69.3
+      "sizeBytes": 71448,
+      "sizeKb": 69.8
     },
     {
       "id": "blender-interiors-furniture-dining-feast-table",
@@ -1251,8 +1251,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/interiors_furniture/dining_feast_table.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/interiors_furniture/dining_feast_table.glb",
-      "sizeBytes": 145124,
-      "sizeKb": 141.7
+      "sizeBytes": 146304,
+      "sizeKb": 142.9
     },
     {
       "id": "blender-weapons-gear-arcane-magic-staff",
@@ -1268,8 +1268,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/weapons_gear/arcane_magic_staff.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/weapons_gear/arcane_magic_staff.glb",
-      "sizeBytes": 44720,
-      "sizeKb": 43.7
+      "sizeBytes": 44844,
+      "sizeKb": 43.8
     },
     {
       "id": "blender-weapons-gear-weapons-pack",
@@ -1301,8 +1301,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/weapons_gear/cyber_plasma_blade.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/weapons_gear/cyber_plasma_blade.glb",
-      "sizeBytes": 32924,
-      "sizeKb": 32.2
+      "sizeBytes": 33128,
+      "sizeKb": 32.4
     },
     {
       "id": "blender-weapons-gear-medieval-greatsword-shield",
@@ -1318,8 +1318,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/weapons_gear/medieval_greatsword_shield.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/weapons_gear/medieval_greatsword_shield.glb",
-      "sizeBytes": 53228,
-      "sizeKb": 52.0
+      "sizeBytes": 53496,
+      "sizeKb": 52.2
     },
     {
       "id": "blender-weapons-gear-golden-crown-scepter",
@@ -1335,8 +1335,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/weapons_gear/golden_crown_scepter.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/weapons_gear/golden_crown_scepter.glb",
-      "sizeBytes": 63684,
-      "sizeKb": 62.2
+      "sizeBytes": 64496,
+      "sizeKb": 63.0
     },
     {
       "id": "blender-weapons-gear-katana-glowing-blade",
@@ -1352,8 +1352,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/weapons_gear/katana_glowing_blade.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/weapons_gear/katana_glowing_blade.glb",
-      "sizeBytes": 40264,
-      "sizeKb": 39.3
+      "sizeBytes": 40496,
+      "sizeKb": 39.5
     },
     {
       "id": "blender-weapons-gear-tactical-assault-rifle",
@@ -1369,8 +1369,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/weapons_gear/tactical_assault_rifle.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/weapons_gear/tactical_assault_rifle.glb",
-      "sizeBytes": 65928,
-      "sizeKb": 64.4
+      "sizeBytes": 66240,
+      "sizeKb": 64.7
     },
     {
       "id": "blender-weapons-gear-tactical-backpack-radio",
@@ -1385,8 +1385,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/weapons_gear/tactical_backpack_radio.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/weapons_gear/tactical_backpack_radio.glb",
-      "sizeBytes": 63700,
-      "sizeKb": 62.2
+      "sizeBytes": 64088,
+      "sizeKb": 62.6
     },
     {
       "id": "blender-weapons-gear-mosin-sniper-rifle",
@@ -1402,8 +1402,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/weapons_gear/mosin_sniper_rifle.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/weapons_gear/mosin_sniper_rifle.glb",
-      "sizeBytes": 63920,
-      "sizeKb": 62.4
+      "sizeBytes": 64308,
+      "sizeKb": 62.8
     },
     {
       "id": "blender-street-urban-city-bus-stop",
@@ -1418,8 +1418,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/street_urban/city_bus_stop.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/street_urban/city_bus_stop.glb",
-      "sizeBytes": 55356,
-      "sizeKb": 54.1
+      "sizeBytes": 55708,
+      "sizeKb": 54.4
     },
     {
       "id": "blender-street-urban-fire-hydrant-barrier",
@@ -1434,8 +1434,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/street_urban/fire_hydrant_barrier.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/street_urban/fire_hydrant_barrier.glb",
-      "sizeBytes": 68908,
-      "sizeKb": 67.3
+      "sizeBytes": 69260,
+      "sizeKb": 67.6
     },
     {
       "id": "blender-street-urban-vending-machine-neon",
@@ -1451,8 +1451,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/street_urban/vending_machine_neon.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/street_urban/vending_machine_neon.glb",
-      "sizeBytes": 64920,
-      "sizeKb": 63.4
+      "sizeBytes": 65684,
+      "sizeKb": 64.1
     },
     {
       "id": "blender-street-urban-park-bench-trashbin",
@@ -1467,8 +1467,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/street_urban/park_bench_trashbin.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/street_urban/park_bench_trashbin.glb",
-      "sizeBytes": 88452,
-      "sizeKb": 86.4
+      "sizeBytes": 88820,
+      "sizeKb": 86.7
     },
     {
       "id": "blender-street-urban-chainlink-security-gate",
@@ -1483,8 +1483,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/street_urban/chainlink_security_gate.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/street_urban/chainlink_security_gate.glb",
-      "sizeBytes": 80740,
-      "sizeKb": 78.8
+      "sizeBytes": 81636,
+      "sizeKb": 79.7
     },
     {
       "id": "blender-street-urban-wooden-market-stall",
@@ -1500,8 +1500,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/street_urban/wooden_market_stall.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/street_urban/wooden_market_stall.glb",
-      "sizeBytes": 140332,
-      "sizeKb": 137.0
+      "sizeBytes": 140096,
+      "sizeKb": 136.8
     },
     {
       "id": "blender-street-urban-traffic-light-pole",
@@ -1516,8 +1516,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/street_urban/traffic_light_pole.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/street_urban/traffic_light_pole.glb",
-      "sizeBytes": 24504,
-      "sizeKb": 23.9
+      "sizeBytes": 24716,
+      "sizeKb": 24.1
     },
     {
       "id": "blender-street-urban-vintage-street-lamp",
@@ -1533,8 +1533,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/street_urban/vintage_street_lamp.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/street_urban/vintage_street_lamp.glb",
-      "sizeBytes": 17816,
-      "sizeKb": 17.4
+      "sizeBytes": 18024,
+      "sizeKb": 17.6
     },
     {
       "id": "blender-nature-landscape-wooden-footbridge",
@@ -1550,8 +1550,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/nature_landscape/wooden_footbridge.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/nature_landscape/wooden_footbridge.glb",
-      "sizeBytes": 178028,
-      "sizeKb": 173.9
+      "sizeBytes": 178768,
+      "sizeKb": 174.6
     },
     {
       "id": "blender-nature-landscape-campfire-ring",
@@ -1567,8 +1567,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/nature_landscape/campfire_ring.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/nature_landscape/campfire_ring.glb",
-      "sizeBytes": 44236,
-      "sizeKb": 43.2
+      "sizeBytes": 44740,
+      "sizeKb": 43.7
     },
     {
       "id": "blender-nature-landscape-cherry-blossom-sakura",
@@ -1584,8 +1584,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/nature_landscape/cherry_blossom_sakura.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/nature_landscape/cherry_blossom_sakura.glb",
-      "sizeBytes": 50228,
-      "sizeKb": 49.1
+      "sizeBytes": 50472,
+      "sizeKb": 49.3
     },
     {
       "id": "blender-nature-landscape-cinematic-boulder-cluster",
@@ -1600,8 +1600,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/nature_landscape/cinematic_boulder_cluster.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/nature_landscape/cinematic_boulder_cluster.glb",
-      "sizeBytes": 30300,
-      "sizeKb": 29.6
+      "sizeBytes": 30464,
+      "sizeKb": 29.8
     },
     {
       "id": "blender-nature-landscape-trees-pack",
@@ -1633,7 +1633,7 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/nature_landscape/crystal_cave_cluster.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/nature_landscape/crystal_cave_cluster.glb",
-      "sizeBytes": 20356,
+      "sizeBytes": 20396,
       "sizeKb": 19.9
     },
     {
@@ -1649,8 +1649,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/nature_landscape/graveyard_tombstone_iron.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/nature_landscape/graveyard_tombstone_iron.glb",
-      "sizeBytes": 47196,
-      "sizeKb": 46.1
+      "sizeBytes": 47856,
+      "sizeKb": 46.7
     },
     {
       "id": "blender-nature-landscape-oak-tree-lush",
@@ -1666,8 +1666,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/nature_landscape/oak_tree_lush.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/nature_landscape/oak_tree_lush.glb",
-      "sizeBytes": 48256,
-      "sizeKb": 47.1
+      "sizeBytes": 48540,
+      "sizeKb": 47.4
     },
     {
       "id": "blender-nature-landscape-snowy-arctic-pine",
@@ -1683,8 +1683,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/nature_landscape/snowy_arctic_pine.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/nature_landscape/snowy_arctic_pine.glb",
-      "sizeBytes": 20244,
-      "sizeKb": 19.8
+      "sizeBytes": 20392,
+      "sizeKb": 19.9
     },
     {
       "id": "blender-story-props-security-camera-pole",
@@ -1700,8 +1700,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/story_props/security_camera_pole.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/story_props/security_camera_pole.glb",
-      "sizeBytes": 25892,
-      "sizeKb": 25.3
+      "sizeBytes": 26056,
+      "sizeKb": 25.4
     },
     {
       "id": "blender-story-props-stack-of-cash-briefcase",
@@ -1717,8 +1717,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/story_props/stack_of_cash_briefcase.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/story_props/stack_of_cash_briefcase.glb",
-      "sizeBytes": 116828,
-      "sizeKb": 114.1
+      "sizeBytes": 117428,
+      "sizeKb": 114.7
     },
     {
       "id": "blender-story-props-red-explosive-barrel-tnt",
@@ -1734,8 +1734,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/story_props/red_explosive_barrel_tnt.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/story_props/red_explosive_barrel_tnt.glb",
-      "sizeBytes": 56088,
-      "sizeKb": 54.8
+      "sizeBytes": 56464,
+      "sizeKb": 55.1
     },
     {
       "id": "blender-story-props-magic-spellbook-pedestal",
@@ -1751,8 +1751,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/story_props/magic_spellbook_pedestal.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/story_props/magic_spellbook_pedestal.glb",
-      "sizeBytes": 52344,
-      "sizeKb": 51.1
+      "sizeBytes": 52460,
+      "sizeKb": 51.2
     },
     {
       "id": "blender-story-props-trophy-pedestal-gold",
@@ -1768,8 +1768,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/story_props/trophy_pedestal_gold.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/story_props/trophy_pedestal_gold.glb",
-      "sizeBytes": 49900,
-      "sizeKb": 48.7
+      "sizeBytes": 50188,
+      "sizeKb": 49.0
     },
     {
       "id": "blender-story-props-treasure-chest-gold",
@@ -1785,8 +1785,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/story_props/treasure_chest_gold.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/story_props/treasure_chest_gold.glb",
-      "sizeBytes": 56868,
-      "sizeKb": 55.5
+      "sizeBytes": 57080,
+      "sizeKb": 55.7
     },
     {
       "id": "blender-story-props-science-lab-beakers",
@@ -1802,8 +1802,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/story_props/science_lab_beakers.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/story_props/science_lab_beakers.glb",
-      "sizeBytes": 28416,
-      "sizeKb": 27.8
+      "sizeBytes": 28644,
+      "sizeKb": 28.0
     },
     {
       "id": "blender-story-props-story-props-pack",
@@ -1835,8 +1835,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/story_props/wooden_signpost_arrows.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/story_props/wooden_signpost_arrows.glb",
-      "sizeBytes": 28792,
-      "sizeKb": 28.1
+      "sizeBytes": 28872,
+      "sizeKb": 28.2
     },
     {
       "id": "blender-cinematic-fx-stage-meteor-fireball-rock",
@@ -1852,8 +1852,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/meteor_fireball_rock.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/meteor_fireball_rock.glb",
-      "sizeBytes": 23076,
-      "sizeKb": 22.5
+      "sizeBytes": 23252,
+      "sizeKb": 22.7
     },
     {
       "id": "blender-cinematic-fx-stage-laser-security-grid",
@@ -1869,8 +1869,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/laser_security_grid.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/laser_security_grid.glb",
-      "sizeBytes": 28304,
-      "sizeKb": 27.6
+      "sizeBytes": 28508,
+      "sizeKb": 27.8
     },
     {
       "id": "blender-cinematic-fx-stage-portal-archway-stone",
@@ -1886,8 +1886,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/portal_archway_stone.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/portal_archway_stone.glb",
-      "sizeBytes": 62808,
-      "sizeKb": 61.3
+      "sizeBytes": 63096,
+      "sizeKb": 61.6
     },
     {
       "id": "blender-cinematic-fx-stage-glowing-magic-circle",
@@ -1903,8 +1903,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/glowing_magic_circle.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/glowing_magic_circle.glb",
-      "sizeBytes": 86344,
-      "sizeKb": 84.3
+      "sizeBytes": 86496,
+      "sizeKb": 84.5
     },
     {
       "id": "blender-cinematic-fx-stage-hologram-projector-pad",
@@ -1920,8 +1920,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/hologram_projector_pad.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/hologram_projector_pad.glb",
-      "sizeBytes": 41620,
-      "sizeKb": 40.6
+      "sizeBytes": 41784,
+      "sizeKb": 40.8
     },
     {
       "id": "blender-cinematic-fx-stage-shattered-ground-crater",
@@ -1937,7 +1937,7 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/shattered_ground_crater.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/shattered_ground_crater.glb",
-      "sizeBytes": 82104,
+      "sizeBytes": 82140,
       "sizeKb": 80.2
     },
     {
@@ -1954,8 +1954,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/spotlight_truss_rig.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/spotlight_truss_rig.glb",
-      "sizeBytes": 54912,
-      "sizeKb": 53.6
+      "sizeBytes": 55240,
+      "sizeKb": 53.9
     },
     {
       "id": "blender-cinematic-fx-stage-cinema-cloud-cluster",
@@ -1970,8 +1970,8 @@
       ],
       "repoPath": "02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/cinema_cloud_cluster.glb",
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/cinema_cloud_cluster.glb",
-      "sizeBytes": 17584,
-      "sizeKb": 17.2
+      "sizeBytes": 17828,
+      "sizeKb": 17.4
     },
     {
       "id": "blender-vfx-meshes-vfx-bobbing-float",

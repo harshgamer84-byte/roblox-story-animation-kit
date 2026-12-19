@@ -177,8 +177,12 @@ def finalize_and_export(category, slug, display_name, tags):
     cx = (min_v.x + max_v.x) * 0.5
     cy = (min_v.y + max_v.y) * 0.5
     shift = Vector((-cx, -cy, -min_v.z))
+    rot_z180 = Matrix.Rotation(math.pi, 4, 'Z')
     for obj in meshes:
         obj.location += shift
+    bpy.context.view_layer.update()
+    for obj in meshes:
+        obj.matrix_world = rot_z180 @ obj.matrix_world
 
     cat_dir = os.path.join(OUT_ROOT, category)
     os.makedirs(cat_dir, exist_ok=True)
@@ -485,9 +489,9 @@ def build_bank_building_vault():
     add_box("Steps2", (7.8, 5.6, 0.25), (0, 0.15, 0.375), mat=trim, bevel=0.02)
     add_box("MainHall", (7.4, 4.8, 4.2), (0, -0.35, 2.6), mat=marble, bevel=0.05)
     add_box("Entablature", (7.8, 5.6, 0.42), (0, 0.1, 4.85), mat=marble, bevel=0.04)
-    # Classical pediment triangle approximated cleanly with 3-sided prism/roof
-    add_box("RoofL", (4.2, 5.7, 0.28), (-1.85, 0.1, 5.62), rot=(0, 0.36, 0), mat=trim, bevel=0.03)
-    add_box("RoofR", (4.2, 5.7, 0.28), (1.85, 0.1, 5.62), rot=(0, -0.36, 0), mat=trim, bevel=0.03)
+    # Classical pediment triangle peaking cleanly at center
+    add_box("RoofL", (4.2, 5.7, 0.28), (-1.85, 0.1, 5.62), rot=(0, -0.36, 0), mat=trim, bevel=0.03)
+    add_box("RoofR", (4.2, 5.7, 0.28), (1.85, 0.1, 5.62), rot=(0, 0.36, 0), mat=trim, bevel=0.03)
     add_box("GoldCrest", (1.6, 0.18, 0.52), (0, 2.92, 5.32), mat=gold, bevel=0.02)
     for sx in (-3.0, -1.2, 1.2, 3.0):
         add_cyl(f"BCol_{sx}", 0.26, 4.1, (sx, 2.55, 2.55), (0, 0, 0), 14, marble)
@@ -584,11 +588,11 @@ def build_finnish_snow_cabin():
         add_box(f"LogL_{i}", (0.32, 4.1, 0.32), (-2.35, 0, z), mat=log, bevel=0.08)
         add_box(f"LogR_{i}", (0.32, 4.1, 0.32), (2.35, 0, z), mat=log, bevel=0.08)
     add_box("CoreFill", (4.5, 3.5, 2.35), (0, 0, 1.55), mat=log, bevel=0.02)
-    # Snow-covered pitched roof
-    add_box("RoofSlope1", (5.9, 2.75, 0.24), (0, 1.05, 3.42), rot=(0.55, 0, 0), mat=log, bevel=0.03)
-    add_box("RoofSlope2", (5.9, 2.75, 0.24), (0, -1.05, 3.42), rot=(-0.55, 0, 0), mat=log, bevel=0.03)
-    add_box("SnowCap1", (6.0, 2.82, 0.22), (0, 1.08, 3.60), rot=(0.55, 0, 0), mat=snow, bevel=0.08)
-    add_box("SnowCap2", (6.0, 2.82, 0.22), (0, -1.08, 3.60), rot=(-0.55, 0, 0), mat=snow, bevel=0.08)
+    # Snow-covered pitched gable roof peaking cleanly at center ridge
+    add_box("RoofSlope1", (5.9, 2.75, 0.24), (0, 1.05, 3.42), rot=(-0.55, 0, 0), mat=log, bevel=0.03)
+    add_box("RoofSlope2", (5.9, 2.75, 0.24), (0, -1.05, 3.42), rot=(0.55, 0, 0), mat=log, bevel=0.03)
+    add_box("SnowCap1", (6.0, 2.82, 0.22), (0, 1.08, 3.62), rot=(-0.55, 0, 0), mat=snow, bevel=0.08)
+    add_box("SnowCap2", (6.0, 2.82, 0.22), (0, -1.08, 3.62), rot=(0.55, 0, 0), mat=snow, bevel=0.08)
     add_box("Chimney", (0.72, 0.72, 2.1), (1.45, -0.75, 4.05), mat=stone, bevel=0.04)
     add_box("Door", (0.96, 0.14, 1.85), (-0.95, 2.02, 1.28), mat=door, bevel=0.02)
     add_box("WinGlow", (1.15, 0.12, 0.92), (1.05, 2.02, 1.62), mat=glow, bevel=0.02)
