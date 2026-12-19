@@ -1,0 +1,2266 @@
+{
+  "schemaVersion": 1,
+  "repo": "harshgamer84-byte/roblox-story-animation-kit",
+  "branch": "main",
+  "generatedAt": "2026-12-19T05:25:25.502980+00:00",
+  "totalAssets": 130,
+  "categories": [
+    {
+      "id": "characters_v5",
+      "label": "Characters (Expressive v5)",
+      "count": 5
+    },
+    {
+      "id": "characters_v4",
+      "label": "Characters (Cinema Roster)",
+      "count": 28
+    },
+    {
+      "id": "characters_classic",
+      "label": "Characters (Classic)",
+      "count": 8
+    },
+    {
+      "id": "vehicles",
+      "label": "Vehicles",
+      "count": 8
+    },
+    {
+      "id": "buildings_sets",
+      "label": "Buildings & Sets",
+      "count": 13
+    },
+    {
+      "id": "interiors_furniture",
+      "label": "Interiors & Furniture",
+      "count": 8
+    },
+    {
+      "id": "weapons_gear",
+      "label": "Weapons & Gear",
+      "count": 9
+    },
+    {
+      "id": "street_urban",
+      "label": "Street & Urban",
+      "count": 8
+    },
+    {
+      "id": "nature_landscape",
+      "label": "Nature & Landscape",
+      "count": 9
+    },
+    {
+      "id": "story_props",
+      "label": "Story Props",
+      "count": 9
+    },
+    {
+      "id": "cinematic_fx_stage",
+      "label": "Cinematic FX & Stage",
+      "count": 8
+    },
+    {
+      "id": "vfx_meshes",
+      "label": "3D VFX Meshes",
+      "count": 12
+    },
+    {
+      "id": "environments",
+      "label": "Full Town Environments",
+      "count": 5
+    }
+  ],
+  "assets": [
+    {
+      "id": "blender-characters-v5-infantry-soldier",
+      "name": "Infantry Soldier (Winter v5)",
+      "category": "characters_v5",
+      "categoryLabel": "Characters (Expressive v5)",
+      "pack": "v5.2-winter",
+      "tags": [
+        "character",
+        "winter",
+        "expressive",
+        "roblox"
+      ],
+      "repoPath": "08_winter_never_ends_v5/characters/glb/infantry_soldier.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/08_winter_never_ends_v5/characters/glb/infantry_soldier.glb",
+      "sizeBytes": 2321680,
+      "sizeKb": 2267.3
+    },
+    {
+      "id": "blender-characters-v5-invading-commander",
+      "name": "Invading Commander (Winter v5)",
+      "category": "characters_v5",
+      "categoryLabel": "Characters (Expressive v5)",
+      "pack": "v5.2-winter",
+      "tags": [
+        "character",
+        "winter",
+        "expressive",
+        "roblox"
+      ],
+      "repoPath": "08_winter_never_ends_v5/characters/glb/invading_commander.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/08_winter_never_ends_v5/characters/glb/invading_commander.glb",
+      "sizeBytes": 2341208,
+      "sizeKb": 2286.3
+    },
+    {
+      "id": "blender-characters-v5-invading-scout",
+      "name": "Invading Scout (Winter v5)",
+      "category": "characters_v5",
+      "categoryLabel": "Characters (Expressive v5)",
+      "pack": "v5.2-winter",
+      "tags": [
+        "character",
+        "winter",
+        "expressive",
+        "roblox"
+      ],
+      "repoPath": "08_winter_never_ends_v5/characters/glb/invading_scout.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/08_winter_never_ends_v5/characters/glb/invading_scout.glb",
+      "sizeBytes": 2358724,
+      "sizeKb": 2303.4
+    },
+    {
+      "id": "blender-characters-v5-simo-peaceful-farmer",
+      "name": "Simo Peaceful Farmer (Winter v5)",
+      "category": "characters_v5",
+      "categoryLabel": "Characters (Expressive v5)",
+      "pack": "v5.2-winter",
+      "tags": [
+        "character",
+        "winter",
+        "expressive",
+        "roblox"
+      ],
+      "repoPath": "08_winter_never_ends_v5/characters/glb/simo_peaceful_farmer.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/08_winter_never_ends_v5/characters/glb/simo_peaceful_farmer.glb",
+      "sizeBytes": 4722984,
+      "sizeKb": 4612.3
+    },
+    {
+      "id": "blender-characters-v5-simo-white-death",
+      "name": "Simo White Death (Winter v5)",
+      "category": "characters_v5",
+      "categoryLabel": "Characters (Expressive v5)",
+      "pack": "v5.2-winter",
+      "tags": [
+        "character",
+        "winter",
+        "expressive",
+        "roblox"
+      ],
+      "repoPath": "08_winter_never_ends_v5/characters/glb/simo_white_death.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/08_winter_never_ends_v5/characters/glb/simo_white_death.glb",
+      "sizeBytes": 5116964,
+      "sizeKb": 4997.0
+    },
+    {
+      "id": "blender-characters-v4-ancient-god-celestial",
+      "name": "Ancient God Celestial",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/ancient_god_celestial.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/ancient_god_celestial.glb",
+      "sizeBytes": 3268820,
+      "sizeKb": 3192.2
+    },
+    {
+      "id": "blender-characters-v4-anime-sorcerer-blindfold",
+      "name": "Anime Sorcerer Blindfold",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/anime_sorcerer_blindfold.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/anime_sorcerer_blindfold.glb",
+      "sizeBytes": 3817288,
+      "sizeKb": 3727.8
+    },
+    {
+      "id": "blender-characters-v4-anime-swordsman-white",
+      "name": "Anime Swordsman White",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/anime_swordsman_white.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/anime_swordsman_white.glb",
+      "sizeBytes": 3273540,
+      "sizeKb": 3196.8
+    },
+    {
+      "id": "blender-characters-v4-best-friend-glasses",
+      "name": "Best Friend Glasses",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/best_friend_glasses.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/best_friend_glasses.glb",
+      "sizeBytes": 3281940,
+      "sizeKb": 3205.0
+    },
+    {
+      "id": "blender-characters-v4-blacksmith-apron",
+      "name": "Blacksmith Apron",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/blacksmith_apron.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/blacksmith_apron.glb",
+      "sizeBytes": 2437460,
+      "sizeKb": 2380.3
+    },
+    {
+      "id": "blender-characters-v4-cursed-villain-crimson",
+      "name": "Cursed Villain Crimson",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/cursed_villain_crimson.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/cursed_villain_crimson.glb",
+      "sizeBytes": 1568656,
+      "sizeKb": 1531.9
+    },
+    {
+      "id": "blender-characters-v4-cyber-glitch-avatar",
+      "name": "Cyber Glitch Avatar",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/cyber_glitch_avatar.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/cyber_glitch_avatar.glb",
+      "sizeBytes": 3821840,
+      "sizeKb": 3732.3
+    },
+    {
+      "id": "blender-characters-v4-dragon-kin-fighter",
+      "name": "Dragon Kin Fighter",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/dragon_kin_fighter.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/dragon_kin_fighter.glb",
+      "sizeBytes": 1571164,
+      "sizeKb": 1534.3
+    },
+    {
+      "id": "blender-characters-v4-grandpa-elder-master",
+      "name": "Grandpa Elder Master",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/grandpa_elder_master.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/grandpa_elder_master.glb",
+      "sizeBytes": 3267704,
+      "sizeKb": 3191.1
+    },
+    {
+      "id": "blender-characters-v4-hero-classic-noob",
+      "name": "Hero Classic Noob",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/hero_classic_noob.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/hero_classic_noob.glb",
+      "sizeBytes": 2421036,
+      "sizeKb": 2364.3
+    },
+    {
+      "id": "blender-characters-v4-hero-hoodie-blue",
+      "name": "Hero Hoodie Blue",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/hero_hoodie_blue.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/hero_hoodie_blue.glb",
+      "sizeBytes": 3273316,
+      "sizeKb": 3196.6
+    },
+    {
+      "id": "blender-characters-v4-hero-street-red",
+      "name": "Hero Street Red",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/hero_street_red.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/hero_street_red.glb",
+      "sizeBytes": 3277648,
+      "sizeKb": 3200.8
+    },
+    {
+      "id": "blender-characters-v4-kid-cap-backpack",
+      "name": "Kid Cap Backpack",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/kid_cap_backpack.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/kid_cap_backpack.glb",
+      "sizeBytes": 3288000,
+      "sizeKb": 3210.9
+    },
+    {
+      "id": "blender-characters-v4-king-golden-crown",
+      "name": "King Golden Crown",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/king_golden_crown.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/king_golden_crown.glb",
+      "sizeBytes": 3277092,
+      "sizeKb": 3200.3
+    },
+    {
+      "id": "blender-characters-v4-knight-golden-armor",
+      "name": "Knight Golden Armor",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/knight_golden_armor.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/knight_golden_armor.glb",
+      "sizeBytes": 1550680,
+      "sizeKb": 1514.3
+    },
+    {
+      "id": "blender-characters-v4-lawyer-prosecutor",
+      "name": "Lawyer Prosecutor",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/lawyer_prosecutor.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/lawyer_prosecutor.glb",
+      "sizeBytes": 87964,
+      "sizeKb": 85.9
+    },
+    {
+      "id": "blender-characters-v4-mage-wizard-hat",
+      "name": "Mage Wizard Hat",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/mage_wizard_hat.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/mage_wizard_hat.glb",
+      "sizeBytes": 3272192,
+      "sizeKb": 3195.5
+    },
+    {
+      "id": "blender-characters-v4-mayor-suit-tophat",
+      "name": "Mayor Suit Tophat",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/mayor_suit_tophat.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/mayor_suit_tophat.glb",
+      "sizeBytes": 92044,
+      "sizeKb": 89.9
+    },
+    {
+      "id": "blender-characters-v4-officer-tactical",
+      "name": "Officer Tactical",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/officer_tactical.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/officer_tactical.glb",
+      "sizeBytes": 2440788,
+      "sizeKb": 2383.6
+    },
+    {
+      "id": "blender-characters-v4-popular-girl-pink",
+      "name": "Popular Girl Pink",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/popular_girl_pink.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/popular_girl_pink.glb",
+      "sizeBytes": 3806696,
+      "sizeKb": 3717.5
+    },
+    {
+      "id": "blender-characters-v4-rival-dark-jacket",
+      "name": "Rival Dark Jacket",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/rival_dark_jacket.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/rival_dark_jacket.glb",
+      "sizeBytes": 3814804,
+      "sizeKb": 3725.4
+    },
+    {
+      "id": "blender-characters-v4-school-student-uniform",
+      "name": "School Student Uniform",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/school_student_uniform.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/school_student_uniform.glb",
+      "sizeBytes": 92012,
+      "sizeKb": 89.9
+    },
+    {
+      "id": "blender-characters-v4-scientist-labcoat",
+      "name": "Scientist Labcoat",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/scientist_labcoat.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/scientist_labcoat.glb",
+      "sizeBytes": 90120,
+      "sizeKb": 88.0
+    },
+    {
+      "id": "blender-characters-v4-shadow-entity-horror",
+      "name": "Shadow Entity Horror",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/shadow_entity_horror.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/shadow_entity_horror.glb",
+      "sizeBytes": 2421272,
+      "sizeKb": 2364.5
+    },
+    {
+      "id": "blender-characters-v4-shopkeeper-cashier",
+      "name": "Shopkeeper Cashier",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/shopkeeper_cashier.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/shopkeeper_cashier.glb",
+      "sizeBytes": 2439652,
+      "sizeKb": 2382.5
+    },
+    {
+      "id": "blender-characters-v4-thief-masked-bandit",
+      "name": "Thief Masked Bandit",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/thief_masked_bandit.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/thief_masked_bandit.glb",
+      "sizeBytes": 3257260,
+      "sizeKb": 3180.9
+    },
+    {
+      "id": "blender-characters-v4-weeping-giant-colossus",
+      "name": "Weeping Giant Colossus",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/weeping_giant_colossus.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/weeping_giant_colossus.glb",
+      "sizeBytes": 1549480,
+      "sizeKb": 1513.2
+    },
+    {
+      "id": "blender-characters-v4-zombie-walker",
+      "name": "Zombie Walker",
+      "category": "characters_v4",
+      "categoryLabel": "Characters (Cinema Roster)",
+      "pack": "v4-cinema",
+      "tags": [
+        "character",
+        "roblox",
+        "cinema",
+        "avatar"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/character_roster/glb/zombie_walker.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/character_roster/glb/zombie_walker.glb",
+      "sizeBytes": 2438980,
+      "sizeKb": 2381.8
+    },
+    {
+      "id": "blender-characters-classic-char-civilian",
+      "name": "Civilian (Classic)",
+      "category": "characters_classic",
+      "categoryLabel": "Characters (Classic)",
+      "pack": "v3-classic",
+      "tags": [
+        "character",
+        "classic",
+        "roblox"
+      ],
+      "repoPath": "02_asset_library/glb_models/char_civilian.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/glb_models/char_civilian.glb",
+      "sizeBytes": 36212,
+      "sizeKb": 35.4
+    },
+    {
+      "id": "blender-characters-classic-char-dragon-kin",
+      "name": "Dragon Kin (Classic)",
+      "category": "characters_classic",
+      "categoryLabel": "Characters (Classic)",
+      "pack": "v3-classic",
+      "tags": [
+        "character",
+        "classic",
+        "roblox"
+      ],
+      "repoPath": "02_asset_library/glb_models/char_dragon_kin.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/glb_models/char_dragon_kin.glb",
+      "sizeBytes": 41136,
+      "sizeKb": 40.2
+    },
+    {
+      "id": "blender-characters-classic-char-giant-titan",
+      "name": "Giant Titan (Classic)",
+      "category": "characters_classic",
+      "categoryLabel": "Characters (Classic)",
+      "pack": "v3-classic",
+      "tags": [
+        "character",
+        "classic",
+        "roblox"
+      ],
+      "repoPath": "02_asset_library/glb_models/char_giant_titan.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/glb_models/char_giant_titan.glb",
+      "sizeBytes": 29000,
+      "sizeKb": 28.3
+    },
+    {
+      "id": "blender-characters-classic-char-hero",
+      "name": "Hero (Classic)",
+      "category": "characters_classic",
+      "categoryLabel": "Characters (Classic)",
+      "pack": "v3-classic",
+      "tags": [
+        "character",
+        "classic",
+        "roblox"
+      ],
+      "repoPath": "02_asset_library/glb_models/char_hero.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/glb_models/char_hero.glb",
+      "sizeBytes": 37936,
+      "sizeKb": 37.0
+    },
+    {
+      "id": "blender-characters-classic-char-insect-mantis",
+      "name": "Insect Mantis (Classic)",
+      "category": "characters_classic",
+      "categoryLabel": "Characters (Classic)",
+      "pack": "v3-classic",
+      "tags": [
+        "character",
+        "classic",
+        "roblox"
+      ],
+      "repoPath": "02_asset_library/glb_models/char_insect_mantis.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/glb_models/char_insect_mantis.glb",
+      "sizeBytes": 40840,
+      "sizeKb": 39.9
+    },
+    {
+      "id": "blender-characters-classic-char-knight",
+      "name": "Knight (Classic)",
+      "category": "characters_classic",
+      "categoryLabel": "Characters (Classic)",
+      "pack": "v3-classic",
+      "tags": [
+        "character",
+        "classic",
+        "roblox"
+      ],
+      "repoPath": "02_asset_library/glb_models/char_knight.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/glb_models/char_knight.glb",
+      "sizeBytes": 36892,
+      "sizeKb": 36.0
+    },
+    {
+      "id": "blender-characters-classic-char-sheriff",
+      "name": "Sheriff (Classic)",
+      "category": "characters_classic",
+      "categoryLabel": "Characters (Classic)",
+      "pack": "v3-classic",
+      "tags": [
+        "character",
+        "classic",
+        "roblox"
+      ],
+      "repoPath": "02_asset_library/glb_models/char_sheriff.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/glb_models/char_sheriff.glb",
+      "sizeBytes": 37980,
+      "sizeKb": 37.1
+    },
+    {
+      "id": "blender-characters-classic-char-villain-boss",
+      "name": "Villain Boss (Classic)",
+      "category": "characters_classic",
+      "categoryLabel": "Characters (Classic)",
+      "pack": "v3-classic",
+      "tags": [
+        "character",
+        "classic",
+        "roblox"
+      ],
+      "repoPath": "02_asset_library/glb_models/char_villain_boss.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/glb_models/char_villain_boss.glb",
+      "sizeBytes": 44028,
+      "sizeKb": 43.0
+    },
+    {
+      "id": "blender-vehicles-armored-swat-van",
+      "name": "Armored SWAT Van",
+      "category": "vehicles",
+      "categoryLabel": "Vehicles",
+      "pack": "v5-mega",
+      "tags": [
+        "vehicle",
+        "police",
+        "tactical",
+        "action"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/vehicles/armored_swat_van.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/vehicles/armored_swat_van.glb",
+      "sizeBytes": 153028,
+      "sizeKb": 149.4
+    },
+    {
+      "id": "blender-vehicles-city-pickup-truck",
+      "name": "City Pickup Truck",
+      "category": "vehicles",
+      "categoryLabel": "Vehicles",
+      "pack": "v5-mega",
+      "tags": [
+        "vehicle",
+        "truck",
+        "town",
+        "offroad"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/vehicles/city_pickup_truck.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/vehicles/city_pickup_truck.glb",
+      "sizeBytes": 130800,
+      "sizeKb": 127.7
+    },
+    {
+      "id": "blender-vehicles-military-tank",
+      "name": "Military Tank",
+      "category": "vehicles",
+      "categoryLabel": "Vehicles",
+      "pack": "v5-mega",
+      "tags": [
+        "vehicle",
+        "war",
+        "military",
+        "winter",
+        "action"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/vehicles/military_tank.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/vehicles/military_tank.glb",
+      "sizeBytes": 84688,
+      "sizeKb": 82.7
+    },
+    {
+      "id": "blender-vehicles-police-cruiser",
+      "name": "Police Cruiser",
+      "category": "vehicles",
+      "categoryLabel": "Vehicles",
+      "pack": "v5-mega",
+      "tags": [
+        "vehicle",
+        "car",
+        "police",
+        "chase",
+        "city"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/vehicles/police_cruiser.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/vehicles/police_cruiser.glb",
+      "sizeBytes": 173700,
+      "sizeKb": 169.6
+    },
+    {
+      "id": "blender-vehicles-rescue-helicopter",
+      "name": "Rescue Helicopter",
+      "category": "vehicles",
+      "categoryLabel": "Vehicles",
+      "pack": "v5-mega",
+      "tags": [
+        "vehicle",
+        "air",
+        "rescue",
+        "action"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/vehicles/rescue_helicopter.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/vehicles/rescue_helicopter.glb",
+      "sizeBytes": 94172,
+      "sizeKb": 92.0
+    },
+    {
+      "id": "blender-vehicles-school-bus",
+      "name": "School Bus",
+      "category": "vehicles",
+      "categoryLabel": "Vehicles",
+      "pack": "v5-mega",
+      "tags": [
+        "vehicle",
+        "school",
+        "bus",
+        "town"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/vehicles/school_bus.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/vehicles/school_bus.glb",
+      "sizeBytes": 186312,
+      "sizeKb": 181.9
+    },
+    {
+      "id": "blender-vehicles-speed-motorcycle",
+      "name": "Speed Motorcycle",
+      "category": "vehicles",
+      "categoryLabel": "Vehicles",
+      "pack": "v5-mega",
+      "tags": [
+        "vehicle",
+        "bike",
+        "chase",
+        "cyber"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/vehicles/speed_motorcycle.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/vehicles/speed_motorcycle.glb",
+      "sizeBytes": 57760,
+      "sizeKb": 56.4
+    },
+    {
+      "id": "blender-vehicles-sports-supercar",
+      "name": "Sports Supercar",
+      "category": "vehicles",
+      "categoryLabel": "Vehicles",
+      "pack": "v5-mega",
+      "tags": [
+        "vehicle",
+        "car",
+        "luxury",
+        "race",
+        "rich"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/vehicles/sports_supercar.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/vehicles/sports_supercar.glb",
+      "sizeBytes": 139528,
+      "sizeKb": 136.3
+    },
+    {
+      "id": "blender-buildings-sets-city-skyscraper-block",
+      "name": "City Skyscraper Tower",
+      "category": "buildings_sets",
+      "categoryLabel": "Buildings & Sets",
+      "pack": "v5-mega",
+      "tags": [
+        "building",
+        "city",
+        "urban",
+        "night"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/buildings_sets/city_skyscraper_block.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/buildings_sets/city_skyscraper_block.glb",
+      "sizeBytes": 85632,
+      "sizeKb": 83.6
+    },
+    {
+      "id": "blender-buildings-sets-bank-building-vault",
+      "name": "Classical Bank Building",
+      "category": "buildings_sets",
+      "categoryLabel": "Buildings & Sets",
+      "pack": "v5-mega",
+      "tags": [
+        "building",
+        "bank",
+        "heist",
+        "city"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/buildings_sets/bank_building_vault.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/buildings_sets/bank_building_vault.glb",
+      "sizeBytes": 112800,
+      "sizeKb": 110.2
+    },
+    {
+      "id": "blender-buildings-sets-clock-tower",
+      "name": "Clock Tower",
+      "category": "buildings_sets",
+      "categoryLabel": "Buildings & Sets",
+      "pack": "v3-classic",
+      "tags": [
+        "building",
+        "town",
+        "medieval",
+        "classic"
+      ],
+      "repoPath": "02_asset_library/glb_models/clock_tower.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/glb_models/clock_tower.glb",
+      "sizeBytes": 223120,
+      "sizeKb": 217.9
+    },
+    {
+      "id": "blender-buildings-sets-finnish-snow-cabin",
+      "name": "Finnish Snow Cabin",
+      "category": "buildings_sets",
+      "categoryLabel": "Buildings & Sets",
+      "pack": "v5-mega",
+      "tags": [
+        "building",
+        "winter",
+        "snow",
+        "cabin"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/buildings_sets/finnish_snow_cabin.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/buildings_sets/finnish_snow_cabin.glb",
+      "sizeBytes": 285112,
+      "sizeKb": 278.4
+    },
+    {
+      "id": "blender-buildings-sets-hospital-clinic",
+      "name": "Hospital Clinic",
+      "category": "buildings_sets",
+      "categoryLabel": "Buildings & Sets",
+      "pack": "v5-mega",
+      "tags": [
+        "building",
+        "hospital",
+        "medical",
+        "story"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/buildings_sets/hospital_clinic.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/buildings_sets/hospital_clinic.glb",
+      "sizeBytes": 106624,
+      "sizeKb": 104.1
+    },
+    {
+      "id": "blender-buildings-sets-house-medieval",
+      "name": "House Medieval",
+      "category": "buildings_sets",
+      "categoryLabel": "Buildings & Sets",
+      "pack": "v3-classic",
+      "tags": [
+        "building",
+        "town",
+        "medieval",
+        "classic"
+      ],
+      "repoPath": "02_asset_library/glb_models/house_medieval.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/glb_models/house_medieval.glb",
+      "sizeBytes": 77784,
+      "sizeKb": 76.0
+    },
+    {
+      "id": "blender-buildings-sets-house-suburban",
+      "name": "House Suburban",
+      "category": "buildings_sets",
+      "categoryLabel": "Buildings & Sets",
+      "pack": "v3-classic",
+      "tags": [
+        "building",
+        "town",
+        "medieval",
+        "classic"
+      ],
+      "repoPath": "02_asset_library/glb_models/house_suburban.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/glb_models/house_suburban.glb",
+      "sizeBytes": 65108,
+      "sizeKb": 63.6
+    },
+    {
+      "id": "blender-buildings-sets-medieval-castle-tower",
+      "name": "Medieval Castle Tower",
+      "category": "buildings_sets",
+      "categoryLabel": "Buildings & Sets",
+      "pack": "v5-mega",
+      "tags": [
+        "building",
+        "medieval",
+        "fantasy",
+        "knight"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/buildings_sets/medieval_castle_tower.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/buildings_sets/medieval_castle_tower.glb",
+      "sizeBytes": 141824,
+      "sizeKb": 138.5
+    },
+    {
+      "id": "blender-buildings-sets-police-station",
+      "name": "Police Station",
+      "category": "buildings_sets",
+      "categoryLabel": "Buildings & Sets",
+      "pack": "v5-mega",
+      "tags": [
+        "building",
+        "police",
+        "city",
+        "crime"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/buildings_sets/police_station.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/buildings_sets/police_station.glb",
+      "sizeBytes": 92980,
+      "sizeKb": 90.8
+    },
+    {
+      "id": "blender-buildings-sets-prison-cell-block",
+      "name": "Prison Cell Block",
+      "category": "buildings_sets",
+      "categoryLabel": "Buildings & Sets",
+      "pack": "v5-mega",
+      "tags": [
+        "interior",
+        "prison",
+        "jail",
+        "crime"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/buildings_sets/prison_cell_block.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/buildings_sets/prison_cell_block.glb",
+      "sizeBytes": 101612,
+      "sizeKb": 99.2
+    },
+    {
+      "id": "blender-buildings-sets-roblox-school-building",
+      "name": "Roblox School Building",
+      "category": "buildings_sets",
+      "categoryLabel": "Buildings & Sets",
+      "pack": "v5-mega",
+      "tags": [
+        "building",
+        "school",
+        "town"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/buildings_sets/roblox_school_building.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/buildings_sets/roblox_school_building.glb",
+      "sizeBytes": 141916,
+      "sizeKb": 138.6
+    },
+    {
+      "id": "blender-buildings-sets-stone-guardian-statue",
+      "name": "Stone Guardian Statue",
+      "category": "buildings_sets",
+      "categoryLabel": "Buildings & Sets",
+      "pack": "v3-classic",
+      "tags": [
+        "building",
+        "town",
+        "medieval",
+        "classic"
+      ],
+      "repoPath": "02_asset_library/glb_models/stone_guardian_statue.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/glb_models/stone_guardian_statue.glb",
+      "sizeBytes": 23868,
+      "sizeKb": 23.3
+    },
+    {
+      "id": "blender-buildings-sets-stone-well",
+      "name": "Stone Well",
+      "category": "buildings_sets",
+      "categoryLabel": "Buildings & Sets",
+      "pack": "v3-classic",
+      "tags": [
+        "building",
+        "town",
+        "medieval",
+        "classic"
+      ],
+      "repoPath": "02_asset_library/glb_models/stone_well.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/glb_models/stone_well.glb",
+      "sizeBytes": 9676,
+      "sizeKb": 9.4
+    },
+    {
+      "id": "blender-interiors-furniture-bank-vault-door",
+      "name": "Armored Bank Vault Door",
+      "category": "interiors_furniture",
+      "categoryLabel": "Interiors & Furniture",
+      "pack": "v5-mega",
+      "tags": [
+        "interior",
+        "bank",
+        "heist",
+        "vault"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/interiors_furniture/bank_vault_door.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/interiors_furniture/bank_vault_door.glb",
+      "sizeBytes": 78312,
+      "sizeKb": 76.5
+    },
+    {
+      "id": "blender-interiors-furniture-classroom-desk-chair",
+      "name": "Classroom Desk & Chair",
+      "category": "interiors_furniture",
+      "categoryLabel": "Interiors & Furniture",
+      "pack": "v5-mega",
+      "tags": [
+        "interior",
+        "school",
+        "furniture"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/interiors_furniture/classroom_desk_chair.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/interiors_furniture/classroom_desk_chair.glb",
+      "sizeBytes": 62952,
+      "sizeKb": 61.5
+    },
+    {
+      "id": "blender-interiors-furniture-courtroom-judge-bench",
+      "name": "Courtroom Judge Bench",
+      "category": "interiors_furniture",
+      "categoryLabel": "Interiors & Furniture",
+      "pack": "v5-mega",
+      "tags": [
+        "interior",
+        "court",
+        "law",
+        "story"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/interiors_furniture/courtroom_judge_bench.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/interiors_furniture/courtroom_judge_bench.glb",
+      "sizeBytes": 63196,
+      "sizeKb": 61.7
+    },
+    {
+      "id": "blender-interiors-furniture-cozy-bedroom-set",
+      "name": "Cozy Bedroom Set",
+      "category": "interiors_furniture",
+      "categoryLabel": "Interiors & Furniture",
+      "pack": "v5-mega",
+      "tags": [
+        "interior",
+        "bedroom",
+        "home",
+        "furniture"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/interiors_furniture/cozy_bedroom_set.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/interiors_furniture/cozy_bedroom_set.glb",
+      "sizeBytes": 69680,
+      "sizeKb": 68.0
+    },
+    {
+      "id": "blender-interiors-furniture-office-boss-desk",
+      "name": "Executive Boss Desk",
+      "category": "interiors_furniture",
+      "categoryLabel": "Interiors & Furniture",
+      "pack": "v5-mega",
+      "tags": [
+        "interior",
+        "office",
+        "ceo",
+        "furniture"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/interiors_furniture/office_boss_desk.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/interiors_furniture/office_boss_desk.glb",
+      "sizeBytes": 86464,
+      "sizeKb": 84.4
+    },
+    {
+      "id": "blender-interiors-furniture-hospital-bed-monitor",
+      "name": "Hospital Bed & Monitor",
+      "category": "interiors_furniture",
+      "categoryLabel": "Interiors & Furniture",
+      "pack": "v5-mega",
+      "tags": [
+        "interior",
+        "hospital",
+        "medical"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/interiors_furniture/hospital_bed_monitor.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/interiors_furniture/hospital_bed_monitor.glb",
+      "sizeBytes": 76352,
+      "sizeKb": 74.6
+    },
+    {
+      "id": "blender-interiors-furniture-cinema-couch-tv-set",
+      "name": "Living Room Sofa & TV",
+      "category": "interiors_furniture",
+      "categoryLabel": "Interiors & Furniture",
+      "pack": "v5-mega",
+      "tags": [
+        "interior",
+        "home",
+        "living",
+        "furniture"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/interiors_furniture/cinema_couch_tv_set.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/interiors_furniture/cinema_couch_tv_set.glb",
+      "sizeBytes": 70924,
+      "sizeKb": 69.3
+    },
+    {
+      "id": "blender-interiors-furniture-dining-feast-table",
+      "name": "Medieval Feast Table",
+      "category": "interiors_furniture",
+      "categoryLabel": "Interiors & Furniture",
+      "pack": "v5-mega",
+      "tags": [
+        "interior",
+        "dining",
+        "medieval",
+        "furniture"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/interiors_furniture/dining_feast_table.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/interiors_furniture/dining_feast_table.glb",
+      "sizeBytes": 145124,
+      "sizeKb": 141.7
+    },
+    {
+      "id": "blender-weapons-gear-arcane-magic-staff",
+      "name": "Arcane Crystal Staff",
+      "category": "weapons_gear",
+      "categoryLabel": "Weapons & Gear",
+      "pack": "v5-mega",
+      "tags": [
+        "weapon",
+        "magic",
+        "wizard",
+        "fantasy"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/weapons_gear/arcane_magic_staff.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/weapons_gear/arcane_magic_staff.glb",
+      "sizeBytes": 44720,
+      "sizeKb": 43.7
+    },
+    {
+      "id": "blender-weapons-gear-weapons-pack",
+      "name": "Classic Weapons Pack",
+      "category": "weapons_gear",
+      "categoryLabel": "Weapons & Gear",
+      "pack": "v3-classic",
+      "tags": [
+        "weapon",
+        "pack",
+        "sword"
+      ],
+      "repoPath": "02_asset_library/glb_models/weapons_pack.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/glb_models/weapons_pack.glb",
+      "sizeBytes": 64488,
+      "sizeKb": 63.0
+    },
+    {
+      "id": "blender-weapons-gear-cyber-plasma-blade",
+      "name": "Cyber Plasma Blade",
+      "category": "weapons_gear",
+      "categoryLabel": "Weapons & Gear",
+      "pack": "v5-mega",
+      "tags": [
+        "weapon",
+        "scifi",
+        "cyber",
+        "neon"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/weapons_gear/cyber_plasma_blade.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/weapons_gear/cyber_plasma_blade.glb",
+      "sizeBytes": 32924,
+      "sizeKb": 32.2
+    },
+    {
+      "id": "blender-weapons-gear-medieval-greatsword-shield",
+      "name": "Knight Greatsword & Shield",
+      "category": "weapons_gear",
+      "categoryLabel": "Weapons & Gear",
+      "pack": "v5-mega",
+      "tags": [
+        "weapon",
+        "medieval",
+        "knight",
+        "sword"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/weapons_gear/medieval_greatsword_shield.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/weapons_gear/medieval_greatsword_shield.glb",
+      "sizeBytes": 53228,
+      "sizeKb": 52.0
+    },
+    {
+      "id": "blender-weapons-gear-golden-crown-scepter",
+      "name": "Royal Crown & Scepter",
+      "category": "weapons_gear",
+      "categoryLabel": "Weapons & Gear",
+      "pack": "v5-mega",
+      "tags": [
+        "prop",
+        "royal",
+        "king",
+        "gold"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/weapons_gear/golden_crown_scepter.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/weapons_gear/golden_crown_scepter.glb",
+      "sizeBytes": 63684,
+      "sizeKb": 62.2
+    },
+    {
+      "id": "blender-weapons-gear-katana-glowing-blade",
+      "name": "Spirit Katana & Stand",
+      "category": "weapons_gear",
+      "categoryLabel": "Weapons & Gear",
+      "pack": "v5-mega",
+      "tags": [
+        "weapon",
+        "katana",
+        "anime",
+        "sword"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/weapons_gear/katana_glowing_blade.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/weapons_gear/katana_glowing_blade.glb",
+      "sizeBytes": 40264,
+      "sizeKb": 39.3
+    },
+    {
+      "id": "blender-weapons-gear-tactical-assault-rifle",
+      "name": "Tactical Assault Rifle",
+      "category": "weapons_gear",
+      "categoryLabel": "Weapons & Gear",
+      "pack": "v5-mega",
+      "tags": [
+        "weapon",
+        "tactical",
+        "military",
+        "action"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/weapons_gear/tactical_assault_rifle.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/weapons_gear/tactical_assault_rifle.glb",
+      "sizeBytes": 65928,
+      "sizeKb": 64.4
+    },
+    {
+      "id": "blender-weapons-gear-tactical-backpack-radio",
+      "name": "Tactical Backpack & Radio",
+      "category": "weapons_gear",
+      "categoryLabel": "Weapons & Gear",
+      "pack": "v5-mega",
+      "tags": [
+        "gear",
+        "military",
+        "adventure"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/weapons_gear/tactical_backpack_radio.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/weapons_gear/tactical_backpack_radio.glb",
+      "sizeBytes": 63700,
+      "sizeKb": 62.2
+    },
+    {
+      "id": "blender-weapons-gear-mosin-sniper-rifle",
+      "name": "Winter Sniper Rifle",
+      "category": "weapons_gear",
+      "categoryLabel": "Weapons & Gear",
+      "pack": "v5-mega",
+      "tags": [
+        "weapon",
+        "rifle",
+        "winter",
+        "military"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/weapons_gear/mosin_sniper_rifle.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/weapons_gear/mosin_sniper_rifle.glb",
+      "sizeBytes": 63920,
+      "sizeKb": 62.4
+    },
+    {
+      "id": "blender-street-urban-city-bus-stop",
+      "name": "City Bus Stop Shelter",
+      "category": "street_urban",
+      "categoryLabel": "Street & Urban",
+      "pack": "v5-mega",
+      "tags": [
+        "street",
+        "city",
+        "night"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/street_urban/city_bus_stop.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/street_urban/city_bus_stop.glb",
+      "sizeBytes": 55356,
+      "sizeKb": 54.1
+    },
+    {
+      "id": "blender-street-urban-fire-hydrant-barrier",
+      "name": "Fire Hydrant & Barricade",
+      "category": "street_urban",
+      "categoryLabel": "Street & Urban",
+      "pack": "v5-mega",
+      "tags": [
+        "street",
+        "police",
+        "city"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/street_urban/fire_hydrant_barrier.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/street_urban/fire_hydrant_barrier.glb",
+      "sizeBytes": 68908,
+      "sizeKb": 67.3
+    },
+    {
+      "id": "blender-street-urban-vending-machine-neon",
+      "name": "Neon Vending Machine",
+      "category": "street_urban",
+      "categoryLabel": "Street & Urban",
+      "pack": "v5-mega",
+      "tags": [
+        "street",
+        "anime",
+        "city",
+        "neon"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/street_urban/vending_machine_neon.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/street_urban/vending_machine_neon.glb",
+      "sizeBytes": 64920,
+      "sizeKb": 63.4
+    },
+    {
+      "id": "blender-street-urban-park-bench-trashbin",
+      "name": "Park Bench & Bin",
+      "category": "street_urban",
+      "categoryLabel": "Street & Urban",
+      "pack": "v5-mega",
+      "tags": [
+        "street",
+        "park",
+        "town"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/street_urban/park_bench_trashbin.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/street_urban/park_bench_trashbin.glb",
+      "sizeBytes": 88452,
+      "sizeKb": 86.4
+    },
+    {
+      "id": "blender-street-urban-chainlink-security-gate",
+      "name": "Security Fence & Gate",
+      "category": "street_urban",
+      "categoryLabel": "Street & Urban",
+      "pack": "v5-mega",
+      "tags": [
+        "street",
+        "prison",
+        "military"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/street_urban/chainlink_security_gate.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/street_urban/chainlink_security_gate.glb",
+      "sizeBytes": 80740,
+      "sizeKb": 78.8
+    },
+    {
+      "id": "blender-street-urban-wooden-market-stall",
+      "name": "Town Market Stall",
+      "category": "street_urban",
+      "categoryLabel": "Street & Urban",
+      "pack": "v5-mega",
+      "tags": [
+        "street",
+        "medieval",
+        "town",
+        "shop"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/street_urban/wooden_market_stall.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/street_urban/wooden_market_stall.glb",
+      "sizeBytes": 140332,
+      "sizeKb": 137.0
+    },
+    {
+      "id": "blender-street-urban-traffic-light-pole",
+      "name": "Traffic Light Pole",
+      "category": "street_urban",
+      "categoryLabel": "Street & Urban",
+      "pack": "v5-mega",
+      "tags": [
+        "street",
+        "city",
+        "road"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/street_urban/traffic_light_pole.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/street_urban/traffic_light_pole.glb",
+      "sizeBytes": 24504,
+      "sizeKb": 23.9
+    },
+    {
+      "id": "blender-street-urban-vintage-street-lamp",
+      "name": "Vintage Street Lamp",
+      "category": "street_urban",
+      "categoryLabel": "Street & Urban",
+      "pack": "v5-mega",
+      "tags": [
+        "street",
+        "light",
+        "town",
+        "night"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/street_urban/vintage_street_lamp.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/street_urban/vintage_street_lamp.glb",
+      "sizeBytes": 17816,
+      "sizeKb": 17.4
+    },
+    {
+      "id": "blender-nature-landscape-wooden-footbridge",
+      "name": "Arched Wooden Footbridge",
+      "category": "nature_landscape",
+      "categoryLabel": "Nature & Landscape",
+      "pack": "v5-mega",
+      "tags": [
+        "nature",
+        "park",
+        "medieval",
+        "bridge"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/nature_landscape/wooden_footbridge.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/nature_landscape/wooden_footbridge.glb",
+      "sizeBytes": 178028,
+      "sizeKb": 173.9
+    },
+    {
+      "id": "blender-nature-landscape-campfire-ring",
+      "name": "Campfire Stone Ring",
+      "category": "nature_landscape",
+      "categoryLabel": "Nature & Landscape",
+      "pack": "v5-mega",
+      "tags": [
+        "nature",
+        "fire",
+        "camping",
+        "survival"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/nature_landscape/campfire_ring.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/nature_landscape/campfire_ring.glb",
+      "sizeBytes": 44236,
+      "sizeKb": 43.2
+    },
+    {
+      "id": "blender-nature-landscape-cherry-blossom-sakura",
+      "name": "Cherry Blossom Sakura Tree",
+      "category": "nature_landscape",
+      "categoryLabel": "Nature & Landscape",
+      "pack": "v5-mega",
+      "tags": [
+        "nature",
+        "anime",
+        "tree",
+        "pink"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/nature_landscape/cherry_blossom_sakura.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/nature_landscape/cherry_blossom_sakura.glb",
+      "sizeBytes": 50228,
+      "sizeKb": 49.1
+    },
+    {
+      "id": "blender-nature-landscape-cinematic-boulder-cluster",
+      "name": "Cinematic Boulder Cluster",
+      "category": "nature_landscape",
+      "categoryLabel": "Nature & Landscape",
+      "pack": "v5-mega",
+      "tags": [
+        "nature",
+        "rock",
+        "landscape"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/nature_landscape/cinematic_boulder_cluster.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/nature_landscape/cinematic_boulder_cluster.glb",
+      "sizeBytes": 30300,
+      "sizeKb": 29.6
+    },
+    {
+      "id": "blender-nature-landscape-trees-pack",
+      "name": "Classic Trees Pack",
+      "category": "nature_landscape",
+      "categoryLabel": "Nature & Landscape",
+      "pack": "v3-classic",
+      "tags": [
+        "nature",
+        "trees",
+        "pack"
+      ],
+      "repoPath": "02_asset_library/glb_models/trees_pack.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/glb_models/trees_pack.glb",
+      "sizeBytes": 30492,
+      "sizeKb": 29.8
+    },
+    {
+      "id": "blender-nature-landscape-crystal-cave-cluster",
+      "name": "Glowing Crystal Cluster",
+      "category": "nature_landscape",
+      "categoryLabel": "Nature & Landscape",
+      "pack": "v5-mega",
+      "tags": [
+        "nature",
+        "fantasy",
+        "cave",
+        "glow"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/nature_landscape/crystal_cave_cluster.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/nature_landscape/crystal_cave_cluster.glb",
+      "sizeBytes": 20356,
+      "sizeKb": 19.9
+    },
+    {
+      "id": "blender-nature-landscape-graveyard-tombstone-iron",
+      "name": "Graveyard Tombstone & Fence",
+      "category": "nature_landscape",
+      "categoryLabel": "Nature & Landscape",
+      "pack": "v5-mega",
+      "tags": [
+        "horror",
+        "mystery",
+        "night"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/nature_landscape/graveyard_tombstone_iron.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/nature_landscape/graveyard_tombstone_iron.glb",
+      "sizeBytes": 47196,
+      "sizeKb": 46.1
+    },
+    {
+      "id": "blender-nature-landscape-oak-tree-lush",
+      "name": "Lush Roblox Oak Tree",
+      "category": "nature_landscape",
+      "categoryLabel": "Nature & Landscape",
+      "pack": "v5-mega",
+      "tags": [
+        "nature",
+        "town",
+        "tree",
+        "forest"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/nature_landscape/oak_tree_lush.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/nature_landscape/oak_tree_lush.glb",
+      "sizeBytes": 48256,
+      "sizeKb": 47.1
+    },
+    {
+      "id": "blender-nature-landscape-snowy-arctic-pine",
+      "name": "Snowy Arctic Pine Tree",
+      "category": "nature_landscape",
+      "categoryLabel": "Nature & Landscape",
+      "pack": "v5-mega",
+      "tags": [
+        "nature",
+        "winter",
+        "snow",
+        "tree"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/nature_landscape/snowy_arctic_pine.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/nature_landscape/snowy_arctic_pine.glb",
+      "sizeBytes": 20244,
+      "sizeKb": 19.8
+    },
+    {
+      "id": "blender-story-props-security-camera-pole",
+      "name": "CCTV Security Camera",
+      "category": "story_props",
+      "categoryLabel": "Story Props",
+      "pack": "v5-mega",
+      "tags": [
+        "prop",
+        "crime",
+        "heist",
+        "city"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/story_props/security_camera_pole.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/story_props/security_camera_pole.glb",
+      "sizeBytes": 25892,
+      "sizeKb": 25.3
+    },
+    {
+      "id": "blender-story-props-stack-of-cash-briefcase",
+      "name": "Cash Briefcase",
+      "category": "story_props",
+      "categoryLabel": "Story Props",
+      "pack": "v5-mega",
+      "tags": [
+        "prop",
+        "heist",
+        "money",
+        "rich"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/story_props/stack_of_cash_briefcase.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/story_props/stack_of_cash_briefcase.glb",
+      "sizeBytes": 116828,
+      "sizeKb": 114.1
+    },
+    {
+      "id": "blender-story-props-red-explosive-barrel-tnt",
+      "name": "Explosive Barrel & TNT",
+      "category": "story_props",
+      "categoryLabel": "Story Props",
+      "pack": "v5-mega",
+      "tags": [
+        "prop",
+        "action",
+        "explosion",
+        "danger"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/story_props/red_explosive_barrel_tnt.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/story_props/red_explosive_barrel_tnt.glb",
+      "sizeBytes": 56088,
+      "sizeKb": 54.8
+    },
+    {
+      "id": "blender-story-props-magic-spellbook-pedestal",
+      "name": "Glowing Spellbook Lectern",
+      "category": "story_props",
+      "categoryLabel": "Story Props",
+      "pack": "v5-mega",
+      "tags": [
+        "prop",
+        "magic",
+        "fantasy",
+        "glow"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/story_props/magic_spellbook_pedestal.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/story_props/magic_spellbook_pedestal.glb",
+      "sizeBytes": 52344,
+      "sizeKb": 51.1
+    },
+    {
+      "id": "blender-story-props-trophy-pedestal-gold",
+      "name": "Golden Trophy Pedestal",
+      "category": "story_props",
+      "categoryLabel": "Story Props",
+      "pack": "v5-mega",
+      "tags": [
+        "prop",
+        "victory",
+        "school",
+        "gold"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/story_props/trophy_pedestal_gold.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/story_props/trophy_pedestal_gold.glb",
+      "sizeBytes": 49900,
+      "sizeKb": 48.7
+    },
+    {
+      "id": "blender-story-props-treasure-chest-gold",
+      "name": "Open Gold Treasure Chest",
+      "category": "story_props",
+      "categoryLabel": "Story Props",
+      "pack": "v5-mega",
+      "tags": [
+        "prop",
+        "gold",
+        "fantasy",
+        "rich"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/story_props/treasure_chest_gold.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/story_props/treasure_chest_gold.glb",
+      "sizeBytes": 56868,
+      "sizeKb": 55.5
+    },
+    {
+      "id": "blender-story-props-science-lab-beakers",
+      "name": "Science Lab Workbench",
+      "category": "story_props",
+      "categoryLabel": "Story Props",
+      "pack": "v5-mega",
+      "tags": [
+        "prop",
+        "science",
+        "school",
+        "glow"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/story_props/science_lab_beakers.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/story_props/science_lab_beakers.glb",
+      "sizeBytes": 28416,
+      "sizeKb": 27.8
+    },
+    {
+      "id": "blender-story-props-story-props-pack",
+      "name": "Story Props Pack",
+      "category": "story_props",
+      "categoryLabel": "Story Props",
+      "pack": "v3-classic",
+      "tags": [
+        "prop",
+        "pack",
+        "classic"
+      ],
+      "repoPath": "02_asset_library/glb_models/story_props_pack.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/glb_models/story_props_pack.glb",
+      "sizeBytes": 133112,
+      "sizeKb": 130.0
+    },
+    {
+      "id": "blender-story-props-wooden-signpost-arrows",
+      "name": "Town Wooden Signpost",
+      "category": "story_props",
+      "categoryLabel": "Story Props",
+      "pack": "v5-mega",
+      "tags": [
+        "prop",
+        "town",
+        "medieval",
+        "direction"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/story_props/wooden_signpost_arrows.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/story_props/wooden_signpost_arrows.glb",
+      "sizeBytes": 28792,
+      "sizeKb": 28.1
+    },
+    {
+      "id": "blender-cinematic-fx-stage-meteor-fireball-rock",
+      "name": "Blazing Meteor Fireball",
+      "category": "cinematic_fx_stage",
+      "categoryLabel": "Cinematic FX & Stage",
+      "pack": "v5-mega",
+      "tags": [
+        "fx",
+        "fire",
+        "destruction",
+        "climax"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/meteor_fireball_rock.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/meteor_fireball_rock.glb",
+      "sizeBytes": 23076,
+      "sizeKb": 22.5
+    },
+    {
+      "id": "blender-cinematic-fx-stage-laser-security-grid",
+      "name": "Crimson Laser Security Grid",
+      "category": "cinematic_fx_stage",
+      "categoryLabel": "Cinematic FX & Stage",
+      "pack": "v5-mega",
+      "tags": [
+        "fx",
+        "heist",
+        "scifi",
+        "laser"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/laser_security_grid.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/laser_security_grid.glb",
+      "sizeBytes": 28304,
+      "sizeKb": 27.6
+    },
+    {
+      "id": "blender-cinematic-fx-stage-portal-archway-stone",
+      "name": "Dimensional Portal Archway",
+      "category": "cinematic_fx_stage",
+      "categoryLabel": "Cinematic FX & Stage",
+      "pack": "v5-mega",
+      "tags": [
+        "fx",
+        "portal",
+        "fantasy",
+        "glow"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/portal_archway_stone.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/portal_archway_stone.glb",
+      "sizeBytes": 62808,
+      "sizeKb": 61.3
+    },
+    {
+      "id": "blender-cinematic-fx-stage-glowing-magic-circle",
+      "name": "Glowing Magic Rune Circle",
+      "category": "cinematic_fx_stage",
+      "categoryLabel": "Cinematic FX & Stage",
+      "pack": "v5-mega",
+      "tags": [
+        "fx",
+        "anime",
+        "magic",
+        "powerup"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/glowing_magic_circle.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/glowing_magic_circle.glb",
+      "sizeBytes": 86344,
+      "sizeKb": 84.3
+    },
+    {
+      "id": "blender-cinematic-fx-stage-hologram-projector-pad",
+      "name": "Hologram Projector Pad",
+      "category": "cinematic_fx_stage",
+      "categoryLabel": "Cinematic FX & Stage",
+      "pack": "v5-mega",
+      "tags": [
+        "fx",
+        "scifi",
+        "cyber",
+        "glow"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/hologram_projector_pad.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/hologram_projector_pad.glb",
+      "sizeBytes": 41620,
+      "sizeKb": 40.6
+    },
+    {
+      "id": "blender-cinematic-fx-stage-shattered-ground-crater",
+      "name": "Shattered Impact Crater",
+      "category": "cinematic_fx_stage",
+      "categoryLabel": "Cinematic FX & Stage",
+      "pack": "v5-mega",
+      "tags": [
+        "fx",
+        "fight",
+        "anime",
+        "destruction"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/shattered_ground_crater.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/shattered_ground_crater.glb",
+      "sizeBytes": 82104,
+      "sizeKb": 80.2
+    },
+    {
+      "id": "blender-cinematic-fx-stage-spotlight-truss-rig",
+      "name": "Stage Spotlight Truss",
+      "category": "cinematic_fx_stage",
+      "categoryLabel": "Cinematic FX & Stage",
+      "pack": "v5-mega",
+      "tags": [
+        "fx",
+        "stage",
+        "lighting",
+        "concert"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/spotlight_truss_rig.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/spotlight_truss_rig.glb",
+      "sizeBytes": 54912,
+      "sizeKb": 53.6
+    },
+    {
+      "id": "blender-cinematic-fx-stage-cinema-cloud-cluster",
+      "name": "Stylized Sky Cloud Cluster",
+      "category": "cinematic_fx_stage",
+      "categoryLabel": "Cinematic FX & Stage",
+      "pack": "v5-mega",
+      "tags": [
+        "fx",
+        "sky",
+        "environment"
+      ],
+      "repoPath": "02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/cinema_cloud_cluster.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/cinema_cloud_cluster.glb",
+      "sizeBytes": 17584,
+      "sizeKb": 17.2
+    },
+    {
+      "id": "blender-vfx-meshes-vfx-bobbing-float",
+      "name": "VFX: Bobbing Float",
+      "category": "vfx_meshes",
+      "categoryLabel": "3D VFX Meshes",
+      "pack": "v4-vfx",
+      "tags": [
+        "vfx",
+        "fx",
+        "effect",
+        "3d"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/vfx_library/glb/vfx_bobbing_float.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/vfx_library/glb/vfx_bobbing_float.glb",
+      "sizeBytes": 50412,
+      "sizeKb": 49.2
+    },
+    {
+      "id": "blender-vfx-meshes-vfx-burn-smoke-char",
+      "name": "VFX: Burn Smoke Char",
+      "category": "vfx_meshes",
+      "categoryLabel": "3D VFX Meshes",
+      "pack": "v4-vfx",
+      "tags": [
+        "vfx",
+        "fx",
+        "effect",
+        "3d"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/vfx_library/glb/vfx_burn_smoke_char.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/vfx_library/glb/vfx_burn_smoke_char.glb",
+      "sizeBytes": 37656,
+      "sizeKb": 36.8
+    },
+    {
+      "id": "blender-vfx-meshes-vfx-fire-flame",
+      "name": "VFX: Fire Flame",
+      "category": "vfx_meshes",
+      "categoryLabel": "3D VFX Meshes",
+      "pack": "v4-vfx",
+      "tags": [
+        "vfx",
+        "fx",
+        "effect",
+        "3d"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/vfx_library/glb/vfx_fire_flame.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/vfx_library/glb/vfx_fire_flame.glb",
+      "sizeBytes": 26724,
+      "sizeKb": 26.1
+    },
+    {
+      "id": "blender-vfx-meshes-vfx-flowing-water",
+      "name": "VFX: Flowing Water",
+      "category": "vfx_meshes",
+      "categoryLabel": "3D VFX Meshes",
+      "pack": "v4-vfx",
+      "tags": [
+        "vfx",
+        "fx",
+        "effect",
+        "3d"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/vfx_library/glb/vfx_flowing_water.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/vfx_library/glb/vfx_flowing_water.glb",
+      "sizeBytes": 37508,
+      "sizeKb": 36.6
+    },
+    {
+      "id": "blender-vfx-meshes-vfx-gas-smoke-air",
+      "name": "VFX: Gas Smoke Air",
+      "category": "vfx_meshes",
+      "categoryLabel": "3D VFX Meshes",
+      "pack": "v4-vfx",
+      "tags": [
+        "vfx",
+        "fx",
+        "effect",
+        "3d"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/vfx_library/glb/vfx_gas_smoke_air.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/vfx_library/glb/vfx_gas_smoke_air.glb",
+      "sizeBytes": 32632,
+      "sizeKb": 31.9
+    },
+    {
+      "id": "blender-vfx-meshes-vfx-lightning-bolt",
+      "name": "VFX: Lightning Bolt",
+      "category": "vfx_meshes",
+      "categoryLabel": "3D VFX Meshes",
+      "pack": "v4-vfx",
+      "tags": [
+        "vfx",
+        "fx",
+        "effect",
+        "3d"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/vfx_library/glb/vfx_lightning_bolt.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/vfx_library/glb/vfx_lightning_bolt.glb",
+      "sizeBytes": 17716,
+      "sizeKb": 17.3
+    },
+    {
+      "id": "blender-vfx-meshes-vfx-portal-vortex",
+      "name": "VFX: Portal Vortex",
+      "category": "vfx_meshes",
+      "categoryLabel": "3D VFX Meshes",
+      "pack": "v4-vfx",
+      "tags": [
+        "vfx",
+        "fx",
+        "effect",
+        "3d"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/vfx_library/glb/vfx_portal_vortex.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/vfx_library/glb/vfx_portal_vortex.glb",
+      "sizeBytes": 32576,
+      "sizeKb": 31.8
+    },
+    {
+      "id": "blender-vfx-meshes-vfx-power-aura",
+      "name": "VFX: Power Aura",
+      "category": "vfx_meshes",
+      "categoryLabel": "3D VFX Meshes",
+      "pack": "v4-vfx",
+      "tags": [
+        "vfx",
+        "fx",
+        "effect",
+        "3d"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/vfx_library/glb/vfx_power_aura.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/vfx_library/glb/vfx_power_aura.glb",
+      "sizeBytes": 25404,
+      "sizeKb": 24.8
+    },
+    {
+      "id": "blender-vfx-meshes-vfx-rocks-debris",
+      "name": "VFX: Rocks Debris",
+      "category": "vfx_meshes",
+      "categoryLabel": "3D VFX Meshes",
+      "pack": "v4-vfx",
+      "tags": [
+        "vfx",
+        "fx",
+        "effect",
+        "3d"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/vfx_library/glb/vfx_rocks_debris.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/vfx_library/glb/vfx_rocks_debris.glb",
+      "sizeBytes": 41964,
+      "sizeKb": 41.0
+    },
+    {
+      "id": "blender-vfx-meshes-vfx-shatter-crack",
+      "name": "VFX: Shatter Crack",
+      "category": "vfx_meshes",
+      "categoryLabel": "3D VFX Meshes",
+      "pack": "v4-vfx",
+      "tags": [
+        "vfx",
+        "fx",
+        "effect",
+        "3d"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/vfx_library/glb/vfx_shatter_crack.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/vfx_library/glb/vfx_shatter_crack.glb",
+      "sizeBytes": 31416,
+      "sizeKb": 30.7
+    },
+    {
+      "id": "blender-vfx-meshes-vfx-shockwave-impact",
+      "name": "VFX: Shockwave Impact",
+      "category": "vfx_meshes",
+      "categoryLabel": "3D VFX Meshes",
+      "pack": "v4-vfx",
+      "tags": [
+        "vfx",
+        "fx",
+        "effect",
+        "3d"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/vfx_library/glb/vfx_shockwave_impact.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/vfx_library/glb/vfx_shockwave_impact.glb",
+      "sizeBytes": 32456,
+      "sizeKb": 31.7
+    },
+    {
+      "id": "blender-vfx-meshes-vfx-water-splash",
+      "name": "VFX: Water Splash",
+      "category": "vfx_meshes",
+      "categoryLabel": "3D VFX Meshes",
+      "pack": "v4-vfx",
+      "tags": [
+        "vfx",
+        "fx",
+        "effect",
+        "3d"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/vfx_library/glb/vfx_water_splash.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/vfx_library/glb/vfx_water_splash.glb",
+      "sizeBytes": 75220,
+      "sizeKb": 73.5
+    },
+    {
+      "id": "blender-environments-chess-arena",
+      "name": "Chess Arena",
+      "category": "environments",
+      "categoryLabel": "Full Town Environments",
+      "pack": "v3-classic",
+      "tags": [
+        "environment",
+        "town",
+        "arena",
+        "set"
+      ],
+      "repoPath": "02_asset_library/glb_models/chess_arena.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/glb_models/chess_arena.glb",
+      "sizeBytes": 123312,
+      "sizeKb": 120.4
+    },
+    {
+      "id": "blender-environments-cinema-town-street-v4",
+      "name": "Cinema Town Street V4",
+      "category": "environments",
+      "categoryLabel": "Full Town Environments",
+      "pack": "v4-env",
+      "tags": [
+        "environment",
+        "town",
+        "street",
+        "set"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/roblox_environments/cinema_town_street_v4.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/roblox_environments/cinema_town_street_v4.glb",
+      "sizeBytes": 12671236,
+      "sizeKb": 12374.3
+    },
+    {
+      "id": "blender-environments-classic-town-full",
+      "name": "Classic Town Full",
+      "category": "environments",
+      "categoryLabel": "Full Town Environments",
+      "pack": "v3-classic",
+      "tags": [
+        "environment",
+        "town",
+        "arena",
+        "set"
+      ],
+      "repoPath": "02_asset_library/glb_models/classic_town_full.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/glb_models/classic_town_full.glb",
+      "sizeBytes": 841960,
+      "sizeKb": 822.2
+    },
+    {
+      "id": "blender-environments-ground-and-mountains",
+      "name": "Ground And Mountains",
+      "category": "environments",
+      "categoryLabel": "Full Town Environments",
+      "pack": "v3-classic",
+      "tags": [
+        "environment",
+        "town",
+        "arena",
+        "set"
+      ],
+      "repoPath": "02_asset_library/glb_models/ground_and_mountains.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/glb_models/ground_and_mountains.glb",
+      "sizeBytes": 67784,
+      "sizeKb": 66.2
+    },
+    {
+      "id": "blender-environments-street-segment",
+      "name": "Street Segment",
+      "category": "environments",
+      "categoryLabel": "Full Town Environments",
+      "pack": "v3-classic",
+      "tags": [
+        "environment",
+        "town",
+        "arena",
+        "set"
+      ],
+      "repoPath": "02_asset_library/glb_models/street_segment.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/glb_models/street_segment.glb",
+      "sizeBytes": 64220,
+      "sizeKb": 62.7
+    }
+  ]
+}
