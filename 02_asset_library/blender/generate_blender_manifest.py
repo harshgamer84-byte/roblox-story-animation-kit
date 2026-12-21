@@ -91,6 +91,7 @@ CATEGORY_LABELS = {
     "nature_landscape": "Nature & Landscape",
     "story_props": "Story Props",
     "cinematic_fx_stage": "Cinematic FX & Stage",
+    "realistic_cc0": "Realistic Cinema Props (CC0)",
     "vfx_meshes": "3D VFX Meshes",
     "environments": "Full Town Environments",
 }
@@ -107,6 +108,8 @@ def classify(rel_path: str, stem: str):
         cat = parts[2]
         label, tags = V5_LABELS.get(stem, (humanize(stem), [cat]))
         return cat, label, tags, "v5-mega"
+    if "realistic_glb" in parts:
+        return "realistic_cc0", f"{humanize(stem)} (Realistic PBR)", ["realistic", "pbr", "cc0", "polyhaven", "cinema"], "v4-cc0-realistic"
     if "08_winter_never_ends_v5" in parts:
         return "characters_v5", f"{humanize(stem)} (Winter v5)", ["character", "winter", "expressive", "roblox"], "v5.2-winter"
     if "character_roster" in parts:

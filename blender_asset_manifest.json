@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "repo": "harshgamer84-byte/roblox-story-animation-kit",
   "branch": "main",
-  "generatedAt": "2026-12-19T05:29:09.217374+00:00",
-  "totalAssets": 130,
+  "generatedAt": "2026-12-21T16:26:51.006417+00:00",
+  "totalAssets": 155,
   "categories": [
     {
       "id": "characters_v5",
@@ -59,6 +59,11 @@
       "id": "cinematic_fx_stage",
       "label": "Cinematic FX & Stage",
       "count": 8
+    },
+    {
+      "id": "realistic_cc0",
+      "label": "Realistic Cinema Props (CC0)",
+      "count": 25
     },
     {
       "id": "vfx_meshes",
@@ -1972,6 +1977,456 @@
       "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v5_blender_mega_pack/cinematic_fx_stage/cinema_cloud_cluster.glb",
       "sizeBytes": 17828,
       "sizeKb": 17.4
+    },
+    {
+      "id": "blender-realistic-cc0-alarm-clock-01",
+      "name": "Alarm Clock 01 (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/alarm_clock_01.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/alarm_clock_01.glb",
+      "sizeBytes": 676256,
+      "sizeKb": 660.4
+    },
+    {
+      "id": "blender-realistic-cc0-barrel-01",
+      "name": "Barrel 01 (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/barrel_01.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/barrel_01.glb",
+      "sizeBytes": 203848,
+      "sizeKb": 199.1
+    },
+    {
+      "id": "blender-realistic-cc0-boombox",
+      "name": "Boombox (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/boombox.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/boombox.glb",
+      "sizeBytes": 695892,
+      "sizeKb": 679.6
+    },
+    {
+      "id": "blender-realistic-cc0-cardboard-box-01",
+      "name": "Cardboard Box 01 (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/cardboard_box_01.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/cardboard_box_01.glb",
+      "sizeBytes": 476540,
+      "sizeKb": 465.4
+    },
+    {
+      "id": "blender-realistic-cc0-cashregister-01",
+      "name": "Cashregister 01 (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/cashregister_01.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/cashregister_01.glb",
+      "sizeBytes": 669128,
+      "sizeKb": 653.4
+    },
+    {
+      "id": "blender-realistic-cc0-chandelier-01",
+      "name": "Chandelier 01 (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/chandelier_01.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/chandelier_01.glb",
+      "sizeBytes": 1053848,
+      "sizeKb": 1029.1
+    },
+    {
+      "id": "blender-realistic-cc0-coffeecart-01",
+      "name": "Coffeecart 01 (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/coffeecart_01.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/coffeecart_01.glb",
+      "sizeBytes": 1124664,
+      "sizeKb": 1098.3
+    },
+    {
+      "id": "blender-realistic-cc0-covered-car",
+      "name": "Covered Car (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/covered_car.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/covered_car.glb",
+      "sizeBytes": 517088,
+      "sizeKb": 505.0
+    },
+    {
+      "id": "blender-realistic-cc0-fern-02",
+      "name": "Fern 02 (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/fern_02.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/fern_02.glb",
+      "sizeBytes": 504508,
+      "sizeKb": 492.7
+    },
+    {
+      "id": "blender-realistic-cc0-gothiccabinet-01",
+      "name": "Gothiccabinet 01 (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/gothiccabinet_01.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/gothiccabinet_01.glb",
+      "sizeBytes": 612396,
+      "sizeKb": 598.0
+    },
+    {
+      "id": "blender-realistic-cc0-grass-medium-01",
+      "name": "Grass Medium 01 (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/grass_medium_01.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/grass_medium_01.glb",
+      "sizeBytes": 1395152,
+      "sizeKb": 1362.5
+    },
+    {
+      "id": "blender-realistic-cc0-lantern-01",
+      "name": "Lantern 01 (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/lantern_01.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/lantern_01.glb",
+      "sizeBytes": 1319448,
+      "sizeKb": 1288.5
+    },
+    {
+      "id": "blender-realistic-cc0-modern-arm-chair-01",
+      "name": "Modern Arm Chair 01 (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/modern_arm_chair_01.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/modern_arm_chair_01.glb",
+      "sizeBytes": 386264,
+      "sizeKb": 377.2
+    },
+    {
+      "id": "blender-realistic-cc0-outdoor-table-chair-set-01",
+      "name": "Outdoor Table Chair Set 01 (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/outdoor_table_chair_set_01.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/outdoor_table_chair_set_01.glb",
+      "sizeBytes": 657264,
+      "sizeKb": 641.9
+    },
+    {
+      "id": "blender-realistic-cc0-potted-plant-02",
+      "name": "Potted Plant 02 (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/potted_plant_02.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/potted_plant_02.glb",
+      "sizeBytes": 2346644,
+      "sizeKb": 2291.6
+    },
+    {
+      "id": "blender-realistic-cc0-power-box-01",
+      "name": "Power Box 01 (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/power_box_01.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/power_box_01.glb",
+      "sizeBytes": 885176,
+      "sizeKb": 864.4
+    },
+    {
+      "id": "blender-realistic-cc0-rock-moss-set-01",
+      "name": "Rock Moss Set 01 (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/rock_moss_set_01.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/rock_moss_set_01.glb",
+      "sizeBytes": 1556192,
+      "sizeKb": 1519.7
+    },
+    {
+      "id": "blender-realistic-cc0-rock-moss-set-02",
+      "name": "Rock Moss Set 02 (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/rock_moss_set_02.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/rock_moss_set_02.glb",
+      "sizeBytes": 1440800,
+      "sizeKb": 1407.0
+    },
+    {
+      "id": "blender-realistic-cc0-sofa-02",
+      "name": "Sofa 02 (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/sofa_02.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/sofa_02.glb",
+      "sizeBytes": 157108,
+      "sizeKb": 153.4
+    },
+    {
+      "id": "blender-realistic-cc0-street-lamp-01",
+      "name": "Street Lamp 01 (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/street_lamp_01.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/street_lamp_01.glb",
+      "sizeBytes": 1074428,
+      "sizeKb": 1049.2
+    },
+    {
+      "id": "blender-realistic-cc0-television-01",
+      "name": "Television 01 (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/television_01.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/television_01.glb",
+      "sizeBytes": 189372,
+      "sizeKb": 184.9
+    },
+    {
+      "id": "blender-realistic-cc0-treasure-chest",
+      "name": "Treasure Chest (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/treasure_chest.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/treasure_chest.glb",
+      "sizeBytes": 2976488,
+      "sizeKb": 2906.7
+    },
+    {
+      "id": "blender-realistic-cc0-wetfloorsign-01",
+      "name": "Wetfloorsign 01 (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/wetfloorsign_01.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/wetfloorsign_01.glb",
+      "sizeBytes": 76144,
+      "sizeKb": 74.4
+    },
+    {
+      "id": "blender-realistic-cc0-wooden-picnic-table",
+      "name": "Wooden Picnic Table (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/wooden_picnic_table.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/wooden_picnic_table.glb",
+      "sizeBytes": 451808,
+      "sizeKb": 441.2
+    },
+    {
+      "id": "blender-realistic-cc0-wooden-table-02",
+      "name": "Wooden Table 02 (Realistic PBR)",
+      "category": "realistic_cc0",
+      "categoryLabel": "Realistic Cinema Props (CC0)",
+      "pack": "v4-cc0-realistic",
+      "tags": [
+        "realistic",
+        "pbr",
+        "cc0",
+        "polyhaven",
+        "cinema"
+      ],
+      "repoPath": "02_asset_library/v4_cinema_assets/realistic_glb/wooden_table_02.glb",
+      "rawUrl": "https://raw.githubusercontent.com/harshgamer84-byte/roblox-story-animation-kit/main/02_asset_library/v4_cinema_assets/realistic_glb/wooden_table_02.glb",
+      "sizeBytes": 99540,
+      "sizeKb": 97.2
     },
     {
       "id": "blender-vfx-meshes-vfx-bobbing-float",
