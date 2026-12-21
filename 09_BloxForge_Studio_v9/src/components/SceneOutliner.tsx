@@ -10,6 +10,8 @@ import {
   Eye,
   EyeOff,
   FileBox,
+  Hammer,
+  Hand,
   Layers,
   Lock,
   Plus,
@@ -22,6 +24,7 @@ import {
 import type {
   CustomBoneOffsets,
   ExpressionId,
+  HandAttachSocket,
   ModularPropId,
   PoseMotionId,
   RobloxCharacterAsset,
@@ -41,6 +44,7 @@ interface SceneOutlinerProps {
   onAddPropObject: (propId: ModularPropId) => void;
   onTriggerImportGlb: () => void;
   onOpenBlenderLibrary: () => void;
+  onOpenAssetForge?: () => void;
   onToggleVisible: (id: string) => void;
   onToggleLocked: (id: string) => void;
   onDuplicateObject: (id: string) => void;
@@ -69,6 +73,7 @@ const EXPRESSIONS: Array<{ id: ExpressionId; label: string }> = [
 
 const POSES: Array<{ id: PoseMotionId; label: string }> = [
   { id: 'idle_breath', label: 'Idle Breath' },
+  { id: 'walk_cycle', label: 'Walk Cycle' },
   { id: 'dramatic_turn', label: 'Dramatic Turn' },
   { id: 'sprint_chase', label: 'Sprint Chase' },
   { id: 'knockback_fall', label: 'Knockback Fall' },
@@ -86,6 +91,7 @@ export const SceneOutliner: React.FC<SceneOutlinerProps> = ({
   onAddPropObject,
   onTriggerImportGlb,
   onOpenBlenderLibrary,
+  onOpenAssetForge,
   onToggleVisible,
   onToggleLocked,
   onDuplicateObject,
@@ -105,7 +111,9 @@ export const SceneOutliner: React.FC<SceneOutlinerProps> = ({
   });
 
   const charObjects = stageState.sceneObjects.filter((o) => o.kind === 'character');
-  const propObjects = stageState.sceneObjects.filter((o) => o.kind === 'prop');
+  const propObjects = stageState.sceneObjects.filter(
+    (o) => o.kind === 'prop' || o.kind === 'procedural'
+  );
   const glbObjects = stageState.sceneObjects.filter((o) => o.kind === 'glb');
   const selectedObj =
     stageState.sceneObjects.find((o) => o.id === stageState.selectedObjectId) ?? null;
@@ -264,6 +272,17 @@ export const SceneOutliner: React.FC<SceneOutlinerProps> = ({
           <CloudDownload className="h-3.5 w-3.5 shrink-0" />
           <span>+ Blender 3D Library</span>
         </button>
+        {onOpenAssetForge && (
+          <button
+            type="button"
+            onClick={onOpenAssetForge}
+            data-testid="open-asset-forge-btn"
+            className="col-span-2 inline-flex items-center justify-center gap-1.5 rounded-md border border-cyan-500/45 bg-cyan-500/12 px-2.5 py-1.5 text-[11px] font-semibold text-cyan-200 hover:bg-cyan-500/20 cursor-pointer transition-colors"
+          >
+            <Hammer className="h-3.5 w-3.5 shrink-0 text-cyan-300" />
+            <span>3D Forge · URL · Video Extract</span>
+          </button>
+        )}
         <button
           type="button"
           onClick={() => setAddMenu((m) => (m === 'character' ? 'none' : 'character'))}
@@ -658,6 +677,52 @@ export const SceneOutliner: React.FC<SceneOutlinerProps> = ({
               >
                 Open Full R15 Pose Editor →
               </button>
+            </div>
+          )}
+
+          {/* Hand-Held Prop Attachment for Props, Forged 3D Assets, and GLBs */}
+          {selectedObj.kind !== 'character' && charObjects.length > 0 && (
+            <div className="space-y-1.5 pt-1.5 border-t border-slate-800">
+              <label className="flex flex-col gap-1 text-[10px]">
+                <span className="inline-flex items-center gap-1 font-medium text-cyan-300">
+                  <Hand className="h-3 w-3" />
+                  <span>Attach to Character Hand</span>
+                </span>
+                <select
+                  aria-label="Attach prop to character hand"
+                  data-testid="prop-hand-attach-select"
+                  disabled={selectedObj.locked}
+                  value={
+                    selectedObj.attachedToObjectId && selectedObj.attachedHand
+                      ? `${selectedObj.attachedToObjectId}|${selectedObj.attachedHand}`
+                      : ''
+                  }
+                  onChange={(e) => {
+                    const val = e.target.value;
+                    if (!val) {
+                      onUpdateObject(selectedObj.id, {
+                        attachedToObjectId: null,
+                        attachedHand: null,
+                      });
+                    } else {
+                      const [targetId, hand] = val.split('|');
+                      onUpdateObject(selectedObj.id, {
+                        attachedToObjectId: targetId,
+                        attachedHand: (hand as HandAttachSocket) || 'right',
+                      });
+                    }
+                  }}
+                  className="rounded border border-slate-700/80 bg-[#141821] px-1.5 py-1 text-[10px] text-slate-100"
+                >
+                  <option value="">Free in World (Detached)</option>
+                  {charObjects.map((ch) => (
+                    <React.Fragment key={ch.id}>
+                      <option value={`${ch.id}|right`}>{ch.name} — Right Hand</option>
+                      <option value={`${ch.id}|left`}>{ch.name} — Left Hand</option>
+                    </React.Fragment>
+                  ))}
+                </select>
+              </label>
             </div>
           )}
         </div>

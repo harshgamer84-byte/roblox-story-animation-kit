@@ -959,3 +959,176 @@ export function upsertCharacterKeyframeAtPlayhead(
     keyframeId: id,
   };
 }
+
+export const MIN_CLIP_SPAN_SEC = 0.4;
+
+function round2(v: number): number {
+  return Number(v.toFixed(2));
+}
+
+function lerpTuple(a: Vec3Tuple, b: Vec3Tuple, t: number): Vec3Tuple {
+  return [
+    round2(a[0] + (b[0] - a[0]) * t),
+    round2(a[1] + (b[1] - a[1]) * t),
+    round2(a[2] + (b[2] - a[2]) * t),
+  ];
+}
+
+/**
+ * Move any timed clip (CaptionCue, VfxTimelineClip, DeadSilenceZone) along the timeline
+ * while preserving its span and clamping inside [0, durationSec].
+ */
+export function moveRangeClip<T extends { id: string; startSec: number; endSec: number }>(
+  clips: T[],
+  clipId: string,
+  deltaSec: number,
+  durationSec: number,
+  ripple = false
+): T[] {
+  const target = clips.find((c) => c.id === clipId);
+  if (!target || !Number.isFinite(deltaSec) || Math.abs(deltaSec) < 0.001) return clips;
+  const span = Math.max(MIN_CLIP_SPAN_SEC, target.endSec - target.startSec);
+  const nextStart = round2(clamp(target.startSec + deltaSec, 0, Math.max(0, durationSec - span)));
+  const actualDelta = round2(nextStart - target.startSec);
+  const nextEnd = round2(clamp(nextStart + span, nextStart + MIN_CLIP_SPAN_SEC, durationSec));
+
+  return clips
+    .map((c) => {
+      if (c.id === clipId) {
+        return { ...c, startSec: nextStart, endSec: nextEnd };
+      }
+      if (ripple && c.startSec >= target.endSec - 0.01) {
+        const cSpan = Math.max(MIN_CLIP_SPAN_SEC, c.endSec - c.startSec);
+        const shiftedStart = round2(clamp(c.startSec + actualDelta, 0, Math.max(0, durationSec - cSpan)));
+        return {
+          ...c,
+          startSec: shiftedStart,
+          endSec: round2(clamp(shiftedStart + cSpan, shiftedStart + MIN_CLIP_SPAN_SEC, durationSec)),
+        };
+      }
+      return c;
+    })
+    .sort((a, b) => a.startSec - b.startSec);
+}
+
+/**
+ * Trim the start or end edge of any timed clip, optionally rippling downstream clips
+ * when trimming the end edge.
+ */
+export function trimRangeClip<T extends { id: string; startSec: number; endSec: number }>(
+  clips: T[],
+  clipId: string,
+  edge: 'start' | 'end',
+  nextEdgeSec: number,
+  durationSec: number,
+  ripple = false
+): T[] {
+  const target = clips.find((c) => c.id === clipId);
+  if (!target || !Number.isFinite(nextEdgeSec)) return clips;
+
+  let nextStart = target.startSec;
+  let nextEnd = target.endSec;
+  if (edge === 'start') {
+    nextStart = round2(clamp(nextEdgeSec, 0, target.endSec - MIN_CLIP_SPAN_SEC));
+  } else {
+    nextEnd = round2(clamp(nextEdgeSec, target.startSec + MIN_CLIP_SPAN_SEC, durationSec));
+  }
+  const endDelta = round2(nextEnd - target.endSec);
+
+  return clips
+    .map((c) => {
+      if (c.id === clipId) {
+        return { ...c, startSec: nextStart, endSec: nextEnd };
+      }
+      if (ripple && edge === 'end' && Math.abs(endDelta) >= 0.01 && c.startSec >= target.endSec - 0.02) {
+        const cSpan = Math.max(MIN_CLIP_SPAN_SEC, c.endSec - c.startSec);
+        const shiftedStart = round2(clamp(c.startSec + endDelta, 0, Math.max(0, durationSec - cSpan)));
+        return {
+          ...c,
+          startSec: shiftedStart,
+          endSec: round2(clamp(shiftedStart + cSpan, shiftedStart + MIN_CLIP_SPAN_SEC, durationSec)),
+        };
+      }
+      return c;
+    })
+    .sort((a, b) => a.startSec - b.startSec);
+}
+
+/**
+ * Split whichever Camera Shot spans `splitSec` into two contiguous shots with interpolated
+ * midpoint camera position, target, and FOV.
+ */
+export function splitShotAtTime(
+  shots: ShotClip[],
+  splitSec: number
+): { shots: ShotClip[]; splitOccurred: boolean; newShotId: string | null } {
+  const target = shots.find(
+    (s) => splitSec > s.startSec + MIN_CLIP_SPAN_SEC && splitSec < s.endSec - MIN_CLIP_SPAN_SEC
+  );
+  if (!target) {
+    return { shots, splitOccurred: false, newShotId: null };
+  }
+
+  const cutT = round2(splitSec);
+  const ratio = clamp((cutT - target.startSec) / Math.max(0.01, target.endSec - target.startSec), 0.05, 0.95);
+  const midPos = lerpTuple(target.startPos, target.endPos, ratio);
+  const midTarget = lerpTuple(target.startTarget, target.endTarget, ratio);
+  const midFov = round2(target.startFov + (target.endFov - target.startFov) * ratio);
+  const newId = `shot-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 5)}`;
+
+  const firstHalf: ShotClip = {
+    ...target,
+    endSec: cutT,
+    endPos: midPos,
+    endTarget: midTarget,
+    endFov: midFov,
+  };
+  const secondHalf: ShotClip = {
+    ...target,
+    id: newId,
+    label: `${target.label} (B)`,
+    startSec: cutT,
+    startPos: midPos,
+    startTarget: midTarget,
+    startFov: midFov,
+  };
+
+  const nextShots = shots
+    .flatMap((s) => (s.id === target.id ? [firstHalf, secondHalf] : [s]))
+    .sort((a, b) => a.startSec - b.startSec);
+
+  return { shots: nextShots, splitOccurred: true, newShotId: newId };
+}
+
+/**
+ * Duplicate a camera shot immediately after its end timestamp (expanding timeline duration up to 180s if needed).
+ */
+export function duplicateShotClip(
+  timeline: TimelineProject,
+  shotId: string
+): { timeline: TimelineProject; duplicatedId: string | null } {
+  const src = timeline.shots.find((s) => s.id === shotId);
+  if (!src) return { timeline, duplicatedId: null };
+  const span = Math.max(MIN_CLIP_SPAN_SEC, src.endSec - src.startSec);
+  const startSec = round2(Math.min(MAX_TIMELINE_DURATION_SEC - MIN_CLIP_SPAN_SEC, src.endSec));
+  const endSec = round2(Math.min(MAX_TIMELINE_DURATION_SEC, startSec + span));
+  const newId = `shot-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 5)}`;
+
+  const clone: ShotClip = {
+    ...src,
+    id: newId,
+    label: `${src.label} Copy`,
+    startSec,
+    endSec,
+  };
+  const nextDuration = Math.max(timeline.durationSec, Math.ceil(endSec));
+  return {
+    timeline: {
+      ...timeline,
+      durationSec: Math.min(MAX_TIMELINE_DURATION_SEC, nextDuration),
+      shots: [...timeline.shots, clone].sort((a, b) => a.startSec - b.startSec),
+    },
+    duplicatedId: newId,
+  };
+}
+

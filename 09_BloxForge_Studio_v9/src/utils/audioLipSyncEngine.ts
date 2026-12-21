@@ -415,6 +415,15 @@ export class MultiTrackAudioRuntime {
     return data;
   }
 
+  getAudioContext(): AudioContext | null {
+    return this.ensureContext();
+  }
+
+  storeLoadedTrack(data: LoadedAudioTrackData): LoadedAudioTrackData {
+    this.tracks.set(data.laneId, data);
+    return data;
+  }
+
   clearTrack(laneId: AudioTrackLaneId): void {
     this.stopLaneSource(laneId);
     this.tracks.delete(laneId);

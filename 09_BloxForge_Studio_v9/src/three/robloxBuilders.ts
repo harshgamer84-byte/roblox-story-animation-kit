@@ -20,8 +20,10 @@ export interface ArticulatedRobloxRig {
   headGroup: THREE.Group;
   leftUpperArmPivot: THREE.Group;
   leftForearmPivot: THREE.Group;
+  leftHandSocket: THREE.Group;
   rightUpperArmPivot: THREE.Group;
   rightForearmPivot: THREE.Group;
+  rightHandSocket: THREE.Group;
   leftThighPivot: THREE.Group;
   leftShinPivot: THREE.Group;
   rightThighPivot: THREE.Group;
@@ -343,11 +345,24 @@ export function buildRobloxCharacterRig(
     handMesh.castShadow = true;
     forearmPivot.add(handMesh);
 
-    return { upperArmPivot, forearmPivot };
+    const handSocket = new THREE.Group();
+    handSocket.name = side < 0 ? 'leftHandSocket' : 'rightHandSocket';
+    handSocket.position.set(0, -0.56, 0.08);
+    forearmPivot.add(handSocket);
+
+    return { upperArmPivot, forearmPivot, handSocket };
   };
 
-  const { upperArmPivot: leftUpperArmPivot, forearmPivot: leftForearmPivot } = buildArm(-1);
-  const { upperArmPivot: rightUpperArmPivot, forearmPivot: rightForearmPivot } = buildArm(1);
+  const {
+    upperArmPivot: leftUpperArmPivot,
+    forearmPivot: leftForearmPivot,
+    handSocket: leftHandSocket,
+  } = buildArm(-1);
+  const {
+    upperArmPivot: rightUpperArmPivot,
+    forearmPivot: rightForearmPivot,
+    handSocket: rightHandSocket,
+  } = buildArm(1);
 
   // Neck Pivot -> Head Group (pitch/yaw/roll articulation)
   const neckPivot = new THREE.Group();
@@ -832,8 +847,10 @@ export function buildRobloxCharacterRig(
     headGroup,
     leftUpperArmPivot,
     leftForearmPivot,
+    leftHandSocket,
     rightUpperArmPivot,
     rightForearmPivot,
+    rightHandSocket,
     leftThighPivot,
     leftShinPivot,
     rightThighPivot,

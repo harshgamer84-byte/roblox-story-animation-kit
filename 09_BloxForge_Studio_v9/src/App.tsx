@@ -5,6 +5,7 @@ import {
   Clapperboard,
   Command,
   Download,
+  Film,
   FolderKanban,
   FolderOpen,
   HardDrive,
@@ -17,11 +18,15 @@ import type {
   BlenderLibraryAsset,
   ChannelFolderProfile,
   CustomPosePreset,
+  EpisodeRecord,
+  HandAttachSocket,
+  ProceduralAssetBlueprint,
   RobloxCharacterAsset,
   SceneHistoryState,
   SceneObject,
   StageState,
   StoryScriptAsset,
+  StudioWorkflowMode,
   TimelineProject,
 } from './types/studio';
 import {
@@ -32,7 +37,17 @@ import {
   INITIAL_VFX_RECIPES,
   INITIAL_VOICE_EFFECTS,
 } from './data/studioLibrary';
-import { generateRobloxStudioLuau } from './utils/studioLogic';
+import { generateTimelineRobloxLuau } from './utils/exportExtrasLogic';
+import { createProceduralSceneObject } from './utils/assetForgeLogic';
+import {
+  createEpisodeRecord,
+  deleteEpisodeRecord,
+  duplicateEpisodeRecord,
+  loadEpisodesFromStorage,
+  renameEpisodeRecord,
+  saveEpisodesToStorage,
+  upsertEpisodeRecord,
+} from './utils/episodeLibrary';
 import {
   addSceneObject,
   applyStagePatchToScene,
@@ -74,6 +89,10 @@ import {
 } from './components/CommandPaletteModal';
 import { ShortcutsCheatSheetModal } from './components/ShortcutsCheatSheetModal';
 import { StudioTooltip } from './components/StudioTooltip';
+import { AssetForgeModal } from './components/AssetForgeModal';
+import { EpisodeLibraryModal } from './components/EpisodeLibraryModal';
+import { ThumbnailMakerModal } from './components/ThumbnailMakerModal';
+import { WorkflowModeBar } from './components/WorkflowModeBar';
 import {
   hasVisitedStudio,
   markStudioVisited,
@@ -88,6 +107,7 @@ const STORAGE_KEYS = {
   stage: 'bloxforge_stage_scene_v3',
   customPoses: 'bloxforge_custom_poses_v1',
   timeline: 'bloxforge_timeline_v1',
+  blueprints: 'bloxforge_blueprints_v1',
 };
 
 const STARTER_CUSTOM_POSES: CustomPosePreset[] = [
@@ -169,8 +189,12 @@ export default function App() {
       hasVisitedStudio(typeof window !== 'undefined' ? window.localStorage : null)
   );
   const [activeTab, setActiveTab] = useState<StudioTab>('stage');
+  const [workflowMode, setWorkflowMode] = useState<StudioWorkflowMode>('auto_director');
   const [commandPaletteOpen, setCommandPaletteOpen] = useState<boolean>(false);
   const [shortcutsOpen, setShortcutsOpen] = useState<boolean>(false);
+  const [assetForgeOpen, setAssetForgeOpen] = useState<boolean>(false);
+  const [episodeModalOpen, setEpisodeModalOpen] = useState<boolean>(false);
+  const [thumbnailModalOpen, setThumbnailModalOpen] = useState<boolean>(false);
 
   const stageBridgeRef = useRef<StageCommandBridge | null>(null);
   const pendingStageActionRef = useRef<((bridge: StageCommandBridge) => void) | null>(null);
@@ -283,9 +307,29 @@ export default function App() {
     }
   });
 
+  const [savedBlueprints, setSavedBlueprints] = useState<ProceduralAssetBlueprint[]>(() =>
+    loadStoredArray(STORAGE_KEYS.blueprints, [])
+  );
+
   const stageState = sceneHistory.present;
   const canUndo = sceneHistory.past.length > 0;
   const canRedo = sceneHistory.future.length > 0;
+
+  const [episodes, setEpisodes] = useState<EpisodeRecord[]>(() => {
+    const initialEp = createEpisodeRecord({
+      id: 'ep-default-1',
+      title: 'Episode 1: Main Cut',
+      selectedChannelId,
+      stageState,
+      timeline,
+    });
+    return loadEpisodesFromStorage(initialEp);
+  });
+  const [activeEpisodeId, setActiveEpisodeId] = useState<string>(
+    () => episodes[0]?.id ?? 'ep-default-1'
+  );
+  const activeEpisode =
+    episodes.find((ep) => ep.id === activeEpisodeId) ?? episodes[0];
 
   useEffect(() => {
     const unsub = initDriveAuthListener((user) => {
@@ -345,6 +389,30 @@ export default function App() {
       // Ignore storage quota issues
     }
   }, [timeline]);
+
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(STORAGE_KEYS.blueprints, JSON.stringify(savedBlueprints));
+    } catch {
+      // Ignore storage quota issues
+    }
+  }, [savedBlueprints]);
+
+  // Keep active episode record synchronized with current stageState, timeline & channel
+  useEffect(() => {
+    setEpisodes((prev) => {
+      const current = prev.find((e) => e.id === activeEpisodeId);
+      if (!current) return prev;
+      const updated = upsertEpisodeRecord(prev, {
+        ...current,
+        selectedChannelId,
+        stageState,
+        timeline,
+      });
+      saveEpisodesToStorage(updated);
+      return updated;
+    });
+  }, [activeEpisodeId, selectedChannelId, stageState, timeline]);
 
   const showToast = (msg: string) => {
     setToast(msg);
@@ -517,15 +585,169 @@ export default function App() {
 
   const handleExportActiveLua = () => {
     if (!activeChannel) return;
-    const luau = generateRobloxStudioLuau(activeChannel);
+    const selectedCharObj =
+      stageState.sceneObjects.find(
+        (o) => o.id === stageState.selectedObjectId && o.kind === 'character'
+      ) ?? stageState.sceneObjects.find((o) => o.kind === 'character');
+    const activeChar = characters.find(
+      (c) => c.id === (selectedCharObj?.assetId ?? stageState.characterId)
+    );
+    const activeVfx = INITIAL_VFX_RECIPES.find((v) => v.vfxType === stageState.vfx);
+    const luau = generateTimelineRobloxLuau(
+      activeChannel,
+      timeline,
+      stageState,
+      activeChar,
+      activeVfx
+    );
     const blob = new Blob([luau], { type: 'text/plain;charset=utf-8' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `${activeChannel.folderName.toLowerCase().replace(/[^a-z0-9]+/g, '_')}_rig.lua`;
+    a.download = `${activeChannel.folderName.toLowerCase().replace(/[^a-z0-9]+/g, '_')}_timeline_rig.lua`;
     a.click();
     URL.revokeObjectURL(url);
-    showToast(`Exported Roblox Studio Luau rig for ${activeChannel.folderName}.`);
+    showToast(
+      `Exported full Timeline & Future Lighting Luau script (${timeline.shots.length} shots).`
+    );
+  };
+
+  const handleSelectEpisode = (episodeId: string) => {
+    const target = episodes.find((e) => e.id === episodeId);
+    if (!target) return;
+    setActiveEpisodeId(target.id);
+    setSceneHistory(createHistory(structuredClone(target.stageState)));
+    setTimeline(
+      normalizeTimelineProject(
+        structuredClone(target.timeline),
+        target.stageState.sceneObjects
+      )
+    );
+    setSelectedChannelId(target.selectedChannelId);
+    setEpisodeModalOpen(false);
+    setActiveTab('stage');
+    showToast(`Switched to episode "${target.title}".`);
+  };
+
+  const handleCreateEpisode = (title: string) => {
+    const freshStage = createInitialStageState(characters);
+    const freshTimeline = normalizeTimelineProject(undefined, freshStage.sceneObjects);
+    const created = createEpisodeRecord({
+      title,
+      selectedChannelId,
+      stageState: freshStage,
+      timeline: freshTimeline,
+    });
+    setEpisodes((prev) => {
+      const next = [created, ...prev].slice(0, 24);
+      saveEpisodesToStorage(next);
+      return next;
+    });
+    setActiveEpisodeId(created.id);
+    setSceneHistory(createHistory(freshStage));
+    setTimeline(freshTimeline);
+    setActiveTab('stage');
+    showToast(`Created new episode "${created.title}".`);
+  };
+
+  const handleDuplicateEpisode = (episodeId: string) => {
+    setEpisodes((prev) => {
+      const { episodes: next, created } = duplicateEpisodeRecord(prev, episodeId);
+      if (created) {
+        saveEpisodesToStorage(next);
+        setActiveEpisodeId(created.id);
+        setSceneHistory(createHistory(structuredClone(created.stageState)));
+        setTimeline(
+          normalizeTimelineProject(
+            structuredClone(created.timeline),
+            created.stageState.sceneObjects
+          )
+        );
+        showToast(`Duplicated episode as "${created.title}".`);
+      }
+      return next;
+    });
+  };
+
+  const handleRenameEpisode = (episodeId: string, nextTitle: string) => {
+    setEpisodes((prev) => {
+      const next = renameEpisodeRecord(prev, episodeId, nextTitle);
+      saveEpisodesToStorage(next);
+      return next;
+    });
+    showToast(`Renamed episode to "${nextTitle.trim()}".`);
+  };
+
+  const handleDeleteEpisode = (episodeId: string) => {
+    setEpisodes((prev) => {
+      if (prev.length <= 1) return prev;
+      const next = deleteEpisodeRecord(prev, episodeId);
+      saveEpisodesToStorage(next);
+      if (episodeId === activeEpisodeId && next[0]) {
+        setActiveEpisodeId(next[0].id);
+        setSceneHistory(createHistory(structuredClone(next[0].stageState)));
+        setTimeline(
+          normalizeTimelineProject(
+            structuredClone(next[0].timeline),
+            next[0].stageState.sceneObjects
+          )
+        );
+      }
+      return next;
+    });
+    showToast('Deleted episode from library.');
+  };
+
+  const handleSaveBlueprint = (bp: ProceduralAssetBlueprint) => {
+    setSavedBlueprints((prev) => [bp, ...prev.filter((item) => item.id !== bp.id)].slice(0, 32));
+  };
+
+  const handleSpawnProceduralAsset = (
+    bp: ProceduralAssetBlueprint,
+    attach?: { targetObjectId: string; hand: HandAttachSocket }
+  ) => {
+    const newObj = createProceduralSceneObject(bp, stageState.sceneObjects, attach);
+    handleAddSceneObject(newObj);
+    setAssetForgeOpen(false);
+    setActiveTab('stage');
+    showToast(
+      attach
+        ? `Spawned "${bp.name}" into character's ${attach.hand} hand.`
+        : `Spawned forged 3D asset "${bp.name}" on stage.`
+    );
+  };
+
+  const handleSpawnInternetUrlAsset = (
+    url: string,
+    name: string,
+    attach?: { targetObjectId: string; hand: HandAttachSocket }
+  ) => {
+    const cleanName = name.trim() || 'Internet 3D Model';
+    const existingCount = stageState.sceneObjects.filter(
+      (o) => o.kind === 'glb' || o.kind === 'procedural'
+    ).length;
+    const newObj: SceneObject = {
+      id: `obj-url-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 5)}`,
+      kind: 'glb',
+      name: cleanName,
+      assetId: `url-${Date.now().toString(36)}`,
+      remoteAssetUrl: url,
+      position: attach ? [0, 0, 0] : [((existingCount % 4) - 1.5) * 1.4, 0, 1.3],
+      rotation: [0, 0, 0],
+      scale: [1, 1, 1],
+      visible: true,
+      locked: false,
+      attachedToObjectId: attach?.targetObjectId ?? null,
+      attachedHand: attach?.hand ?? null,
+    };
+    handleAddSceneObject(newObj);
+    setAssetForgeOpen(false);
+    setActiveTab('stage');
+    showToast(
+      attach
+        ? `Imported "${cleanName}" from URL into character's ${attach.hand} hand.`
+        : `Imported "${cleanName}" from public URL onto 3D Stage.`
+    );
   };
 
   const handleAddChannel = (channel: ChannelFolderProfile) => {
@@ -843,10 +1065,53 @@ export default function App() {
       {
         id: 'export-luau',
         title: 'Export Roblox Studio Luau Script',
-        subtitle: 'Download Future lighting & TweenService rig script',
+        subtitle: 'Download Future lighting & full Timeline TweenService script',
         category: 'Timeline & Export',
         keywords: ['luau', 'lua', 'roblox', 'script', 'export'],
         run: () => handleExportActiveLua(),
+      },
+      {
+        id: 'open-asset-forge',
+        title: 'Open 3D Asset Forge · Copy URL · Video Extract',
+        subtitle: 'Build parametric 3D props, import public .GLB URLs, or extract assets from video',
+        category: 'Scene & Assets',
+        keywords: ['forge', '3d', 'asset', 'url', 'glb', 'video', 'extract', 'prop', 'weapon'],
+        run: () => setAssetForgeOpen(true),
+      },
+      {
+        id: 'open-episode-library',
+        title: 'Open Multi-Project Episode Library',
+        subtitle: 'Create, duplicate, rename, or switch between saved episodes',
+        category: 'Workspace & Views',
+        keywords: ['episode', 'project', 'library', 'switch', 'series'],
+        run: () => setEpisodeModalOpen(true),
+      },
+      {
+        id: 'open-thumbnail-maker',
+        title: 'Open 3D Viral Thumbnail Maker',
+        subtitle: 'Snap 16:9 or 9:16 3D frames with bold hook typography and download .PNG',
+        category: 'Timeline & Export',
+        keywords: ['thumbnail', 'cover', 'poster', 'png', 'viral', 'shorts'],
+        run: () => {
+          setActiveTab('stage');
+          setThumbnailModalOpen(true);
+        },
+      },
+      {
+        id: 'ai-voiceover-timeline',
+        title: 'Generate Multi-Speaker AI Voiceover (Lip-Sync)',
+        subtitle: 'Synthesize Gemini 3.8 TTS dialogue directly onto the Voiceover track',
+        category: 'Timeline & Export',
+        keywords: ['voiceover', 'tts', 'ai', 'voice', 'audio', 'lip-sync', 'speech'],
+        run: () => runStageAction((b) => void b.generateAiVoiceover()),
+      },
+      {
+        id: 'synth-quick-bgm',
+        title: 'Synthesize Cinematic Dark Tension BGM',
+        subtitle: 'Instant procedural WebAudio BGM track mounted to Timeline',
+        category: 'Timeline & Export',
+        keywords: ['bgm', 'music', 'synth', 'sfx', 'sound', 'audio'],
+        run: () => runStageAction((b) => void b.synthesizeAudioPreset('tension_drone')),
       },
       {
         id: 'layout-director',
@@ -1093,6 +1358,25 @@ export default function App() {
             </button>
           </StudioTooltip>
 
+          <StudioTooltip label="Multi-Project Episode Library">
+            <button
+              type="button"
+              data-testid="open-episodes-btn"
+              onClick={() => setEpisodeModalOpen(true)}
+              aria-label="Open Multi-Project Episode Library"
+              title="Switch, create, or duplicate episodes"
+              className="inline-flex items-center gap-1.5 rounded-md border border-[#252B37] bg-[#141821] px-2.5 py-1.5 text-xs font-medium text-[#D1D5DB] hover:border-amber-500/50 hover:text-white focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:outline-none whitespace-nowrap shrink-0 cursor-pointer"
+            >
+              <Film className="h-3.5 w-3.5 text-amber-400" />
+              <span className="hidden xl:inline max-w-[120px] truncate">
+                {activeEpisode?.title ?? 'Episodes'}
+              </span>
+              <span className="rounded bg-[#1E2430] px-1 text-[10px] font-mono text-amber-300">
+                {episodes.length}
+              </span>
+            </button>
+          </StudioTooltip>
+
           <StudioTooltip label="Save project (.bloxforge.json)">
             <button
               type="button"
@@ -1123,7 +1407,7 @@ export default function App() {
             type="button"
             onClick={handleExportActiveLua}
             aria-label="Export Roblox Studio Luau script"
-            title="Export Roblox Studio Future Lighting & TweenService Luau script"
+            title="Export Roblox Studio Future Lighting & Timeline TweenService Luau script"
             className="inline-flex items-center gap-1.5 rounded-md bg-[#F59E0B] px-3 py-1.5 text-xs font-semibold text-[#0B0D12] hover:bg-[#FBBF24] focus-visible:ring-2 focus-visible:ring-amber-300 focus-visible:outline-none whitespace-nowrap shrink-0 cursor-pointer"
           >
             <Download className="h-3.5 w-3.5" />
@@ -1165,28 +1449,72 @@ export default function App() {
       {/* Main Content Area */}
       <main className="relative min-h-0 flex-1 overflow-hidden">
         {activeTab === 'stage' && (
-          <RobloxStage3D
-            characters={characters}
-            stageState={stageState}
-            timeline={timeline}
-            customPoses={customPoses}
-            canUndo={canUndo}
-            canRedo={canRedo}
-            commandBridgeRef={stageBridgeRef}
-            onUpdateStage={handleUpdateStage}
-            onUpdateTimeline={setTimeline}
-            onAddSceneObject={handleAddSceneObject}
-            onUpdateSceneObject={handleUpdateSceneObject}
-            onCommitHistorySnapshot={handleCommitHistorySnapshot}
-            onSaveCustomPose={handleSaveCustomPose}
-            onDeleteCustomPose={handleDeleteCustomPose}
-            onDuplicateSceneObject={handleDuplicateSceneObject}
-            onDeleteSceneObject={handleDeleteSceneObject}
-            onUndo={handleUndo}
-            onRedo={handleRedo}
-            onExportLua={handleExportActiveLua}
-            onNotify={showToast}
-          />
+          <div className="flex h-full w-full flex-col overflow-hidden">
+            <WorkflowModeBar
+              mode={workflowMode}
+              onChangeMode={(next) => {
+                setWorkflowMode(next);
+                if (next === 'manual_pro') {
+                  runStageAction((b) => b.applyWorkspaceLayout('director'));
+                }
+              }}
+              hasShots={timeline.shots.length > 0}
+              hasVoiceover={Boolean(timeline.audioTracks?.voiceover?.fileName)}
+              hasBgm={Boolean(timeline.audioTracks?.bgm?.fileName)}
+              onAutoStageScript={() => {
+                const candidate =
+                  activeScriptDraftRef.current?.text?.trim() ||
+                  scripts[0]?.scriptText ||
+                  '';
+                const candidateTitle =
+                  activeScriptDraftRef.current?.title || scripts[0]?.title;
+                if (candidate) {
+                  void handleAutoStageScript(candidate, candidateTitle);
+                } else {
+                  setLabInitialTool('thinking');
+                  setActiveTab('lab');
+                }
+              }}
+              onGenerateAiVoiceover={() =>
+                runStageAction((b) => void b.generateAiVoiceover())
+              }
+              onSynthQuickBgm={() =>
+                runStageAction((b) => void b.synthesizeAudioPreset('tension_drone'))
+              }
+              onOpenAssetForge={() => setAssetForgeOpen(true)}
+              onOpenThumbnailMaker={() => setThumbnailModalOpen(true)}
+              onOpenVideoExport={() => runStageAction((b) => b.openVideoExport())}
+              onToggleTimeline={() => runStageAction((b) => b.toggleTimeline())}
+            />
+            <div className="min-h-0 flex-1 overflow-hidden">
+              <RobloxStage3D
+                characters={characters}
+                stageState={stageState}
+                timeline={timeline}
+                customPoses={customPoses}
+                canUndo={canUndo}
+                canRedo={canRedo}
+                episodeTitle={activeEpisode?.title ?? 'Episode 1: Main Cut'}
+                channelHandle={activeChannel?.channelHandle ?? '@BloxForgeStudio'}
+                commandBridgeRef={stageBridgeRef}
+                onUpdateStage={handleUpdateStage}
+                onUpdateTimeline={setTimeline}
+                onAddSceneObject={handleAddSceneObject}
+                onUpdateSceneObject={handleUpdateSceneObject}
+                onCommitHistorySnapshot={handleCommitHistorySnapshot}
+                onSaveCustomPose={handleSaveCustomPose}
+                onDeleteCustomPose={handleDeleteCustomPose}
+                onDuplicateSceneObject={handleDuplicateSceneObject}
+                onDeleteSceneObject={handleDeleteSceneObject}
+                onUndo={handleUndo}
+                onRedo={handleRedo}
+                onExportLua={handleExportActiveLua}
+                onOpenAssetForge={() => setAssetForgeOpen(true)}
+                onOpenThumbnailMaker={() => setThumbnailModalOpen(true)}
+                onNotify={showToast}
+              />
+            </div>
+          </div>
         )}
 
         {activeTab === 'channels' && (
@@ -1291,6 +1619,48 @@ export default function App() {
           open={shortcutsOpen}
           onClose={() => setShortcutsOpen(false)}
         />
+
+        {/* 3D Asset Forge · Copy Internet URL · Extract from Video */}
+        {assetForgeOpen && (
+          <AssetForgeModal
+            charactersInScene={stageState.sceneObjects.filter(
+              (o) => o.kind === 'character'
+            )}
+            savedBlueprints={savedBlueprints}
+            onSaveBlueprint={handleSaveBlueprint}
+            onSpawnProceduralAsset={handleSpawnProceduralAsset}
+            onSpawnInternetUrlAsset={handleSpawnInternetUrlAsset}
+            onClose={() => setAssetForgeOpen(false)}
+            onNotify={showToast}
+          />
+        )}
+
+        {/* Multi-Project Episode Library */}
+        {episodeModalOpen && (
+          <EpisodeLibraryModal
+            episodes={episodes}
+            activeEpisodeId={activeEpisodeId}
+            onSelectEpisode={handleSelectEpisode}
+            onCreateEpisode={handleCreateEpisode}
+            onDuplicateEpisode={handleDuplicateEpisode}
+            onRenameEpisode={handleRenameEpisode}
+            onDeleteEpisode={handleDeleteEpisode}
+            onClose={() => setEpisodeModalOpen(false)}
+          />
+        )}
+
+        {/* 3D Viral Thumbnail Maker */}
+        {thumbnailModalOpen && (
+          <ThumbnailMakerModal
+            timeline={timeline}
+            episodeTitle={activeEpisode?.title ?? 'BloxForge Short'}
+            onCaptureFrame={(w, h, t) =>
+              stageBridgeRef.current?.captureCleanFrameDataUrl(w, h, t) ?? null
+            }
+            onClose={() => setThumbnailModalOpen(false)}
+            onNotify={showToast}
+          />
+        )}
       </main>
     </div>
   );

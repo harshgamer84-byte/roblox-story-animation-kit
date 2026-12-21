@@ -1,9 +1,12 @@
 import React, { useMemo, useRef, useState } from 'react';
 import {
   CheckCircle2,
+  Copy,
   Download,
+  FileText,
   Film,
   FolderArchive,
+  Image as ImageIcon,
   Play,
   Sliders,
   Sparkles,
@@ -11,8 +14,18 @@ import {
   Volume2,
   X,
 } from 'lucide-react';
-import type { AudioTrackLaneId, TimelineFps, TimelineProject } from '../types/studio';
+import type {
+  AudioTrackLaneId,
+  EnvironmentDioramaId,
+  TimelineFps,
+  TimelineProject,
+} from '../types/studio';
 import type { LoadedAudioTrackData } from '../utils/audioLipSyncEngine';
+import {
+  generateShortsMetadataPack,
+  generateSrtFromCaptions,
+  generateVttFromCaptions,
+} from '../utils/exportExtrasLogic';
 import { evaluateCaptionAtTime } from '../utils/timelineEngine';
 import {
   ASPECT_RATIO_PRESETS,
@@ -43,8 +56,12 @@ interface VideoExportModalProps {
   timeline: TimelineProject;
   loadedAudioTracks?: Partial<Record<AudioTrackLaneId, LoadedAudioTrackData>>;
   aspectPreset: AspectRatioPreset;
+  dioramaId?: EnvironmentDioramaId;
+  episodeTitle?: string;
+  channelHandle?: string;
   burnInCaptions: boolean;
   onChangeBurnInCaptions: (next: boolean) => void;
+  onOpenThumbnailMaker?: () => void;
   onBeginExportSession: (width: number, height: number) => boolean;
   onRenderFrameAtTime: (req: DeterministicFrameRenderRequest) => void;
   onEndExportSession: () => void;
@@ -56,8 +73,12 @@ export const VideoExportModal: React.FC<VideoExportModalProps> = ({
   timeline,
   loadedAudioTracks,
   aspectPreset,
+  dioramaId = 'wet_alley',
+  episodeTitle = 'Roblox 3D Story Short',
+  channelHandle,
   burnInCaptions,
   onChangeBurnInCaptions,
+  onOpenThumbnailMaker,
   onBeginExportSession,
   onRenderFrameAtTime,
   onEndExportSession,
@@ -589,9 +610,85 @@ export const VideoExportModal: React.FC<VideoExportModalProps> = ({
                   className="accent-[#F59E0B]"
                 />
                 <Volume2 className="h-3.5 w-3.5 text-[#9AA3B5]" />
-                <span>Include Timeline WebAudio Mix</span>
+                <span>Include Timeline WebAudio Mix (Voiceover + BGM + SFX)</span>
               </label>
             )}
+          </div>
+
+          {/* Shorts Packaging: Subtitles (.SRT/.VTT), Viral Metadata & 3D Thumbnail */}
+          <div className="rounded-lg border border-[#222836] bg-[#0B0D12] p-3 space-y-2">
+            <div className="text-[11px] font-semibold uppercase tracking-wider text-[#9AA3B5]">
+              Shorts Packaging · Subtitles &amp; Cover
+            </div>
+            <div className="flex flex-wrap items-center gap-2">
+              <button
+                type="button"
+                data-testid="export-srt-btn"
+                disabled={isExporting || timeline.captionCues.length === 0}
+                onClick={() => {
+                  const srt = generateSrtFromCaptions(timeline.captionCues);
+                  const blob = new Blob([srt], { type: 'text/plain;charset=utf-8' });
+                  triggerDownload(blob, 'bloxforge_subtitles.srt');
+                  onNotify(`Downloaded bloxforge_subtitles.srt (${timeline.captionCues.length} cues).`);
+                }}
+                className="inline-flex items-center gap-1.5 rounded-md border border-[#2A3142] bg-[#141821] px-2.5 py-1.5 text-[11px] font-medium text-slate-200 hover:border-amber-400 disabled:opacity-40 cursor-pointer"
+              >
+                <FileText className="h-3 w-3 text-amber-400" />
+                <span>Download .SRT</span>
+              </button>
+
+              <button
+                type="button"
+                data-testid="export-vtt-btn"
+                disabled={isExporting || timeline.captionCues.length === 0}
+                onClick={() => {
+                  const vtt = generateVttFromCaptions(timeline.captionCues);
+                  const blob = new Blob([vtt], { type: 'text/vtt;charset=utf-8' });
+                  triggerDownload(blob, 'bloxforge_subtitles.vtt');
+                  onNotify(`Downloaded bloxforge_subtitles.vtt (${timeline.captionCues.length} cues).`);
+                }}
+                className="inline-flex items-center gap-1.5 rounded-md border border-[#2A3142] bg-[#141821] px-2.5 py-1.5 text-[11px] font-medium text-slate-200 hover:border-amber-400 disabled:opacity-40 cursor-pointer"
+              >
+                <FileText className="h-3 w-3 text-cyan-400" />
+                <span>Download .VTT</span>
+              </button>
+
+              <button
+                type="button"
+                data-testid="export-copy-metadata-btn"
+                disabled={isExporting}
+                onClick={() => {
+                  const pack = generateShortsMetadataPack(
+                    episodeTitle,
+                    timeline,
+                    dioramaId,
+                    channelHandle
+                  );
+                  const text = `TITLE:\n${pack.suggestedTitle}\n\nDESCRIPTION:\n${pack.description}\n\nTAGS:\n${pack.tagsCsv}`;
+                  void navigator.clipboard
+                    ?.writeText(text)
+                    .then(() => onNotify('Copied YouTube Shorts title, chapters, hashtags & tags!'))
+                    .catch(() => onNotify('Generated Shorts metadata pack.'));
+                }}
+                className="inline-flex items-center gap-1.5 rounded-md border border-[#2A3142] bg-[#141821] px-2.5 py-1.5 text-[11px] font-medium text-slate-200 hover:border-emerald-400 cursor-pointer"
+              >
+                <Copy className="h-3 w-3 text-emerald-400" />
+                <span>Copy Shorts Metadata</span>
+              </button>
+
+              {onOpenThumbnailMaker && (
+                <button
+                  type="button"
+                  data-testid="export-open-thumbnail-btn"
+                  disabled={isExporting}
+                  onClick={onOpenThumbnailMaker}
+                  className="inline-flex items-center gap-1.5 rounded-md border border-amber-500/45 bg-amber-500/12 px-2.5 py-1.5 text-[11px] font-semibold text-amber-200 hover:bg-amber-500/20 cursor-pointer"
+                >
+                  <ImageIcon className="h-3 w-3" />
+                  <span>3D Viral Thumbnail Maker</span>
+                </button>
+              )}
+            </div>
           </div>
 
           {/* Progress Bar & Status */}

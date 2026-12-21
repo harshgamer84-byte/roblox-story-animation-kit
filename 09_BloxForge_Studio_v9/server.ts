@@ -1,4 +1,5 @@
 import 'dotenv/config';
+import dns from 'node:dns/promises';
 import http from 'node:http';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -21,7 +22,13 @@ import {
   VALID_VFX_TYPES,
   type AnimaticCharacterInput,
 } from './src/utils/scriptToTimelineLogic.ts';
-import type { EnvironmentDioramaId } from './src/types/studio';
+import {
+  buildDeterministicBlueprintFromPrompt,
+  isBlockedIpAddress,
+  normalizeProceduralBlueprint,
+  validateExternalAssetUrl,
+} from './src/utils/assetForgeLogic.ts';
+import type { EnvironmentDioramaId, ProceduralAssetBlueprint } from './src/types/studio';
 
 const BLENDER_REPO_PATH_REGEX = /^[a-zA-Z0-9._/-]+$/;
 
@@ -1196,6 +1203,418 @@ ${trimmedScript}
           err instanceof Error
             ? `Failed to fetch Blender .glb model: ${err.message}`
             : 'Failed to fetch Blender .glb model.',
+      });
+    }
+  });
+
+  // 10. Multi-Speaker AI Voiceover Generator (Gemini 3.8 TTS via v1beta audioAi)
+  const ALLOWED_TTS_VOICES = ['Puck', 'Charon', 'Kore', 'Fenrir', 'Zephyr'] as const;
+
+  app.post('/api/ai/generate-voiceover', async (req, res) => {
+    try {
+      if (!process.env.GEMINI_API_KEY) {
+        res.status(503).json({ error: 'Gemini API key is not configured on the server.' });
+        return;
+      }
+
+      const rawLines = Array.isArray(req.body?.lines) ? req.body.lines : [];
+      const lines: Array<{ speaker: string; text: string; style: string }> = rawLines
+        .map((item: Record<string, unknown>) => ({
+          speaker: String(item?.speaker ?? 'Narrator').trim().slice(0, 32) || 'Narrator',
+          text: String(item?.text ?? '').trim().slice(0, 400),
+          style: String(item?.style ?? 'Dramatic cinematic Roblox storyteller').trim().slice(0, 120),
+        }))
+        .filter((l: { text: string }) => l.text.length > 0)
+        .slice(0, 16);
+
+      if (lines.length === 0) {
+        res.status(400).json({ error: 'Provide at least one dialogue or caption line to voice.' });
+        return;
+      }
+
+      const voiceMapInput =
+        req.body?.voiceMap && typeof req.body.voiceMap === 'object'
+          ? (req.body.voiceMap as Record<string, string>)
+          : {};
+
+      const uniqueSpeakers = Array.from(new Set(lines.map((l) => l.speaker)));
+      const isMultiSpeaker = uniqueSpeakers.length >= 2;
+      const model = isMultiSpeaker ? 'gemini-3.8-flash-tts' : 'gemini-3.8-flash-lite-tts';
+
+      const speakerVoices = uniqueSpeakers.map((spk, idx) => {
+        const requested = voiceMapInput[spk];
+        const voice = ALLOWED_TTS_VOICES.includes(requested as (typeof ALLOWED_TTS_VOICES)[number])
+          ? requested
+          : ALLOWED_TTS_VOICES[idx % ALLOWED_TTS_VOICES.length];
+        return { speaker: spk, voice };
+      });
+
+      const inputBlocks = lines.map((line) => ({
+        type: 'text' as const,
+        text: isMultiSpeaker ? `${line.speaker}: ${line.text}` : line.text,
+        annotations: [
+          {
+            type: 'speech_metadata' as const,
+            ...(isMultiSpeaker ? { speaker: line.speaker } : {}),
+            style: line.style,
+          },
+        ],
+      }));
+
+      const ttsPromise = audioAi.interactions.create({
+        model,
+        input: inputBlocks as never,
+        response_format: { type: 'audio' } as never,
+        generation_config: {
+          speech_config: isMultiSpeaker
+            ? { speakers: speakerVoices }
+            : [{ language: 'en-US', voice: speakerVoices[0]?.voice ?? 'Kore' }],
+        } as never,
+        store: false,
+      });
+
+      const interaction = await Promise.race([
+        ttsPromise,
+        new Promise<never>((_, reject) =>
+          setTimeout(() => reject(new Error('Voiceover synthesis timed out after 25s.')), 25_000)
+        ),
+      ]);
+
+      const audio = interaction.output_audio;
+      if (!audio?.data) {
+        res.status(502).json({ error: 'TTS model returned no audio data.' });
+        return;
+      }
+
+      res.json({
+        audioBase64: audio.data,
+        mimeType: audio.mime_type || 'audio/wav',
+        model,
+        speakers: speakerVoices,
+      });
+    } catch (err) {
+      const message = err instanceof Error ? err.message : 'Voiceover generation failed.';
+      const status = /429|RESOURCE_EXHAUSTED|quota/i.test(message) ? 429 : 502;
+      res.status(status).json({ error: message });
+    }
+  });
+
+  // 11. Procedural 3D Asset Forge (Prompt -> Multi-Part PBR Roblox Blueprint)
+  const PROCEDURAL_PART_SCHEMA = {
+    type: 'object',
+    properties: {
+      id: { type: 'string' },
+      label: { type: 'string' },
+      shape: { type: 'string', enum: ['box', 'cylinder', 'sphere', 'cone', 'torus', 'capsule'] },
+      position: { type: 'array', items: { type: 'number' } },
+      rotation: { type: 'array', items: { type: 'number' } },
+      scale: { type: 'array', items: { type: 'number' } },
+      colorHex: { type: 'string' },
+      roughness: { type: 'number' },
+      metalness: { type: 'number' },
+      emissiveHex: { type: 'string' },
+      emissiveIntensity: { type: 'number' },
+    },
+    required: ['label', 'shape', 'position', 'rotation', 'scale', 'colorHex', 'roughness', 'metalness'],
+  };
+
+  app.post('/api/ai/forge-3d-asset', async (req, res) => {
+    const prompt = String(req.body?.prompt ?? '').trim();
+    if (!prompt || prompt.length < 3) {
+      res.status(400).json({ error: 'Describe the 3D Roblox asset you want to forge.' });
+      return;
+    }
+
+    if (!process.env.GEMINI_API_KEY) {
+      const blueprint = buildDeterministicBlueprintFromPrompt(prompt, 'ai_prompt');
+      res.json({ blueprint, sourceUsed: 'fallback' });
+      return;
+    }
+
+    try {
+      const aiPromise = ai.interactions.create({
+        model: 'gemini-helium',
+        store: false,
+        system_instruction:
+          'You are a Roblox 3D technical artist. Design a stylized multi-part 3D asset assembled from 4 to 14 primitive parts (box, cylinder, sphere, cone, torus, capsule) pivoted so y=0 is the bottom resting on the ground, total size around 0.4–1.5 units. Use cohesive PBR colors, roughness, metalness, and emissive glow accents where fitting.',
+        input: `Design a detailed 3D Roblox asset blueprint for: "${prompt.slice(0, 300)}". Return JSON only.`,
+        response_format: {
+          type: 'text',
+          mime_type: 'application/json',
+          schema: {
+            type: 'object',
+            properties: {
+              name: { type: 'string' },
+              category: {
+                type: 'string',
+                enum: ['Weapon', 'Gadget', 'Prop', 'Vehicle', 'Environment', 'Accessory'],
+              },
+              description: { type: 'string' },
+              parts: { type: 'array', items: PROCEDURAL_PART_SCHEMA },
+            },
+            required: ['name', 'category', 'description', 'parts'],
+          },
+        } as never,
+      });
+
+      const interaction = await Promise.race([
+        aiPromise,
+        new Promise<never>((_, reject) =>
+          setTimeout(() => reject(new Error('Forge AI timeout')), 9_000)
+        ),
+      ]);
+
+      const parsed = extractJsonObjectFromText(interaction.output_text ?? '') as Record<
+        string,
+        unknown
+      > | null;
+      if (parsed && Array.isArray(parsed.parts) && parsed.parts.length > 0) {
+        const blueprint = normalizeProceduralBlueprint(
+          parsed as Partial<ProceduralAssetBlueprint>,
+          'ai_prompt'
+        );
+        res.json({ blueprint, sourceUsed: 'ai' });
+        return;
+      }
+      throw new Error('Malformed blueprint payload');
+    } catch {
+      const blueprint = buildDeterministicBlueprintFromPrompt(prompt, 'ai_prompt');
+      res.json({ blueprint, sourceUsed: 'fallback' });
+    }
+  });
+
+  // 12. Extract 3D Assets from Uploaded Video or Sampled Video Frames
+  app.post('/api/ai/extract-video-assets', upload.single('file'), async (req, res) => {
+    try {
+      const hint = String(req.body?.hint ?? '').trim().slice(0, 240);
+      const rawFrames: string[] = Array.isArray(req.body?.frames)
+        ? req.body.frames
+            .filter((f: unknown): f is string => typeof f === 'string' && f.length > 50)
+            .slice(0, 4)
+        : [];
+      const uploadedFile = req.file;
+
+      if (!uploadedFile && rawFrames.length === 0) {
+        res.status(400).json({ error: 'Upload a short video file or capture frames to extract 3D assets.' });
+        return;
+      }
+
+      if (!process.env.GEMINI_API_KEY) {
+        const fallbackAssets = [
+          buildDeterministicBlueprintFromPrompt(hint || 'hero glowing prop from video', 'video_extract'),
+          buildDeterministicBlueprintFromPrompt('tactical scanner gadget from scene', 'video_extract'),
+        ];
+        res.json({
+          sceneSummary: 'Extracted starter 3D asset blueprints from video reference.',
+          assets: fallbackAssets,
+          sourceUsed: 'fallback',
+        });
+        return;
+      }
+
+      const contentBlocks: Array<Record<string, unknown>> = [];
+      if (rawFrames.length > 0) {
+        for (const frameDataUrl of rawFrames) {
+          const base64 = frameDataUrl.includes(',') ? frameDataUrl.split(',')[1] : frameDataUrl;
+          contentBlocks.push({
+            type: 'image',
+            mime_type: 'image/jpeg',
+            data: base64,
+          });
+        }
+      } else if (uploadedFile) {
+        contentBlocks.push({
+          type: 'video',
+          mime_type: uploadedFile.mimetype || 'video/mp4',
+          data: uploadedFile.buffer.toString('base64'),
+        });
+      }
+
+      contentBlocks.push({
+        type: 'text',
+        text: `Inspect this video/frames and extract 2 to 4 distinctive reusable 3D Roblox props, weapons, gadgets, or set pieces visible in the footage.${hint ? ` Creator focus hint: ${hint}` : ''} For each asset, output a multi-part 3D geometry blueprint (4-10 primitive parts each, resting at y=0, accurate colors and PBR material values) so it can be spawned immediately in Three.js.`,
+      });
+
+      const extractPromise = ai.interactions.create({
+        model: 'gemini-helium',
+        store: false,
+        input: contentBlocks as never,
+        response_format: {
+          type: 'text',
+          mime_type: 'application/json',
+          schema: {
+            type: 'object',
+            properties: {
+              sceneSummary: { type: 'string' },
+              assets: {
+                type: 'array',
+                items: {
+                  type: 'object',
+                  properties: {
+                    name: { type: 'string' },
+                    category: {
+                      type: 'string',
+                      enum: ['Weapon', 'Gadget', 'Prop', 'Vehicle', 'Environment', 'Accessory'],
+                    },
+                    description: { type: 'string' },
+                    parts: { type: 'array', items: PROCEDURAL_PART_SCHEMA },
+                  },
+                  required: ['name', 'category', 'description', 'parts'],
+                },
+              },
+            },
+            required: ['sceneSummary', 'assets'],
+          },
+        } as never,
+      });
+
+      const interaction = await Promise.race([
+        extractPromise,
+        new Promise<never>((_, reject) =>
+          setTimeout(() => reject(new Error('Video asset extraction timeout')), 14_000)
+        ),
+      ]);
+
+      const parsed = extractJsonObjectFromText(interaction.output_text ?? '') as Record<
+        string,
+        unknown
+      > | null;
+      const rawAssets = Array.isArray(parsed?.assets) ? parsed.assets : [];
+      if (rawAssets.length > 0) {
+        const assets = rawAssets
+          .slice(0, 4)
+          .map((a: unknown) =>
+            normalizeProceduralBlueprint(a as Partial<ProceduralAssetBlueprint>, 'video_extract')
+          );
+        const summaryText =
+          typeof parsed?.sceneSummary === 'string' && parsed.sceneSummary.trim()
+            ? parsed.sceneSummary.trim()
+            : `Extracted ${assets.length} 3D asset blueprints from video.`;
+        res.json({
+          sceneSummary: summaryText,
+          assets,
+          sourceUsed: 'ai',
+        });
+        return;
+      }
+      throw new Error('No assets extracted');
+    } catch {
+      const hint = String(req.body?.hint ?? '').trim();
+      const assets = [
+        buildDeterministicBlueprintFromPrompt(hint || 'hero relic weapon from video', 'video_extract'),
+        buildDeterministicBlueprintFromPrompt('sci-fi recon drone from video', 'video_extract'),
+      ];
+      res.json({
+        sceneSummary: 'Extracted procedural 3D asset blueprints from video reference.',
+        assets,
+        sourceUsed: 'fallback',
+      });
+    }
+  });
+
+  // 13. SSRF-Hardened External Internet 3D Asset Proxy (.glb / .gltf)
+  const MAX_EXTERNAL_ASSET_BYTES = 25 * 1024 * 1024;
+
+  async function resolveAndVerifyPublicHost(hostname: string): Promise<boolean> {
+    try {
+      const records = await dns.lookup(hostname, { all: true });
+      if (!records || records.length === 0) return false;
+      for (const rec of records) {
+        if (isBlockedIpAddress(rec.address)) {
+          return false;
+        }
+      }
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
+  app.get('/api/assets/fetch-url', async (req, res) => {
+    try {
+      const rawUrl = typeof req.query.url === 'string' ? req.query.url : '';
+      let currentUrl = rawUrl;
+      let upstream: globalThis.Response | null = null;
+
+      for (let hop = 0; hop <= 2; hop++) {
+        const check = validateExternalAssetUrl(currentUrl);
+        if (!check.valid || !check.normalizedUrl) {
+          res.status(400).json({ error: check.error || 'Invalid asset URL.' });
+          return;
+        }
+        const parsed = new URL(check.normalizedUrl);
+        const isPublic = await resolveAndVerifyPublicHost(parsed.hostname);
+        if (!isPublic) {
+          res.status(403).json({ error: 'Host resolves to a restricted or unreachable IP address.' });
+          return;
+        }
+
+        const resp = await fetch(parsed.toString(), {
+          redirect: 'manual',
+          headers: { 'User-Agent': 'BloxForge-Studio-AssetFetcher' },
+          signal: AbortSignal.timeout(20_000),
+        });
+
+        if (resp.status >= 300 && resp.status < 400) {
+          const location = resp.headers.get('location');
+          if (!location || hop === 2) {
+            res.status(400).json({ error: 'Too many redirects or invalid redirect location.' });
+            return;
+          }
+          currentUrl = new URL(location, parsed).toString();
+          continue;
+        }
+
+        upstream = resp;
+        break;
+      }
+
+      if (!upstream || !upstream.ok) {
+        res.status(upstream?.status === 404 ? 404 : 502).json({
+          error: `Could not download 3D model from URL (HTTP ${upstream?.status ?? 502}).`,
+        });
+        return;
+      }
+
+      const contentLength = Number(upstream.headers.get('content-length') ?? 0);
+      if (contentLength > MAX_EXTERNAL_ASSET_BYTES) {
+        res.status(413).json({ error: '3D asset exceeds 25 MB limit.' });
+        return;
+      }
+
+      const arrayBuffer = await upstream.arrayBuffer();
+      if (arrayBuffer.byteLength === 0 || arrayBuffer.byteLength > MAX_EXTERNAL_ASSET_BYTES) {
+        res.status(413).json({ error: 'Downloaded 3D asset is empty or exceeds 25 MB.' });
+        return;
+      }
+
+      const buffer = Buffer.from(arrayBuffer);
+      const isGlbMagic =
+        buffer.length >= 4 &&
+        buffer[0] === 0x67 &&
+        buffer[1] === 0x6c &&
+        buffer[2] === 0x54 &&
+        buffer[3] === 0x46; // 'glTF'
+      const trimmedStart = buffer.subarray(0, 64).toString('utf8').trimStart();
+      const isGltfJson = trimmedStart.startsWith('{') && buffer.toString('utf8', 0, 512).includes('"asset"');
+
+      if (!isGlbMagic && !isGltfJson) {
+        res.status(415).json({
+          error: 'URL did not return a valid binary .glb or .gltf 3D model file.',
+        });
+        return;
+      }
+
+      res.setHeader('Content-Type', isGlbMagic ? 'model/gltf-binary' : 'model/gltf+json');
+      res.setHeader('X-Content-Type-Options', 'nosniff');
+      res.setHeader('Cache-Control', 'public, max-age=1800');
+      res.send(buffer);
+    } catch (err) {
+      res.status(502).json({
+        error:
+          err instanceof Error
+            ? `Failed to fetch external 3D asset: ${err.message}`
+            : 'Failed to fetch external 3D asset.',
       });
     }
   });

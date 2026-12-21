@@ -37,6 +37,7 @@ export type HeadgearStyle =
 
 export type PoseMotionId =
   | 'idle_breath'
+  | 'walk_cycle'
   | 'dramatic_turn'
   | 'sprint_chase'
   | 'knockback_fall'
@@ -278,10 +279,46 @@ export interface CustomPosePreset {
   mouthOpen?: number;
 }
 
+export type HandAttachSocket = 'right' | 'left';
+
+export type ProceduralPartShape =
+  | 'box'
+  | 'cylinder'
+  | 'sphere'
+  | 'cone'
+  | 'torus'
+  | 'capsule';
+
+export interface ProceduralPartSpec {
+  id: string;
+  label: string;
+  shape: ProceduralPartShape;
+  position: Vec3Tuple;
+  rotation: Vec3Tuple;
+  scale: Vec3Tuple;
+  colorHex: string;
+  roughness: number;
+  metalness: number;
+  emissiveHex?: string;
+  emissiveIntensity?: number;
+}
+
+export interface ProceduralAssetBlueprint {
+  id: string;
+  name: string;
+  category: 'Weapon' | 'Gadget' | 'Prop' | 'Vehicle' | 'Environment' | 'Accessory';
+  description: string;
+  source: 'forge' | 'ai_prompt' | 'video_extract';
+  defaultScale?: number;
+  handHoldOffset?: Vec3Tuple;
+  handHoldRotation?: Vec3Tuple;
+  parts: ProceduralPartSpec[];
+}
+
 export interface SceneObject {
   id: string;
   name: string;
-  kind: 'character' | 'prop' | 'glb';
+  kind: 'character' | 'prop' | 'glb' | 'procedural';
   assetId: string;
   position: Vec3Tuple;
   rotation: Vec3Tuple;
@@ -298,6 +335,10 @@ export interface SceneObject {
   customBoneOffsets?: CustomBoneOffsets;
   fileName?: string;
   remoteRepoPath?: string;
+  remoteAssetUrl?: string;
+  proceduralBlueprint?: ProceduralAssetBlueprint;
+  attachedToObjectId?: string | null;
+  attachedHand?: HandAttachSocket | null;
 }
 
 export interface BlenderLibraryCategory {
@@ -492,4 +533,15 @@ export interface SvgLayerItem {
   label: string;
   visible: boolean;
   fill?: string;
+}
+
+export type StudioWorkflowMode = 'auto_director' | 'guided_wizard' | 'manual_pro';
+
+export interface EpisodeRecord {
+  id: string;
+  title: string;
+  updatedAt: string;
+  selectedChannelId: string;
+  stageState: StageState;
+  timeline: TimelineProject;
 }

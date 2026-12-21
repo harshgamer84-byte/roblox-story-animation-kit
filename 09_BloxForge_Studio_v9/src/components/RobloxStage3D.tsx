@@ -113,6 +113,13 @@ import {
   type WorkflowStepId,
   type WorkspaceLayoutPresetId,
 } from '../utils/studioErgonomics';
+import { buildProceduralAssetGroup } from '../three/proceduralAssetBuilder';
+import {
+  buildSynthesizedAudioTrack,
+  decodeBase64AudioToTrack,
+  PROCEDURAL_AUDIO_PRESETS,
+  type ProceduralAudioPresetId,
+} from '../utils/proceduralAudioSynth';
 import { BlenderLibraryBrowser } from './BlenderLibraryBrowser';
 import { CinemaTimeline } from './CinemaTimeline';
 import { SceneOutliner } from './SceneOutliner';
@@ -140,6 +147,9 @@ export interface StageCommandBridge {
     aspectPreset?: AspectRatioPreset;
     expandTimeline?: boolean;
   }) => void;
+  captureCleanFrameDataUrl: (width?: number, height?: number, timeSec?: number) => string | null;
+  synthesizeAudioPreset: (presetId: ProceduralAudioPresetId) => void;
+  generateAiVoiceover: () => Promise<boolean>;
 }
 
 interface RobloxStage3DProps {
@@ -149,7 +159,11 @@ interface RobloxStage3DProps {
   customPoses: CustomPosePreset[];
   canUndo: boolean;
   canRedo: boolean;
+  episodeTitle?: string;
+  channelHandle?: string;
   commandBridgeRef?: React.MutableRefObject<StageCommandBridge | null>;
+  onOpenAssetForge?: () => void;
+  onOpenThumbnailMaker?: () => void;
   onUpdateStage: (patch: Partial<StageState>, options?: { recordHistory?: boolean }) => void;
   onUpdateTimeline: (next: TimelineProject) => void;
   onAddSceneObject: (obj: SceneObject) => void;
@@ -194,6 +208,7 @@ const EXPRESSION_OPTIONS: Array<{ id: ExpressionId; label: string }> = [
 
 const POSE_OPTIONS: Array<{ id: PoseMotionId; label: string }> = [
   { id: 'idle_breath', label: 'Idle Breath' },
+  { id: 'walk_cycle', label: 'Walk Cycle' },
   { id: 'dramatic_turn', label: 'Dramatic Turn' },
   { id: 'sprint_chase', label: 'Sprint Chase' },
   { id: 'knockback_fall', label: 'Knockback Fall' },
@@ -301,7 +316,11 @@ export const RobloxStage3D: React.FC<RobloxStage3DProps> = ({
   customPoses,
   canUndo,
   canRedo,
+  episodeTitle,
+  channelHandle,
   commandBridgeRef,
+  onOpenAssetForge,
+  onOpenThumbnailMaker,
   onUpdateStage,
   onUpdateTimeline,
   onAddSceneObject,
@@ -316,6 +335,7 @@ export const RobloxStage3D: React.FC<RobloxStage3DProps> = ({
   onExportLua,
   onNotify,
 }) => {
+  const [isGeneratingVoiceover, setIsGeneratingVoiceover] = useState(false);
   const [activeWorkspaceLayout, setActiveWorkspaceLayout] =
     useState<WorkspaceLayoutPresetId | null>(null);
   const mountRef = useRef<HTMLDivElement | null>(null);
@@ -655,6 +675,144 @@ export const RobloxStage3D: React.FC<RobloxStage3DProps> = ({
     },
     [getAudioRuntime]
   );
+
+  const handleSynthesizeAudioPreset = useCallback(
+    (presetId: ProceduralAudioPresetId) => {
+      const preset = PROCEDURAL_AUDIO_PRESETS.find((p) => p.id === presetId);
+      if (!preset) return;
+      const runtime = getAudioRuntime();
+      const ctx = runtime.getAudioContext();
+      if (!ctx) {
+        callbacksRef.current.onNotify('Web Audio API is unavailable in this browser.');
+        return;
+      }
+      const tl = timelineRef.current;
+      const targetDur = preset.laneId === 'bgm' ? Math.min(45, Math.max(12, tl.durationSec)) : preset.durationSec;
+      const trackData = buildSynthesizedAudioTrack(preset, ctx, targetDur);
+      runtime.storeLoadedTrack(trackData);
+      setLoadedAudioTracks(runtime.getAllLoadedTracks());
+
+      const laneCfg = tl.audioTracks[preset.laneId];
+      const nextTl: TimelineProject = {
+        ...tl,
+        timelineMode: true,
+        audioTracks: {
+          ...tl.audioTracks,
+          [preset.laneId]: {
+            ...laneCfg,
+            fileName: trackData.fileName,
+            durationSec: Number(trackData.envelope.durationSec.toFixed(2)),
+            offsetSec: preset.laneId === 'sfx' ? Number(liveTimeSecRef.current.toFixed(2)) : 0,
+          },
+        },
+      };
+      callbacksRef.current.onUpdateTimeline(nextTl);
+      if (timelinePlayingRef.current) {
+        startTimelineAudioAt(liveTimeSecRef.current, nextTl);
+      }
+      callbacksRef.current.onNotify(
+        `Synthesized "${preset.label}" (${trackData.envelope.durationSec.toFixed(1)}s) onto ${laneCfg.label} lane.`
+      );
+    },
+    [getAudioRuntime, startTimelineAudioAt]
+  );
+
+  const handleGenerateAiVoiceover = useCallback(async (): Promise<boolean> => {
+    const tl = timelineRef.current;
+    const cues = [...tl.captionCues]
+      .filter((c) => c.text.trim().length > 0)
+      .sort((a, b) => a.startSec - b.startSec);
+
+    if (cues.length === 0) {
+      callbacksRef.current.onNotify(
+        'Add at least one caption cue or Auto-Stage a script before generating AI Voiceover.'
+      );
+      return false;
+    }
+
+    setIsGeneratingVoiceover(true);
+    try {
+      const resp = await fetch('/api/ai/generate-voiceover', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          lines: cues.map((c) => ({
+            speaker: c.speaker || 'Narrator',
+            text: c.text,
+            style: c.chapterBadge
+              ? `Dramatic Roblox Shorts actor (${c.chapterBadge})`
+              : 'Dramatic cinematic Roblox Shorts voice actor',
+          })),
+        }),
+      });
+      const payload = (await resp.json().catch(() => ({}))) as {
+        audioBase64?: string;
+        model?: string;
+        speakers?: Array<{ speaker: string; voice: string }>;
+        error?: string;
+      };
+
+      if (!resp.ok || !payload.audioBase64) {
+        callbacksRef.current.onNotify(
+          payload.error || 'AI Voiceover synthesis failed — check Gemini API key/quota in Settings.'
+        );
+        return false;
+      }
+
+      const runtime = getAudioRuntime();
+      const ctx = runtime.getAudioContext();
+      if (!ctx) {
+        callbacksRef.current.onNotify('Web Audio API unavailable to decode generated voiceover.');
+        return false;
+      }
+
+      const trackData = await decodeBase64AudioToTrack(
+        payload.audioBase64,
+        'voiceover',
+        `AI Voiceover (${payload.speakers?.length ?? 1} speaker${(payload.speakers?.length ?? 1) > 1 ? 's' : ''}).wav`,
+        ctx
+      );
+      runtime.storeLoadedTrack(trackData);
+      setLoadedAudioTracks(runtime.getAllLoadedTracks());
+
+      const firstChar = stageStateRef.current.sceneObjects.find((o) => o.kind === 'character');
+      const voCfg = tl.audioTracks.voiceover;
+      const nextDuration = Math.max(
+        tl.durationSec,
+        Math.min(180, Math.ceil(trackData.envelope.durationSec + 1))
+      );
+      const nextTl: TimelineProject = {
+        ...tl,
+        timelineMode: true,
+        durationSec: nextDuration,
+        audioTracks: {
+          ...tl.audioTracks,
+          voiceover: {
+            ...voCfg,
+            fileName: trackData.fileName,
+            durationSec: Number(trackData.envelope.durationSec.toFixed(2)),
+            offsetSec: 0,
+            lipSyncTargetObjectId: voCfg.lipSyncTargetObjectId ?? firstChar?.id ?? null,
+          },
+        },
+      };
+      callbacksRef.current.onUpdateTimeline(nextTl);
+      if (timelinePlayingRef.current) {
+        startTimelineAudioAt(liveTimeSecRef.current, nextTl);
+      }
+      callbacksRef.current.onNotify(
+        `Generated multi-speaker AI Voiceover (${trackData.envelope.durationSec.toFixed(1)}s) & synced auto lip-sync!`
+      );
+      return true;
+    } catch (err) {
+      callbacksRef.current.onNotify(
+        err instanceof Error ? `AI Voiceover error: ${err.message}` : 'AI Voiceover request failed.'
+      );
+      return false;
+    } finally {
+      setIsGeneratingVoiceover(false);
+    }
+  }, [getAudioRuntime, startTimelineAudioAt]);
 
   const handleScrubTimeline = useCallback(
     (timeSec: number, activateTimelineMode = true) => {
@@ -1134,7 +1292,20 @@ export const RobloxStage3D: React.FC<RobloxStage3DProps> = ({
         };
       }
 
-      // Custom / Cloud Blender GLB node
+      if (obj.kind === 'procedural' && obj.proceduralBlueprint) {
+        const built = buildProceduralAssetGroup(obj.proceduralBlueprint);
+        wrapper.add(built.group);
+        tagSubtreeWithObjectId(wrapper, obj.id);
+        return {
+          id: obj.id,
+          kind: 'procedural',
+          assetId: obj.assetId,
+          group: wrapper,
+          disposeContent: () => built.dispose(),
+        };
+      }
+
+      // Custom / Cloud Blender / Internet URL GLB node
       const node: ManagedSceneNode = {
         id: obj.id,
         kind: 'glb',
@@ -1169,8 +1340,8 @@ export const RobloxStage3D: React.FC<RobloxStage3DProps> = ({
       const existingBuffer = getGlbBuffer(obj.assetId);
       if (existingBuffer) {
         mountBuffer(existingBuffer);
-      } else if (obj.remoteRepoPath) {
-        // Show subtle amber wireframe loading proxy while fetching from GitHub proxy
+      } else if (obj.remoteRepoPath || obj.remoteAssetUrl) {
+        // Show subtle amber wireframe loading proxy while fetching from server proxy
         const proxyGeo = new THREE.BoxGeometry(1.1, 1.5, 1.1);
         const proxyMat = new THREE.MeshStandardMaterial({
           color: '#F59E0B',
@@ -1193,7 +1364,19 @@ export const RobloxStage3D: React.FC<RobloxStage3DProps> = ({
         node.disposeContent = disposeProxy;
         node.glbLoading = true;
 
-        fetchBlenderModelBuffer(obj.remoteRepoPath)
+        const bufferPromise = obj.remoteRepoPath
+          ? fetchBlenderModelBuffer(obj.remoteRepoPath)
+          : fetch(`/api/assets/fetch-url?url=${encodeURIComponent(obj.remoteAssetUrl!)}`).then(
+              async (resp) => {
+                if (!resp.ok) {
+                  const errBody = (await resp.json().catch(() => ({}))) as { error?: string };
+                  throw new Error(errBody.error || `HTTP ${resp.status}`);
+                }
+                return resp.arrayBuffer();
+              }
+            );
+
+        bufferPromise
           .then((buf) => {
             if (disposed || !managedNodes.has(obj.id)) return;
             storeGlbBuffer(obj.assetId, buf);
@@ -1204,7 +1387,7 @@ export const RobloxStage3D: React.FC<RobloxStage3DProps> = ({
             callbacksRef.current.onNotify(
               err instanceof Error
                 ? `Could not load "${obj.name}": ${err.message}`
-                : `Could not load cloud .glb "${obj.name}".`
+                : `Could not load external 3D asset "${obj.name}".`
             );
           });
       } else {
@@ -1841,25 +2024,59 @@ export const RobloxStage3D: React.FC<RobloxStage3DProps> = ({
           node.lastFaceKey = faceKey;
         }
 
-        // 2. Articulated R15 Pose Choreography (Elbows, Knees, Waist & Neck)
-        let hipY = 1.16 + Math.sin(t * 2.2) * 0.028 + bobBonus;
-        let waistRotX = 0;
-        let waistRotY = 0;
-        let neckRotX = Math.sin(t * 1.6) * 0.035;
-        let neckRotY = Math.sin(t * 1.1) * 0.07;
-        let neckRotZ = 0;
-        let lShoulderX = Math.sin(t * 2.2) * 0.07;
-        let lShoulderZ = 0.07;
-        let lElbowBend = 0.14 + Math.sin(t * 2.2) * 0.04;
-        let rShoulderX = -Math.sin(t * 2.2) * 0.07;
-        let rShoulderZ = -0.07;
-        let rElbowBend = 0.2 + Math.cos(t * 2.2) * 0.05;
+        // 2. Articulated R15 Pose Choreography (Elbows, Knees, Waist, Neck, Walk Cycle & Breathing)
+        const breathWave = Math.sin(t * 2.1);
+        let hipY = 1.16 + breathWave * 0.032 + bobBonus;
+        let waistRotX = breathWave * 0.028;
+        let waistRotY = Math.sin(t * 0.9) * 0.025;
+        let neckRotX = Math.sin(t * 1.6) * 0.038;
+        let neckRotY = Math.sin(t * 1.1) * 0.075;
+        let neckRotZ = Math.sin(t * 0.8) * 0.02;
+        let lShoulderX = breathWave * 0.075;
+        let lShoulderZ = 0.07 + breathWave * 0.025;
+        let lElbowBend = 0.16 + breathWave * 0.04;
+        let rShoulderX = -breathWave * 0.075;
+        let rShoulderZ = -0.07 - breathWave * 0.025;
+        let rElbowBend = 0.22 + Math.cos(t * 2.1) * 0.05;
         let lHipX = 0;
         let lKneeBend = 0.05;
         let rHipX = 0;
         let rKneeBend = 0.05;
 
-        if (pose === 'dramatic_turn') {
+        // Detect timeline translation velocity so moving actors automatically stride cleanly
+        let autoWalkBlend = 0;
+        if (isTimelineActive && evalChar) {
+          const nextEval = evaluateCharacterAtTime(
+            tl.characterKeyframes,
+            obj.id,
+            Math.min(tl.durationSec, evalTime + 0.08),
+            tl.fps
+          );
+          if (nextEval) {
+            const dx = nextEval.position[0] - evalChar.position[0];
+            const dz = nextEval.position[2] - evalChar.position[2];
+            const speed = Math.hypot(dx, dz) / 0.08;
+            if (speed > 0.15) {
+              autoWalkBlend = Math.min(1, speed / 1.4);
+            }
+          }
+        }
+
+        if (pose === 'walk_cycle') {
+          const stride = Math.sin(t * 5.4);
+          hipY = 1.15 + Math.abs(stride) * 0.065 + bobBonus;
+          waistRotX = 0.08;
+          waistRotY = -stride * 0.12;
+          lHipX = stride * 0.56;
+          lKneeBend = Math.max(0.06, -stride * 0.58 + 0.2);
+          rHipX = -stride * 0.56;
+          rKneeBend = Math.max(0.06, stride * 0.58 + 0.2);
+          lShoulderX = -stride * 0.48;
+          lElbowBend = 0.34;
+          rShoulderX = stride * 0.48;
+          rElbowBend = 0.34;
+          neckRotX = -0.04;
+        } else if (pose === 'dramatic_turn') {
           waistRotY = -0.32 + Math.sin(t * 1.4) * 0.1;
           waistRotX = 0.06;
           neckRotY = 0.38;
@@ -1923,6 +2140,15 @@ export const RobloxStage3D: React.FC<RobloxStage3DProps> = ({
           lKneeBend = 0.42;
           rHipX = 0.22;
           rKneeBend = 0.28;
+        } else if (autoWalkBlend > 0.05) {
+          const stride = Math.sin(t * 5.6);
+          hipY += Math.abs(stride) * 0.055 * autoWalkBlend;
+          lHipX += stride * 0.52 * autoWalkBlend;
+          rHipX -= stride * 0.52 * autoWalkBlend;
+          lKneeBend += Math.max(0, -stride * 0.48 + 0.15) * autoWalkBlend;
+          rKneeBend += Math.max(0, stride * 0.48 + 0.15) * autoWalkBlend;
+          lShoulderX -= stride * 0.42 * autoWalkBlend;
+          rShoulderX += stride * 0.42 * autoWalkBlend;
         }
 
         // Apply manual R15 pose overrides + subtle RMS speaking head nods on stressed voiceover peaks
@@ -1984,6 +2210,41 @@ export const RobloxStage3D: React.FC<RobloxStage3DProps> = ({
           _scratchTarget.copy(item.basePos).addScaledVector(item.explodeOffset, explodeAmount);
           item.obj.position.lerp(_scratchTarget, k);
         }
+      }
+
+      // Sync any hand-held props / forged 3D assets / GLBs attached to a character's hand socket
+      const _handWorldPos = new THREE.Vector3();
+      const _handWorldQuat = new THREE.Quaternion();
+      const _offsetVec = new THREE.Vector3();
+      const _offsetEuler = new THREE.Euler();
+      const _offsetQuat = new THREE.Quaternion();
+      for (const obj of st.sceneObjects) {
+        if (!obj.attachedToObjectId || !obj.attachedHand) continue;
+        const propNode = managedNodes.get(obj.id);
+        const hostNode = managedNodes.get(obj.attachedToObjectId);
+        if (!propNode || !hostNode?.rig) continue;
+        hostNode.group.updateWorldMatrix(true, true);
+        const socket =
+          obj.attachedHand === 'left'
+            ? hostNode.rig.leftHandSocket
+            : hostNode.rig.rightHandSocket;
+        socket.getWorldPosition(_handWorldPos);
+        socket.getWorldQuaternion(_handWorldQuat);
+
+        const bpOffset = obj.proceduralBlueprint?.handHoldOffset;
+        if (bpOffset) {
+          _offsetVec.set(bpOffset[0], bpOffset[1], bpOffset[2]).applyQuaternion(_handWorldQuat);
+          _handWorldPos.add(_offsetVec);
+        }
+        const bpRot = obj.proceduralBlueprint?.handHoldRotation;
+        if (bpRot) {
+          _offsetEuler.set(bpRot[0], bpRot[1], bpRot[2]);
+          _offsetQuat.setFromEuler(_offsetEuler);
+          _handWorldQuat.multiply(_offsetQuat);
+        }
+
+        propNode.group.position.copy(_handWorldPos);
+        propNode.group.quaternion.copy(_handWorldQuat);
       }
 
       // Diorama dynamic atmosphere (water ripple, Arctic cabin toggle & falling snow, indoor sunbeams)
@@ -2473,6 +2734,30 @@ export const RobloxStage3D: React.FC<RobloxStage3DProps> = ({
       timelineCameraOverrideRef.current = true;
       setTimelinePlaying(true);
     },
+    captureCleanFrameDataUrl: (width = 1280, height = 720, timeSec) => {
+      const ok = beginExportSessionRef.current?.(width, height);
+      if (!ok) return null;
+      try {
+        const snapCanvas = document.createElement('canvas');
+        snapCanvas.width = width;
+        snapCanvas.height = height;
+        renderExportFrameRef.current?.({
+          timeSec: timeSec ?? liveTimeSecRef.current,
+          dtSec: 1 / 30,
+          width,
+          height,
+          targetCanvas: snapCanvas,
+          burnInCaptions: false,
+        });
+        return snapCanvas.toDataURL('image/png');
+      } finally {
+        endExportSessionRef.current?.();
+      }
+    },
+    synthesizeAudioPreset: (presetId) => {
+      handleSynthesizeAudioPreset(presetId);
+    },
+    generateAiVoiceover: () => handleGenerateAiVoiceover(),
   };
 
   useEffect(() => {
@@ -2491,6 +2776,11 @@ export const RobloxStage3D: React.FC<RobloxStage3DProps> = ({
       focusSelected: () => bridgeHandlersRef.current?.focusSelected(),
       spawnFirstCharacter: () => bridgeHandlersRef.current?.spawnFirstCharacter(),
       startAnimaticPlayback: (options) => bridgeHandlersRef.current?.startAnimaticPlayback(options),
+      captureCleanFrameDataUrl: (w, h, t) =>
+        bridgeHandlersRef.current?.captureCleanFrameDataUrl(w, h, t) ?? null,
+      synthesizeAudioPreset: (presetId) => bridgeHandlersRef.current?.synthesizeAudioPreset(presetId),
+      generateAiVoiceover: () =>
+        bridgeHandlersRef.current?.generateAiVoiceover() ?? Promise.resolve(false),
     };
     return () => {
       commandBridgeRef.current = null;
@@ -2541,6 +2831,7 @@ export const RobloxStage3D: React.FC<RobloxStage3DProps> = ({
         onAddPropObject={handleSpawnProp}
         onTriggerImportGlb={() => glbInputRef.current?.click()}
         onOpenBlenderLibrary={() => setBlenderLibraryOpen(true)}
+        onOpenAssetForge={onOpenAssetForge}
         onToggleVisible={(id) => {
           const cur = stageState.sceneObjects.find((o) => o.id === id);
           if (cur) onUpdateSceneObject(id, { visible: !cur.visible });
@@ -4265,8 +4556,11 @@ export const RobloxStage3D: React.FC<RobloxStage3DProps> = ({
           isExpanded={timelineExpanded}
           stageState={stageState}
           loadedAudioTracks={loadedAudioTracks}
+          isGeneratingVoiceover={isGeneratingVoiceover}
           onUploadAudioTrack={handleUploadAudioTrack}
           onClearAudioTrack={handleClearAudioTrack}
+          onGenerateAiVoiceover={handleGenerateAiVoiceover}
+          onSynthesizeAudioPreset={handleSynthesizeAudioPreset}
           onToggleExpanded={handleToggleTimelineExpanded}
           onTogglePlay={handleToggleTimelinePlay}
           onScrubTime={handleScrubTimeline}
@@ -4287,14 +4581,25 @@ export const RobloxStage3D: React.FC<RobloxStage3DProps> = ({
         />
       )}
 
-      {/* Direct Video Export Modal (Real-Time WebM + Deterministic Frame-by-Frame HQ) */}
+      {/* Direct Video Export Modal (Real-Time WebM + Deterministic Frame-by-Frame HQ + SRT/VTT + Shorts Metadata) */}
       {videoExportOpen && (
         <VideoExportModal
           timeline={timeline}
           loadedAudioTracks={loadedAudioTracks}
           aspectPreset={aspectPreset}
+          dioramaId={stageState.dioramaId}
+          episodeTitle={episodeTitle}
+          channelHandle={channelHandle}
           burnInCaptions={burnInCaptions}
           onChangeBurnInCaptions={setBurnInCaptions}
+          onOpenThumbnailMaker={
+            onOpenThumbnailMaker
+              ? () => {
+                  setVideoExportOpen(false);
+                  onOpenThumbnailMaker();
+                }
+              : undefined
+          }
           onBeginExportSession={(w, h) => beginExportSessionRef.current?.(w, h) ?? false}
           onRenderFrameAtTime={(req) => renderExportFrameRef.current?.(req)}
           onEndExportSession={() => endExportSessionRef.current?.()}

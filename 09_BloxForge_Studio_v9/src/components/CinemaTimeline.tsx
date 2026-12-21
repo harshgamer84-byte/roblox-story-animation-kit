@@ -7,16 +7,20 @@ import {
   ChevronRight,
   ChevronUp,
   Clapperboard,
+  Copy,
   Film,
   Flame,
   KeyRound,
+  Loader2,
   MessageSquareText,
   Mic,
   Music2,
   Pause,
   Play,
   Plus,
+  Scissors,
   SkipBack,
+  Sparkles,
   Sun,
   Trash2,
   Upload,
@@ -57,12 +61,20 @@ import { LIGHTING_RIG_PRESETS } from '../utils/studioLogic';
 import {
   captureCameraShotAtPlayhead,
   clamp,
+  duplicateShotClip,
   formatTimecode,
   MAX_TIMELINE_DURATION_SEC,
   MIN_TIMELINE_DURATION_SEC,
+  moveRangeClip,
+  splitShotAtTime,
   stepFrames,
+  trimRangeClip,
   upsertCharacterKeyframeAtPlayhead,
 } from '../utils/timelineEngine';
+import {
+  PROCEDURAL_AUDIO_PRESETS,
+  type ProceduralAudioPresetId,
+} from '../utils/proceduralAudioSynth';
 import { AudioWaveformCanvas } from './AudioWaveformCanvas';
 
 type SelectedTimelineItem =
@@ -80,8 +92,11 @@ interface CinemaTimelineProps {
   isExpanded: boolean;
   stageState: StageState;
   loadedAudioTracks: Partial<Record<AudioTrackLaneId, LoadedAudioTrackData>>;
+  isGeneratingVoiceover?: boolean;
   onUploadAudioTrack: (laneId: AudioTrackLaneId, file: File) => Promise<void>;
   onClearAudioTrack: (laneId: AudioTrackLaneId) => void;
+  onGenerateAiVoiceover?: () => Promise<boolean>;
+  onSynthesizeAudioPreset?: (presetId: ProceduralAudioPresetId) => void;
   onToggleExpanded: () => void;
   onTogglePlay: () => void;
   onScrubTime: (timeSec: number, activateTimelineMode?: boolean) => void;
@@ -119,6 +134,7 @@ const EXPRESSION_OPTIONS: ExpressionId[] = [
 
 const POSE_OPTIONS: PoseMotionId[] = [
   'idle_breath',
+  'walk_cycle',
   'dramatic_turn',
   'sprint_chase',
   'knockback_fall',
@@ -181,8 +197,11 @@ export const CinemaTimeline: React.FC<CinemaTimelineProps> = ({
   isExpanded,
   stageState,
   loadedAudioTracks,
+  isGeneratingVoiceover = false,
   onUploadAudioTrack,
   onClearAudioTrack,
+  onGenerateAiVoiceover,
+  onSynthesizeAudioPreset,
   onToggleExpanded,
   onTogglePlay,
   onScrubTime,
@@ -191,6 +210,7 @@ export const CinemaTimeline: React.FC<CinemaTimelineProps> = ({
   onNotify,
 }) => {
   const [zoom, setZoom] = useState<number>(1.0);
+  const [rippleEdit, setRippleEdit] = useState<boolean>(false);
   const [selectedItem, setSelectedItem] = useState<SelectedTimelineItem>(null);
   const tracksScrollRef = useRef<HTMLDivElement | null>(null);
   const rulerRef = useRef<HTMLDivElement | null>(null);
@@ -689,21 +709,120 @@ export const CinemaTimeline: React.FC<CinemaTimelineProps> = ({
           )}
         </div>
 
-        {/* Right: FPS, Duration, Zoom, Viewport Capture CTA */}
-        <div className="flex shrink-0 items-center gap-1.5">
+        {/* Right: Direct Edit, AI Audio, FPS, Duration, Zoom, Viewport Capture CTA */}
+        <div className="flex min-w-0 items-center gap-1 overflow-x-auto no-scrollbar">
+          {isExpanded && (
+            <>
+              <button
+                type="button"
+                data-testid="timeline-split-shot-btn"
+                onClick={() => {
+                  const res = splitShotAtTime(timeline.shots, timeline.currentTimeSec);
+                  if (!res.splitOccurred) {
+                    onNotify('Move the playhead inside a Camera Shot (at least 0.4s from its edges) to split it.');
+                    return;
+                  }
+                  onUpdateTimeline({ ...timeline, timelineMode: true, shots: res.shots });
+                  if (res.newShotId) setSelectedItem({ track: 'camera', id: res.newShotId });
+                  onNotify(`Split Camera Shot at ${timeline.currentTimeSec.toFixed(2)}s.`);
+                }}
+                title="Split the Camera Shot under the playhead into two contiguous shots"
+                className="inline-flex items-center gap-1 rounded-md border border-[#2A3142] bg-[#141821] px-1.5 py-1 text-[11px] font-medium text-sky-200 hover:border-sky-400/60 hover:text-white cursor-pointer whitespace-nowrap shrink-0"
+              >
+                <Scissors className="h-3 w-3 text-sky-400" />
+                <span>Split</span>
+              </button>
+
+              {selectedItem?.track === 'camera' && (
+                <button
+                  type="button"
+                  data-testid="timeline-duplicate-shot-btn"
+                  onClick={() => {
+                    const dup = duplicateShotClip(timeline, selectedItem.id);
+                    if (dup.duplicatedId) {
+                      onUpdateTimeline(dup.timeline);
+                      setSelectedItem({ track: 'camera', id: dup.duplicatedId });
+                      onNotify('Duplicated selected Camera Shot.');
+                    }
+                  }}
+                  title="Duplicate selected Camera Shot"
+                  className="inline-flex items-center gap-1 rounded-md border border-[#2A3142] bg-[#141821] px-1.5 py-1 text-[11px] font-medium text-slate-200 hover:border-sky-400/60 cursor-pointer whitespace-nowrap shrink-0"
+                >
+                  <Copy className="h-3 w-3" />
+                </button>
+              )}
+
+              <button
+                type="button"
+                data-testid="timeline-ripple-toggle"
+                onClick={() => setRippleEdit((v) => !v)}
+                aria-pressed={rippleEdit}
+                title="When ON, moving or trimming a clip automatically shifts downstream clips"
+                className={`inline-flex items-center gap-1 rounded-md border px-1.5 py-1 text-[11px] font-medium cursor-pointer whitespace-nowrap shrink-0 ${
+                  rippleEdit
+                    ? 'border-amber-500/70 bg-amber-500/20 text-amber-200'
+                    : 'border-[#2A3142] bg-[#141821] text-slate-300 hover:text-white'
+                }`}
+              >
+                <span>Ripple: {rippleEdit ? 'ON' : 'OFF'}</span>
+              </button>
+
+              {onGenerateAiVoiceover && (
+                <button
+                  type="button"
+                  data-testid="timeline-ai-voiceover-btn"
+                  disabled={isGeneratingVoiceover}
+                  onClick={() => void onGenerateAiVoiceover()}
+                  title="Synthesize multi-speaker Gemini AI voiceover from timeline captions & auto-sync lip-sync"
+                  className="inline-flex items-center gap-1 rounded-md border border-cyan-500/50 bg-cyan-500/15 px-1.5 py-1 text-[11px] font-semibold text-cyan-200 hover:bg-cyan-500/25 disabled:opacity-50 cursor-pointer whitespace-nowrap shrink-0"
+                >
+                  {isGeneratingVoiceover ? (
+                    <Loader2 className="h-3 w-3 animate-spin" />
+                  ) : (
+                    <Mic className="h-3 w-3 text-cyan-300" />
+                  )}
+                  <span>{isGeneratingVoiceover ? 'Voicing…' : 'AI Voice'}</span>
+                </button>
+              )}
+
+              {onSynthesizeAudioPreset && (
+                <select
+                  aria-label="Synthesize procedural BGM or SFX"
+                  data-testid="timeline-synth-audio-select"
+                  defaultValue=""
+                  onChange={(e) => {
+                    const val = e.target.value as ProceduralAudioPresetId | '';
+                    if (val) {
+                      onSynthesizeAudioPreset(val);
+                      e.target.value = '';
+                    }
+                  }}
+                  className="max-w-[126px] rounded-md border border-indigo-500/45 bg-[#141821] px-1.5 py-1 text-[11px] font-medium text-indigo-200 hover:border-indigo-400 cursor-pointer shrink-0"
+                >
+                  <option value="">+ Synth Audio…</option>
+                  {PROCEDURAL_AUDIO_PRESETS.map((p) => (
+                    <option key={p.id} value={p.id}>
+                      [{p.laneId.toUpperCase()}] {p.label}
+                    </option>
+                  ))}
+                </select>
+              )}
+            </>
+          )}
+
           <button
             type="button"
             onClick={handleSetKeyframeFromViewport}
             title="Capture live 3D viewport camera angle & FOV into the Camera Track"
-            className="inline-flex items-center gap-1.5 rounded-md bg-[#F59E0B] px-2 py-1 text-[11px] font-semibold text-[#0B0D12] hover:bg-[#FBBF24] cursor-pointer whitespace-nowrap"
+            className="inline-flex items-center gap-1 rounded-md bg-[#F59E0B] px-2 py-1 text-[11px] font-semibold text-[#0B0D12] hover:bg-[#FBBF24] cursor-pointer whitespace-nowrap shrink-0"
           >
             <Camera className="h-3 w-3" />
-            <span>Set Keyframe from Current Viewport</span>
+            <span>{isExpanded ? 'Key' : 'Set Keyframe'}</span>
           </button>
 
           {isExpanded && (
             <>
-              <label className="hidden sm:inline-flex items-center gap-1 text-[11px] text-[#9AA3B5] whitespace-nowrap">
+              <label className="hidden sm:inline-flex items-center gap-1 text-[11px] text-[#9AA3B5] whitespace-nowrap shrink-0">
                 <span>FPS</span>
                 <select
                   aria-label="Timeline FPS"
@@ -722,7 +841,7 @@ export const CinemaTimeline: React.FC<CinemaTimelineProps> = ({
                 </select>
               </label>
 
-              <label className="hidden sm:inline-flex items-center gap-1 text-[11px] text-[#9AA3B5] whitespace-nowrap">
+              <label className="hidden sm:inline-flex items-center gap-1 text-[11px] text-[#9AA3B5] whitespace-nowrap shrink-0">
                 <span>Dur</span>
                 <input
                   type="number"
@@ -742,12 +861,12 @@ export const CinemaTimeline: React.FC<CinemaTimelineProps> = ({
                       currentTimeSec: Math.min(timeline.currentTimeSec, nextDur),
                     });
                   }}
-                  className="w-11 rounded border border-[#252B37] bg-[#0B0D12] px-1 py-0.5 font-mono text-[11px] text-[#F3F4F6]"
+                  className="w-10 rounded border border-[#252B37] bg-[#0B0D12] px-1 py-0.5 font-mono text-[11px] text-[#F3F4F6]"
                 />
                 <span>s</span>
               </label>
 
-              <div className="hidden md:flex items-center gap-1 text-[11px] text-[#9AA3B5]">
+              <div className="hidden xl:flex items-center gap-1 text-[11px] text-[#9AA3B5] shrink-0">
                 <ZoomIn className="h-3.5 w-3.5 text-[#9CA3AF]" />
                 <input
                   type="range"
@@ -757,7 +876,7 @@ export const CinemaTimeline: React.FC<CinemaTimelineProps> = ({
                   step={0.1}
                   value={zoom}
                   onChange={(e) => setZoom(Number(e.target.value))}
-                  className="w-14 accent-[#F59E0B] cursor-pointer"
+                  className="w-12 accent-[#F59E0B] cursor-pointer"
                 />
               </div>
             </>
@@ -1527,9 +1646,9 @@ export const CinemaTimeline: React.FC<CinemaTimelineProps> = ({
                     const width = Math.max(28, (shot.endSec - shot.startSec) * pxPerSec);
                     const isSelected =
                       selectedItem?.track === 'camera' && selectedItem.id === shot.id;
+                    const origShots = timeline.shots;
                     const origStart = shot.startSec;
                     const origEnd = shot.endSec;
-                    const span = origEnd - origStart;
                     return (
                       <div
                         key={shot.id}
@@ -1538,17 +1657,14 @@ export const CinemaTimeline: React.FC<CinemaTimelineProps> = ({
                         onPointerDown={(e) => {
                           setSelectedItem({ track: 'camera', id: shot.id });
                           startHorizontalDrag(e, (deltaSec) => {
-                            const nextStart = Number(
-                              clamp(
-                                origStart + deltaSec,
-                                0,
-                                Math.max(0, timeline.durationSec - span)
-                              ).toFixed(2)
+                            const nextShots = moveRangeClip(
+                              origShots,
+                              shot.id,
+                              deltaSec,
+                              timeline.durationSec,
+                              rippleEdit
                             );
-                            updateShot(shot.id, {
-                              startSec: nextStart,
-                              endSec: Number((nextStart + span).toFixed(2)),
-                            });
+                            onUpdateTimeline({ ...timeline, shots: nextShots });
                           });
                         }}
                         className={`group absolute top-1 bottom-1 flex items-center justify-between overflow-hidden rounded border px-2 text-[10px] cursor-grab active:cursor-grabbing ${
@@ -1557,27 +1673,45 @@ export const CinemaTimeline: React.FC<CinemaTimelineProps> = ({
                             : 'border-sky-500/50 bg-sky-500/20 text-sky-100 hover:bg-sky-500/30'
                         }`}
                       >
+                        {/* Left trim handle */}
+                        <div
+                          onPointerDown={(e) => {
+                            startHorizontalDrag(e, (deltaSec) => {
+                              const nextShots = trimRangeClip(
+                                origShots,
+                                shot.id,
+                                'start',
+                                origStart + deltaSec,
+                                timeline.durationSec,
+                                rippleEdit
+                              );
+                              onUpdateTimeline({ ...timeline, shots: nextShots });
+                            });
+                          }}
+                          className="absolute left-0 top-0 bottom-0 w-1.5 cursor-ew-resize bg-sky-300/50 opacity-0 group-hover:opacity-100"
+                        />
                         <span className="truncate font-semibold">{shot.label}</span>
                         {shot.cameraEffect !== 'none' && (
                           <span className="ml-1 shrink-0 rounded bg-[#0B0D12]/70 px-1 py-0.5 text-[9px] text-sky-300">
                             {shot.cameraEffect.replace(/_/g, ' ')}
                           </span>
                         )}
-                        {/* Right resize handle */}
+                        {/* Right trim handle */}
                         <div
                           onPointerDown={(e) => {
                             startHorizontalDrag(e, (deltaSec) => {
-                              const nextEnd = Number(
-                                clamp(
-                                  origEnd + deltaSec,
-                                  origStart + 0.5,
-                                  timeline.durationSec
-                                ).toFixed(2)
+                              const nextShots = trimRangeClip(
+                                origShots,
+                                shot.id,
+                                'end',
+                                origEnd + deltaSec,
+                                timeline.durationSec,
+                                rippleEdit
                               );
-                              updateShot(shot.id, { endSec: nextEnd });
+                              onUpdateTimeline({ ...timeline, shots: nextShots });
                             });
                           }}
-                          className="absolute right-0 top-0 bottom-0 w-1.5 cursor-ew-resize bg-sky-300/40 opacity-0 group-hover:opacity-100"
+                          className="absolute right-0 top-0 bottom-0 w-1.5 cursor-ew-resize bg-sky-300/50 opacity-0 group-hover:opacity-100"
                         />
                       </div>
                     );
