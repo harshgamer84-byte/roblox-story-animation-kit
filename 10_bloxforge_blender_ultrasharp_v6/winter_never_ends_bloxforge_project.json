@@ -1,0 +1,1553 @@
+{
+  "schema": "bloxforge-studio-project-v10",
+  "generatedBy": "BloxForge Studio v10 Auto-Director (scriptToTimelineLogic.ts)",
+  "sourceScript": "In_This_Town,_Winter_Never_Ends_(75s_Viral_Remix_Script)-pntaj0.md",
+  "durationSec": 75,
+  "fps": 24,
+  "aspectRatio": "9:16",
+  "targetResolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "animaticPlan": {
+    "title": "In This Town, Winter Never Ends (75s)",
+    "fps": 24,
+    "dioramaId": "arctic_pine_forest",
+    "shots": [
+      {
+        "title": "Shot 1 · (Narrator) In this town,",
+        "startSec": 0,
+        "endSec": 4.5,
+        "cameraPreset": "establishing",
+        "easing": "easeInOut",
+        "cameraEffect": "none",
+        "lightingPreset": "neon_midnight",
+        "vfxType": "none",
+        "actorId": "char-simo-white-death",
+        "expression": "shiver_cold",
+        "pose": "dramatic_turn",
+        "captionSpeaker": "SIMO \"WHITE DEATH\" (WINT",
+        "captionText": "(Narrator) In this town, winter drops to minus forty—and breaking three snow rules will get you erased from the map.",
+        "chapterBadge": "ACT I · SETUP"
+      },
+      {
+        "title": "Shot 2 · (Narrator) Rule one: never",
+        "startSec": 4.5,
+        "endSec": 9,
+        "cameraPreset": "closeup",
+        "easing": "easeInOut",
+        "cameraEffect": "none",
+        "lightingPreset": "neon_midnight",
+        "vfxType": "none",
+        "actorId": "char-simo-farmer",
+        "expression": "smirk",
+        "pose": "idle_breath",
+        "captionSpeaker": "SIMO (PEACEFUL FINNISH F",
+        "captionText": "(Narrator) Rule one: never carry glass into the pines. Even a tiny lens reflects the pale sun.",
+        "chapterBadge": "ACT I · SETUP"
+      },
+      {
+        "title": "Shot 3 · (Narrator) Rule two: never",
+        "startSec": 9,
+        "endSec": 13.5,
+        "cameraPreset": "closeup",
+        "easing": "easeOutExpo",
+        "cameraEffect": "hitchcock_dolly_zoom",
+        "lightingPreset": "neon_midnight",
+        "vfxType": "gas_smoke",
+        "actorId": "char-invading-commander",
+        "expression": "shocked",
+        "pose": "dramatic_turn",
+        "captionSpeaker": "INVADING COMMANDER (RIDG",
+        "captionText": "(Narrator) Rule two: never let your breath turn to steam. In this forest, white mist means someone is watching.",
+        "chapterBadge": "ACT I · SETUP"
+      },
+      {
+        "title": "Shot 4 · (Narrator) Rule three: if",
+        "startSec": 13.5,
+        "endSec": 18,
+        "cameraPreset": "low_angle",
+        "easing": "easeInOut",
+        "cameraEffect": "none",
+        "lightingPreset": "neon_midnight",
+        "vfxType": "none",
+        "actorId": "char-invading-scout",
+        "expression": "furious",
+        "pose": "dramatic_turn",
+        "captionSpeaker": "INVADING SCOUT (FROZEN P",
+        "captionText": "(Narrator) Rule three: if you see a quiet farmer step into the snowdrifts... turn your whole army around.",
+        "chapterBadge": "ACT I · SETUP"
+      },
+      {
+        "title": "Shot 5 · (Commander) \"It's one farmer",
+        "startSec": 18,
+        "endSec": 22.32,
+        "cameraPreset": "orbit_wide",
+        "easing": "easeInOut",
+        "cameraEffect": "none",
+        "lightingPreset": "neon_midnight",
+        "vfxType": "none",
+        "actorId": "char-simo-white-death",
+        "expression": "warm_smile",
+        "pose": "victory_fist",
+        "captionSpeaker": "SIMO \"WHITE DEATH\" (WINT",
+        "captionText": "(Commander) \"It's one farmer with an old wooden rifle. March through the treeline.",
+        "chapterBadge": "ACT I · SETUP"
+      },
+      {
+        "title": "Shot 6 · (Narrator) Five hundred thousand",
+        "startSec": 22.32,
+        "endSec": 26.08,
+        "cameraPreset": "hero",
+        "easing": "easeInOut",
+        "cameraEffect": "none",
+        "lightingPreset": "neon_midnight",
+        "vfxType": "none",
+        "actorId": "char-simo-farmer",
+        "expression": "determined",
+        "pose": "idle_breath",
+        "captionSpeaker": "SIMO (PEACEFUL FINNISH F",
+        "captionText": "(Narrator) Five hundred thousand soldiers ignored all three rules.",
+        "chapterBadge": "ACT I · SETUP"
+      },
+      {
+        "title": "Shot 7 · (Narrator) Out in the",
+        "startSec": 26.08,
+        "endSec": 30.58,
+        "cameraPreset": "closeup",
+        "easing": "easeInOut",
+        "cameraEffect": "none",
+        "lightingPreset": "storm_betrayal",
+        "vfxType": "rain_storm",
+        "actorId": "char-invading-commander",
+        "expression": "smirk",
+        "pose": "dramatic_turn",
+        "captionSpeaker": "INVADING COMMANDER (RIDG",
+        "captionText": "(Narrator) Out in the frozen woods of Kollaa, the farmer put on a plain white coat and vanished.",
+        "chapterBadge": "ACT II · ESCALATION"
+      },
+      {
+        "title": "Shot 8 · (Narrator) He threw away",
+        "startSec": 30.58,
+        "endSec": 35.08,
+        "cameraPreset": "closeup",
+        "easing": "easeOutExpo",
+        "cameraEffect": "hitchcock_dolly_zoom",
+        "lightingPreset": "storm_betrayal",
+        "vfxType": "rain_storm",
+        "actorId": "char-invading-scout",
+        "expression": "shocked",
+        "pose": "fear_recoil",
+        "captionSpeaker": "INVADING SCOUT (FROZEN P",
+        "captionText": "(Narrator) He threw away every scope—using only cold iron sights so the sun never betrayed him.",
+        "chapterBadge": "ACT II · ESCALATION"
+      },
+      {
+        "title": "Shot 9 · (Narrator) He packed fresh",
+        "startSec": 35.08,
+        "endSec": 39.58,
+        "cameraPreset": "low_angle",
+        "easing": "easeInOut",
+        "cameraEffect": "none",
+        "lightingPreset": "storm_betrayal",
+        "vfxType": "rain_storm",
+        "actorId": "char-simo-white-death",
+        "expression": "shiver_cold",
+        "pose": "dramatic_turn",
+        "captionSpeaker": "SIMO \"WHITE DEATH\" (WINT",
+        "captionText": "(Narrator) He packed fresh snow inside his mouth... so not even a single puff of breath gave him away.",
+        "chapterBadge": "ACT II · ESCALATION"
+      },
+      {
+        "title": "Shot 10 · (Invading Scout) \"Wait—stop! Did",
+        "startSec": 39.58,
+        "endSec": 43.2,
+        "cameraPreset": "orbit_wide",
+        "easing": "easeInOut",
+        "cameraEffect": "none",
+        "lightingPreset": "storm_betrayal",
+        "vfxType": "rain_storm",
+        "actorId": "char-simo-farmer",
+        "expression": "warm_smile",
+        "pose": "dramatic_turn",
+        "captionSpeaker": "SIMO (PEACEFUL FINNISH F",
+        "captionText": "(Invading Scout) \"Wait—stop! Did that snowbank just blink?",
+        "chapterBadge": "ACT II · ESCALATION"
+      },
+      {
+        "title": "Shot 11 · (Narrator) They called in",
+        "startSec": 43.2,
+        "endSec": 46.96,
+        "cameraPreset": "hero",
+        "easing": "easeInOut",
+        "cameraEffect": "none",
+        "lightingPreset": "storm_betrayal",
+        "vfxType": "rain_storm",
+        "actorId": "char-invading-commander",
+        "expression": "determined",
+        "pose": "dramatic_turn",
+        "captionSpeaker": "INVADING COMMANDER (RIDG",
+        "captionText": "(Narrator) They called in artillery barrages. Counter-snipers. Entire companies.",
+        "chapterBadge": "ACT II · ESCALATION"
+      },
+      {
+        "title": "Shot 12 · (Narrator) The smoke cleared.",
+        "startSec": 46.96,
+        "endSec": 51.46,
+        "cameraPreset": "closeup",
+        "easing": "easeInOut",
+        "cameraEffect": "none",
+        "lightingPreset": "storm_betrayal",
+        "vfxType": "gas_smoke",
+        "actorId": "char-invading-scout",
+        "expression": "smirk",
+        "pose": "idle_breath",
+        "captionSpeaker": "INVADING SCOUT (FROZEN P",
+        "captionText": "(Narrator) The smoke cleared. Nothing moved. They gave the ghost a name: The White Death.",
+        "chapterBadge": "ACT II · ESCALATION"
+      },
+      {
+        "title": "Shot 13 · (HARD DEAD SILENCE —",
+        "startSec": 51.46,
+        "endSec": 55.96,
+        "cameraPreset": "over_shoulder",
+        "easing": "easeInOut",
+        "cameraEffect": "none",
+        "lightingPreset": "daylight_comedy",
+        "vfxType": "none",
+        "actorId": "char-simo-white-death",
+        "expression": "shiver_cold",
+        "pose": "dramatic_turn",
+        "captionSpeaker": "SIMO \"WHITE DEATH\" (WINT",
+        "captionText": "(HARD DEAD SILENCE — 1.8s as a bright flash and falling rifle fade into snow)",
+        "chapterBadge": "ACT III · CLIMAX"
+      },
+      {
+        "title": "Shot 14 · (Narrator) On day ninety-eight,",
+        "startSec": 55.96,
+        "endSec": 60.46,
+        "cameraPreset": "low_angle",
+        "easing": "easeInOut",
+        "cameraEffect": "none",
+        "lightingPreset": "crimson_climax",
+        "vfxType": "fire_embers",
+        "actorId": "char-simo-farmer",
+        "expression": "shiver_cold",
+        "pose": "victory_fist",
+        "captionSpeaker": "SIMO (PEACEFUL FINNISH F",
+        "captionText": "(Narrator) On day ninety-eight, an explosive round finally brought him down. Everyone thought the winter rules were over.",
+        "chapterBadge": "ACT III · CLIMAX"
+      },
+      {
+        "title": "Shot 15 · (Narrator) Seven days later,",
+        "startSec": 60.46,
+        "endSec": 64.92,
+        "cameraPreset": "closeup",
+        "easing": "easeInOut",
+        "cameraEffect": "none",
+        "lightingPreset": "daylight_comedy",
+        "vfxType": "none",
+        "actorId": "char-invading-commander",
+        "expression": "warm_smile",
+        "pose": "victory_fist",
+        "captionSpeaker": "INVADING COMMANDER (RIDG",
+        "captionText": "(Narrator) Seven days later, he opened his eyes—on the exact morning the war ended.",
+        "chapterBadge": "ACT III · CLIMAX"
+      },
+      {
+        "title": "Shot 16 · (The Farmer) \"Quiet morning.",
+        "startSec": 64.92,
+        "endSec": 68.68,
+        "cameraPreset": "hero",
+        "easing": "easeInOut",
+        "cameraEffect": "none",
+        "lightingPreset": "daylight_comedy",
+        "vfxType": "none",
+        "actorId": "char-invading-scout",
+        "expression": "determined",
+        "pose": "idle_breath",
+        "captionSpeaker": "INVADING SCOUT (FROZEN P",
+        "captionText": "(The Farmer) \"Quiet morning. Good day to go home.",
+        "chapterBadge": "ACT III · CLIMAX"
+      },
+      {
+        "title": "Shot 17 · (Narrator) He walked back",
+        "startSec": 68.68,
+        "endSec": 72.72,
+        "cameraPreset": "orbit_wide",
+        "easing": "easeOutExpo",
+        "cameraEffect": "whip_zoom",
+        "lightingPreset": "golden_hour",
+        "vfxType": "none",
+        "actorId": "char-simo-white-death",
+        "expression": "smirk",
+        "pose": "dramatic_turn",
+        "captionSpeaker": "SIMO \"WHITE DEATH\" (WINT",
+        "captionText": "(Narrator) He walked back to his farm... and lived to ninety-six.",
+        "chapterBadge": "ACT III · CLIMAX"
+      }
+    ],
+    "deadSilenceZones": [
+      {
+        "label": "Plot-Twist Dead Silence Drop",
+        "startSec": 3.9,
+        "endSec": 5.2
+      }
+    ]
+  },
+  "timeline": {
+    "fps": 24,
+    "durationSec": 73,
+    "currentTimeSec": 0,
+    "timelineMode": true,
+    "shots": [
+      {
+        "id": "anim-shot-1",
+        "label": "Shot 1 · (Narrator) In this town,",
+        "startSec": 0,
+        "endSec": 4.5,
+        "startPos": [
+          -0.45,
+          2.8,
+          7.35
+        ],
+        "startTarget": [
+          -0.38,
+          1.55,
+          0.15
+        ],
+        "startFov": 48,
+        "endPos": [
+          -1.05,
+          2.2,
+          5.75
+        ],
+        "endTarget": [
+          -0.75,
+          1.6,
+          0.15
+        ],
+        "endFov": 42,
+        "easing": "easeInOut",
+        "cameraEffect": "none"
+      },
+      {
+        "id": "anim-shot-2",
+        "label": "Shot 2 · (Narrator) Rule one: never",
+        "startSec": 4.5,
+        "endSec": 9,
+        "startPos": [
+          0.75,
+          2.05,
+          2.6
+        ],
+        "startTarget": [
+          1.3,
+          1.92,
+          -0.15
+        ],
+        "startFov": 34,
+        "endPos": [
+          1.02,
+          2,
+          1.95
+        ],
+        "endTarget": [
+          1.3,
+          1.94,
+          -0.15
+        ],
+        "endFov": 28,
+        "easing": "easeInOut",
+        "cameraEffect": "none"
+      },
+      {
+        "id": "anim-shot-3",
+        "label": "Shot 3 · (Narrator) Rule two: never",
+        "startSec": 9,
+        "endSec": 13.5,
+        "startPos": [
+          -0.7,
+          2.05,
+          2.9
+        ],
+        "startTarget": [
+          -1.25,
+          1.92,
+          0.15
+        ],
+        "startFov": 34,
+        "endPos": [
+          -0.97,
+          2,
+          2.25
+        ],
+        "endTarget": [
+          -1.25,
+          1.94,
+          0.15
+        ],
+        "endFov": 28,
+        "easing": "easeOutExpo",
+        "cameraEffect": "hitchcock_dolly_zoom"
+      },
+      {
+        "id": "anim-shot-4",
+        "label": "Shot 4 · (Narrator) Rule three: if",
+        "startSec": 13.5,
+        "endSec": 18,
+        "startPos": [
+          -0.35,
+          0.95,
+          3.45
+        ],
+        "startTarget": [
+          1.3,
+          1.85,
+          -0.15
+        ],
+        "startFov": 38,
+        "endPos": [
+          0.15,
+          1.15,
+          2.7
+        ],
+        "endTarget": [
+          1.3,
+          1.95,
+          -0.15
+        ],
+        "endFov": 34,
+        "easing": "easeInOut",
+        "cameraEffect": "none"
+      },
+      {
+        "id": "anim-shot-5",
+        "label": "Shot 5 · (Commander) \"It's one farmer",
+        "startSec": 18,
+        "endSec": 22.32,
+        "startPos": [
+          -4.65,
+          2.7,
+          5.75
+        ],
+        "startTarget": [
+          -0.5,
+          1.55,
+          0.15
+        ],
+        "startFov": 46,
+        "endPos": [
+          1.85,
+          2.45,
+          5.35
+        ],
+        "endTarget": [
+          -0.5,
+          1.6,
+          0.15
+        ],
+        "endFov": 42,
+        "easing": "easeInOut",
+        "cameraEffect": "none"
+      },
+      {
+        "id": "anim-shot-6",
+        "label": "Shot 6 · (Narrator) Five hundred thousand",
+        "startSec": 22.32,
+        "endSec": 26.08,
+        "startPos": [
+          0.1,
+          2.15,
+          4.65
+        ],
+        "startTarget": [
+          1.3,
+          1.68,
+          -0.15
+        ],
+        "startFov": 44,
+        "endPos": [
+          0.6,
+          2,
+          3.45
+        ],
+        "endTarget": [
+          1.3,
+          1.74,
+          -0.15
+        ],
+        "endFov": 36,
+        "easing": "easeInOut",
+        "cameraEffect": "none"
+      },
+      {
+        "id": "anim-shot-7",
+        "label": "Shot 7 · (Narrator) Out in the",
+        "startSec": 26.08,
+        "endSec": 30.58,
+        "startPos": [
+          -0.7,
+          2.05,
+          2.9
+        ],
+        "startTarget": [
+          -1.25,
+          1.92,
+          0.15
+        ],
+        "startFov": 34,
+        "endPos": [
+          -0.97,
+          2,
+          2.25
+        ],
+        "endTarget": [
+          -1.25,
+          1.94,
+          0.15
+        ],
+        "endFov": 28,
+        "easing": "easeInOut",
+        "cameraEffect": "none"
+      },
+      {
+        "id": "anim-shot-8",
+        "label": "Shot 8 · (Narrator) He threw away",
+        "startSec": 30.58,
+        "endSec": 35.08,
+        "startPos": [
+          0.75,
+          2.05,
+          2.6
+        ],
+        "startTarget": [
+          1.3,
+          1.92,
+          -0.15
+        ],
+        "startFov": 34,
+        "endPos": [
+          1.02,
+          2,
+          1.95
+        ],
+        "endTarget": [
+          1.3,
+          1.94,
+          -0.15
+        ],
+        "endFov": 28,
+        "easing": "easeOutExpo",
+        "cameraEffect": "hitchcock_dolly_zoom"
+      },
+      {
+        "id": "anim-shot-9",
+        "label": "Shot 9 · (Narrator) He packed fresh",
+        "startSec": 35.08,
+        "endSec": 39.58,
+        "startPos": [
+          0.4,
+          0.95,
+          3.75
+        ],
+        "startTarget": [
+          -1.25,
+          1.85,
+          0.15
+        ],
+        "startFov": 38,
+        "endPos": [
+          -0.1,
+          1.15,
+          3
+        ],
+        "endTarget": [
+          -1.25,
+          1.95,
+          0.15
+        ],
+        "endFov": 34,
+        "easing": "easeInOut",
+        "cameraEffect": "none"
+      },
+      {
+        "id": "anim-shot-10",
+        "label": "Shot 10 · (Invading Scout) \"Wait—stop! Did",
+        "startSec": 39.58,
+        "endSec": 43.2,
+        "startPos": [
+          4.7,
+          2.7,
+          5.45
+        ],
+        "startTarget": [
+          0.52,
+          1.55,
+          -0.15
+        ],
+        "startFov": 46,
+        "endPos": [
+          -1.8,
+          2.45,
+          5.05
+        ],
+        "endTarget": [
+          0.52,
+          1.6,
+          -0.15
+        ],
+        "endFov": 42,
+        "easing": "easeInOut",
+        "cameraEffect": "none"
+      },
+      {
+        "id": "anim-shot-11",
+        "label": "Shot 11 · (Narrator) They called in",
+        "startSec": 43.2,
+        "endSec": 46.96,
+        "startPos": [
+          -0.05,
+          2.15,
+          4.95
+        ],
+        "startTarget": [
+          -1.25,
+          1.68,
+          0.15
+        ],
+        "startFov": 44,
+        "endPos": [
+          -0.55,
+          2,
+          3.75
+        ],
+        "endTarget": [
+          -1.25,
+          1.74,
+          0.15
+        ],
+        "endFov": 36,
+        "easing": "easeInOut",
+        "cameraEffect": "none"
+      },
+      {
+        "id": "anim-shot-12",
+        "label": "Shot 12 · (Narrator) The smoke cleared.",
+        "startSec": 46.96,
+        "endSec": 51.46,
+        "startPos": [
+          0.75,
+          2.05,
+          2.6
+        ],
+        "startTarget": [
+          1.3,
+          1.92,
+          -0.15
+        ],
+        "startFov": 34,
+        "endPos": [
+          1.02,
+          2,
+          1.95
+        ],
+        "endTarget": [
+          1.3,
+          1.94,
+          -0.15
+        ],
+        "endFov": 28,
+        "easing": "easeInOut",
+        "cameraEffect": "none"
+      },
+      {
+        "id": "anim-shot-13",
+        "label": "Shot 13 · (HARD DEAD SILENCE —",
+        "startSec": 51.46,
+        "endSec": 55.96,
+        "startPos": [
+          -3.15,
+          2,
+          3.25
+        ],
+        "startTarget": [
+          -0.75,
+          1.82,
+          0.05
+        ],
+        "startFov": 38,
+        "endPos": [
+          -2.7,
+          1.98,
+          2.7
+        ],
+        "endTarget": [
+          -0.9,
+          1.84,
+          0.1
+        ],
+        "endFov": 34,
+        "easing": "easeInOut",
+        "cameraEffect": "none"
+      },
+      {
+        "id": "anim-shot-14",
+        "label": "Shot 14 · (Narrator) On day ninety-eight,",
+        "startSec": 55.96,
+        "endSec": 60.46,
+        "startPos": [
+          -0.35,
+          0.95,
+          3.45
+        ],
+        "startTarget": [
+          1.3,
+          1.85,
+          -0.15
+        ],
+        "startFov": 38,
+        "endPos": [
+          0.15,
+          1.15,
+          2.7
+        ],
+        "endTarget": [
+          1.3,
+          1.95,
+          -0.15
+        ],
+        "endFov": 34,
+        "easing": "easeInOut",
+        "cameraEffect": "none"
+      },
+      {
+        "id": "anim-shot-15",
+        "label": "Shot 15 · (Narrator) Seven days later,",
+        "startSec": 60.46,
+        "endSec": 64.92,
+        "startPos": [
+          -0.7,
+          2.05,
+          2.9
+        ],
+        "startTarget": [
+          -1.25,
+          1.92,
+          0.15
+        ],
+        "startFov": 34,
+        "endPos": [
+          -0.97,
+          2,
+          2.25
+        ],
+        "endTarget": [
+          -1.25,
+          1.94,
+          0.15
+        ],
+        "endFov": 28,
+        "easing": "easeInOut",
+        "cameraEffect": "none"
+      },
+      {
+        "id": "anim-shot-16",
+        "label": "Shot 16 · (The Farmer) \"Quiet morning.",
+        "startSec": 64.92,
+        "endSec": 68.68,
+        "startPos": [
+          0.1,
+          2.15,
+          4.65
+        ],
+        "startTarget": [
+          1.3,
+          1.68,
+          -0.15
+        ],
+        "startFov": 44,
+        "endPos": [
+          0.6,
+          2,
+          3.45
+        ],
+        "endTarget": [
+          1.3,
+          1.74,
+          -0.15
+        ],
+        "endFov": 36,
+        "easing": "easeInOut",
+        "cameraEffect": "none"
+      },
+      {
+        "id": "anim-shot-17",
+        "label": "Shot 17 · (Narrator) He walked back",
+        "startSec": 68.68,
+        "endSec": 72.72,
+        "startPos": [
+          -4.65,
+          2.7,
+          5.75
+        ],
+        "startTarget": [
+          -0.5,
+          1.55,
+          0.15
+        ],
+        "startFov": 46,
+        "endPos": [
+          1.85,
+          2.45,
+          5.35
+        ],
+        "endTarget": [
+          -0.5,
+          1.6,
+          0.15
+        ],
+        "endFov": 42,
+        "easing": "easeOutExpo",
+        "cameraEffect": "whip_zoom"
+      }
+    ],
+    "characterKeyframes": [
+      {
+        "id": "anim-ckf-1",
+        "objectId": "obj-actor-char-simo-white-death",
+        "timeSec": 0,
+        "position": [
+          -1.25,
+          0,
+          0.15
+        ],
+        "rotationY": 1.13,
+        "pose": "dramatic_turn",
+        "expression": "shiver_cold",
+        "expressionSnap": true,
+        "lookX": 0.22,
+        "lookY": 0,
+        "blink": 0,
+        "customBoneOffsets": {
+          "headYaw": 0.22,
+          "rightShoulderPitch": -0.42,
+          "rightElbowBend": 0.68
+        }
+      },
+      {
+        "id": "anim-ckf-2",
+        "objectId": "obj-actor-char-simo-farmer",
+        "timeSec": 4.5,
+        "position": [
+          1.3,
+          0,
+          -0.23
+        ],
+        "rotationY": -1.19,
+        "pose": "idle_breath",
+        "expression": "smirk",
+        "expressionSnap": true,
+        "lookX": -0.22,
+        "lookY": 0,
+        "blink": 0,
+        "customBoneOffsets": {
+          "headYaw": -0.14,
+          "rightShoulderPitch": -0.25,
+          "rightElbowBend": 0.45
+        }
+      },
+      {
+        "id": "anim-ckf-3",
+        "objectId": "obj-actor-char-invading-commander",
+        "timeSec": 9,
+        "position": [
+          -1.09,
+          0,
+          0.23
+        ],
+        "rotationY": 1.13,
+        "pose": "dramatic_turn",
+        "expression": "shocked",
+        "expressionSnap": true,
+        "lookX": 0.22,
+        "lookY": 0.08,
+        "blink": 0,
+        "customBoneOffsets": {
+          "headYaw": 0.22,
+          "rightShoulderPitch": -0.42,
+          "rightElbowBend": 0.68
+        }
+      },
+      {
+        "id": "anim-ckf-4",
+        "objectId": "obj-actor-char-invading-scout",
+        "timeSec": 13.5,
+        "position": [
+          1.14,
+          0,
+          -0.23
+        ],
+        "rotationY": -1.19,
+        "pose": "dramatic_turn",
+        "expression": "furious",
+        "expressionSnap": true,
+        "lookX": -0.22,
+        "lookY": 0,
+        "blink": 0,
+        "customBoneOffsets": {
+          "headYaw": 0.22,
+          "rightShoulderPitch": -0.42,
+          "rightElbowBend": 0.68
+        }
+      },
+      {
+        "id": "anim-ckf-5",
+        "objectId": "obj-actor-char-simo-white-death",
+        "timeSec": 18,
+        "position": [
+          -1.25,
+          0,
+          0.23
+        ],
+        "rotationY": 1.13,
+        "pose": "victory_fist",
+        "expression": "warm_smile",
+        "expressionSnap": true,
+        "lookX": 0.22,
+        "lookY": 0,
+        "blink": 0,
+        "customBoneOffsets": {
+          "headPitch": 0.08,
+          "waistPitch": 0.12,
+          "rightShoulderPitch": -1.25,
+          "rightElbowBend": 0.92
+        }
+      },
+      {
+        "id": "anim-ckf-6",
+        "objectId": "obj-actor-char-simo-farmer",
+        "timeSec": 22.32,
+        "position": [
+          1.46,
+          0,
+          -0.23
+        ],
+        "rotationY": -1.19,
+        "pose": "idle_breath",
+        "expression": "determined",
+        "expressionSnap": true,
+        "lookX": -0.22,
+        "lookY": 0,
+        "blink": 0,
+        "customBoneOffsets": {
+          "headYaw": 0.08
+        }
+      },
+      {
+        "id": "anim-ckf-7",
+        "objectId": "obj-actor-char-invading-commander",
+        "timeSec": 26.08,
+        "position": [
+          -1.41,
+          0,
+          0.23
+        ],
+        "rotationY": 1.13,
+        "pose": "dramatic_turn",
+        "expression": "smirk",
+        "expressionSnap": true,
+        "lookX": 0.22,
+        "lookY": 0,
+        "blink": 0,
+        "customBoneOffsets": {
+          "headYaw": 0.22,
+          "rightShoulderPitch": -0.42,
+          "rightElbowBend": 0.68
+        }
+      },
+      {
+        "id": "anim-ckf-8",
+        "objectId": "obj-actor-char-invading-scout",
+        "timeSec": 30.58,
+        "position": [
+          1.3,
+          0,
+          -0.23
+        ],
+        "rotationY": -1.19,
+        "pose": "fear_recoil",
+        "expression": "shocked",
+        "expressionSnap": true,
+        "lookX": -0.22,
+        "lookY": 0.08,
+        "blink": 0,
+        "customBoneOffsets": {
+          "headPitch": -0.14,
+          "waistPitch": -0.18,
+          "rightShoulderPitch": -0.9,
+          "rightElbowBend": 1.1,
+          "leftShoulderPitch": -0.75,
+          "leftElbowBend": 0.95
+        }
+      },
+      {
+        "id": "anim-ckf-9",
+        "objectId": "obj-actor-char-simo-white-death",
+        "timeSec": 35.08,
+        "position": [
+          -1.09,
+          0,
+          0.23
+        ],
+        "rotationY": 1.13,
+        "pose": "dramatic_turn",
+        "expression": "shiver_cold",
+        "expressionSnap": true,
+        "lookX": 0.22,
+        "lookY": 0,
+        "blink": 0,
+        "customBoneOffsets": {
+          "headYaw": 0.22,
+          "rightShoulderPitch": -0.42,
+          "rightElbowBend": 0.68
+        }
+      },
+      {
+        "id": "anim-ckf-10",
+        "objectId": "obj-actor-char-simo-farmer",
+        "timeSec": 39.58,
+        "position": [
+          1.14,
+          0,
+          -0.23
+        ],
+        "rotationY": -1.19,
+        "pose": "dramatic_turn",
+        "expression": "warm_smile",
+        "expressionSnap": true,
+        "lookX": -0.22,
+        "lookY": 0,
+        "blink": 0,
+        "customBoneOffsets": {
+          "headYaw": 0.22,
+          "rightShoulderPitch": -0.42,
+          "rightElbowBend": 0.68
+        }
+      },
+      {
+        "id": "anim-ckf-11",
+        "objectId": "obj-actor-char-invading-commander",
+        "timeSec": 43.2,
+        "position": [
+          -1.25,
+          0,
+          0.23
+        ],
+        "rotationY": 1.13,
+        "pose": "dramatic_turn",
+        "expression": "determined",
+        "expressionSnap": true,
+        "lookX": 0.22,
+        "lookY": 0,
+        "blink": 0,
+        "customBoneOffsets": {
+          "headYaw": 0.22,
+          "rightShoulderPitch": -0.42,
+          "rightElbowBend": 0.68
+        }
+      },
+      {
+        "id": "anim-ckf-12",
+        "objectId": "obj-actor-char-invading-scout",
+        "timeSec": 46.96,
+        "position": [
+          1.46,
+          0,
+          -0.23
+        ],
+        "rotationY": -1.19,
+        "pose": "idle_breath",
+        "expression": "smirk",
+        "expressionSnap": true,
+        "lookX": -0.22,
+        "lookY": 0,
+        "blink": 0,
+        "customBoneOffsets": {
+          "headYaw": -0.14,
+          "rightShoulderPitch": -0.25,
+          "rightElbowBend": 0.45
+        }
+      },
+      {
+        "id": "anim-ckf-13",
+        "objectId": "obj-actor-char-simo-white-death",
+        "timeSec": 51.46,
+        "position": [
+          -1.41,
+          0,
+          0.23
+        ],
+        "rotationY": 1.13,
+        "pose": "dramatic_turn",
+        "expression": "shiver_cold",
+        "expressionSnap": true,
+        "lookX": 0.22,
+        "lookY": 0,
+        "blink": 0,
+        "customBoneOffsets": {
+          "headYaw": 0.22,
+          "rightShoulderPitch": -0.42,
+          "rightElbowBend": 0.68
+        }
+      },
+      {
+        "id": "anim-ckf-14",
+        "objectId": "obj-actor-char-simo-farmer",
+        "timeSec": 55.96,
+        "position": [
+          1.3,
+          0,
+          -0.23
+        ],
+        "rotationY": -1.19,
+        "pose": "victory_fist",
+        "expression": "shiver_cold",
+        "expressionSnap": true,
+        "lookX": -0.22,
+        "lookY": 0,
+        "blink": 0,
+        "customBoneOffsets": {
+          "headPitch": 0.08,
+          "waistPitch": 0.12,
+          "rightShoulderPitch": -1.25,
+          "rightElbowBend": 0.92
+        }
+      },
+      {
+        "id": "anim-ckf-15",
+        "objectId": "obj-actor-char-invading-commander",
+        "timeSec": 60.46,
+        "position": [
+          -1.09,
+          0,
+          0.23
+        ],
+        "rotationY": 1.13,
+        "pose": "victory_fist",
+        "expression": "warm_smile",
+        "expressionSnap": true,
+        "lookX": 0.22,
+        "lookY": 0,
+        "blink": 0,
+        "customBoneOffsets": {
+          "headPitch": 0.08,
+          "waistPitch": 0.12,
+          "rightShoulderPitch": -1.25,
+          "rightElbowBend": 0.92
+        }
+      },
+      {
+        "id": "anim-ckf-16",
+        "objectId": "obj-actor-char-invading-scout",
+        "timeSec": 64.92,
+        "position": [
+          1.14,
+          0,
+          -0.23
+        ],
+        "rotationY": -1.19,
+        "pose": "idle_breath",
+        "expression": "determined",
+        "expressionSnap": true,
+        "lookX": -0.22,
+        "lookY": 0,
+        "blink": 0,
+        "customBoneOffsets": {
+          "headYaw": 0.08
+        }
+      },
+      {
+        "id": "anim-ckf-17",
+        "objectId": "obj-actor-char-simo-white-death",
+        "timeSec": 68.68,
+        "position": [
+          -1.25,
+          0,
+          0.23
+        ],
+        "rotationY": 1.13,
+        "pose": "dramatic_turn",
+        "expression": "smirk",
+        "expressionSnap": true,
+        "lookX": 0.22,
+        "lookY": 0,
+        "blink": 0,
+        "customBoneOffsets": {
+          "headYaw": 0.22,
+          "rightShoulderPitch": -0.42,
+          "rightElbowBend": 0.68
+        }
+      }
+    ],
+    "lightingKeyframes": [
+      {
+        "id": "anim-lkf-1",
+        "timeSec": 0,
+        "lightingPreset": "neon_midnight",
+        "kelvin": 9500,
+        "exposure": 1.05,
+        "fogDensity": 0.034,
+        "transitionMs": 300
+      },
+      {
+        "id": "anim-lkf-2",
+        "timeSec": 26.08,
+        "lightingPreset": "storm_betrayal",
+        "kelvin": 7800,
+        "exposure": 1,
+        "fogDensity": 0.036,
+        "transitionMs": 450
+      },
+      {
+        "id": "anim-lkf-3",
+        "timeSec": 51.46,
+        "lightingPreset": "daylight_comedy",
+        "kelvin": 5600,
+        "exposure": 1.18,
+        "fogDensity": 0.015,
+        "transitionMs": 1600
+      },
+      {
+        "id": "anim-lkf-4",
+        "timeSec": 55.96,
+        "lightingPreset": "crimson_climax",
+        "kelvin": 2200,
+        "exposure": 1.08,
+        "fogDensity": 0.03,
+        "transitionMs": 450
+      },
+      {
+        "id": "anim-lkf-5",
+        "timeSec": 60.46,
+        "lightingPreset": "daylight_comedy",
+        "kelvin": 5600,
+        "exposure": 1.18,
+        "fogDensity": 0.015,
+        "transitionMs": 1600
+      },
+      {
+        "id": "anim-lkf-6",
+        "timeSec": 68.68,
+        "lightingPreset": "golden_hour",
+        "kelvin": 3800,
+        "exposure": 1.12,
+        "fogDensity": 0.022,
+        "transitionMs": 1600
+      }
+    ],
+    "vfxClips": [
+      {
+        "id": "anim-vfx-1",
+        "label": "Gas Smoke",
+        "vfxType": "gas_smoke",
+        "startSec": 9,
+        "endSec": 13.5,
+        "intensity": 0.9,
+        "origin": [
+          -1.25,
+          0.25,
+          0.15
+        ]
+      },
+      {
+        "id": "anim-vfx-2",
+        "label": "Rain Storm",
+        "vfxType": "rain_storm",
+        "startSec": 26.08,
+        "endSec": 30.58,
+        "intensity": 0.9,
+        "origin": [
+          -1.25,
+          0.25,
+          0.15
+        ]
+      },
+      {
+        "id": "anim-vfx-3",
+        "label": "Rain Storm",
+        "vfxType": "rain_storm",
+        "startSec": 30.58,
+        "endSec": 35.08,
+        "intensity": 0.9,
+        "origin": [
+          1.3,
+          0.25,
+          -0.15
+        ]
+      },
+      {
+        "id": "anim-vfx-4",
+        "label": "Rain Storm",
+        "vfxType": "rain_storm",
+        "startSec": 35.08,
+        "endSec": 39.58,
+        "intensity": 0.9,
+        "origin": [
+          -1.25,
+          0.25,
+          0.15
+        ]
+      },
+      {
+        "id": "anim-vfx-5",
+        "label": "Rain Storm",
+        "vfxType": "rain_storm",
+        "startSec": 39.58,
+        "endSec": 43.2,
+        "intensity": 0.9,
+        "origin": [
+          1.3,
+          0.25,
+          -0.15
+        ]
+      },
+      {
+        "id": "anim-vfx-6",
+        "label": "Rain Storm",
+        "vfxType": "rain_storm",
+        "startSec": 43.2,
+        "endSec": 46.96,
+        "intensity": 0.9,
+        "origin": [
+          -1.25,
+          0.25,
+          0.15
+        ]
+      },
+      {
+        "id": "anim-vfx-7",
+        "label": "Gas Smoke",
+        "vfxType": "gas_smoke",
+        "startSec": 46.96,
+        "endSec": 51.46,
+        "intensity": 0.9,
+        "origin": [
+          1.3,
+          0.25,
+          -0.15
+        ]
+      },
+      {
+        "id": "anim-vfx-8",
+        "label": "Fire Embers",
+        "vfxType": "fire_embers",
+        "startSec": 55.96,
+        "endSec": 60.46,
+        "intensity": 1.15,
+        "origin": [
+          1.3,
+          0.25,
+          -0.15
+        ]
+      }
+    ],
+    "captionCues": [
+      {
+        "id": "anim-cap-1",
+        "startSec": 0,
+        "endSec": 4.4,
+        "speaker": "SIMO \"WHITE DEATH\" (WINT",
+        "text": "(Narrator) In this town, winter drops to minus forty—and breaking three snow rules will get you erased from the map.",
+        "accentColor": "#CBD5E1",
+        "chapterBadge": "ACT I · SETUP"
+      },
+      {
+        "id": "anim-cap-2",
+        "startSec": 4.5,
+        "endSec": 8.9,
+        "speaker": "SIMO (PEACEFUL FINNISH F",
+        "text": "(Narrator) Rule one: never carry glass into the pines. Even a tiny lens reflects the pale sun.",
+        "accentColor": "#D97706",
+        "chapterBadge": "ACT I · SETUP"
+      },
+      {
+        "id": "anim-cap-3",
+        "startSec": 9,
+        "endSec": 13.4,
+        "speaker": "INVADING COMMANDER (RIDG",
+        "text": "(Narrator) Rule two: never let your breath turn to steam. In this forest, white mist means someone is watching.",
+        "accentColor": "#CA8A04",
+        "chapterBadge": "ACT I · SETUP"
+      },
+      {
+        "id": "anim-cap-4",
+        "startSec": 13.5,
+        "endSec": 17.9,
+        "speaker": "INVADING SCOUT (FROZEN P",
+        "text": "(Narrator) Rule three: if you see a quiet farmer step into the snowdrifts... turn your whole army around.",
+        "accentColor": "#94A3B8",
+        "chapterBadge": "ACT I · SETUP"
+      },
+      {
+        "id": "anim-cap-5",
+        "startSec": 18,
+        "endSec": 22.22,
+        "speaker": "SIMO \"WHITE DEATH\" (WINT",
+        "text": "(Commander) \"It's one farmer with an old wooden rifle. March through the treeline.",
+        "accentColor": "#CBD5E1",
+        "chapterBadge": "ACT I · SETUP"
+      },
+      {
+        "id": "anim-cap-6",
+        "startSec": 22.32,
+        "endSec": 25.98,
+        "speaker": "SIMO (PEACEFUL FINNISH F",
+        "text": "(Narrator) Five hundred thousand soldiers ignored all three rules.",
+        "accentColor": "#D97706",
+        "chapterBadge": "ACT I · SETUP"
+      },
+      {
+        "id": "anim-cap-7",
+        "startSec": 26.08,
+        "endSec": 30.48,
+        "speaker": "INVADING COMMANDER (RIDG",
+        "text": "(Narrator) Out in the frozen woods of Kollaa, the farmer put on a plain white coat and vanished.",
+        "accentColor": "#CA8A04",
+        "chapterBadge": "ACT II · ESCALATION"
+      },
+      {
+        "id": "anim-cap-8",
+        "startSec": 30.58,
+        "endSec": 34.98,
+        "speaker": "INVADING SCOUT (FROZEN P",
+        "text": "(Narrator) He threw away every scope—using only cold iron sights so the sun never betrayed him.",
+        "accentColor": "#94A3B8",
+        "chapterBadge": "ACT II · ESCALATION"
+      },
+      {
+        "id": "anim-cap-9",
+        "startSec": 35.08,
+        "endSec": 39.48,
+        "speaker": "SIMO \"WHITE DEATH\" (WINT",
+        "text": "(Narrator) He packed fresh snow inside his mouth... so not even a single puff of breath gave him away.",
+        "accentColor": "#CBD5E1",
+        "chapterBadge": "ACT II · ESCALATION"
+      },
+      {
+        "id": "anim-cap-10",
+        "startSec": 39.58,
+        "endSec": 43.1,
+        "speaker": "SIMO (PEACEFUL FINNISH F",
+        "text": "(Invading Scout) \"Wait—stop! Did that snowbank just blink?",
+        "accentColor": "#D97706",
+        "chapterBadge": "ACT II · ESCALATION"
+      },
+      {
+        "id": "anim-cap-11",
+        "startSec": 43.2,
+        "endSec": 46.86,
+        "speaker": "INVADING COMMANDER (RIDG",
+        "text": "(Narrator) They called in artillery barrages. Counter-snipers. Entire companies.",
+        "accentColor": "#CA8A04",
+        "chapterBadge": "ACT II · ESCALATION"
+      },
+      {
+        "id": "anim-cap-12",
+        "startSec": 46.96,
+        "endSec": 51.36,
+        "speaker": "INVADING SCOUT (FROZEN P",
+        "text": "(Narrator) The smoke cleared. Nothing moved. They gave the ghost a name: The White Death.",
+        "accentColor": "#94A3B8",
+        "chapterBadge": "ACT II · ESCALATION"
+      },
+      {
+        "id": "anim-cap-13",
+        "startSec": 51.46,
+        "endSec": 55.86,
+        "speaker": "SIMO \"WHITE DEATH\" (WINT",
+        "text": "(HARD DEAD SILENCE — 1.8s as a bright flash and falling rifle fade into snow)",
+        "accentColor": "#CBD5E1",
+        "chapterBadge": "ACT III · CLIMAX"
+      },
+      {
+        "id": "anim-cap-14",
+        "startSec": 55.96,
+        "endSec": 60.36,
+        "speaker": "SIMO (PEACEFUL FINNISH F",
+        "text": "(Narrator) On day ninety-eight, an explosive round finally brought him down. Everyone thought the winter rules were over.",
+        "accentColor": "#D97706",
+        "chapterBadge": "ACT III · CLIMAX"
+      },
+      {
+        "id": "anim-cap-15",
+        "startSec": 60.46,
+        "endSec": 64.82,
+        "speaker": "INVADING COMMANDER (RIDG",
+        "text": "(Narrator) Seven days later, he opened his eyes—on the exact morning the war ended.",
+        "accentColor": "#CA8A04",
+        "chapterBadge": "ACT III · CLIMAX"
+      },
+      {
+        "id": "anim-cap-16",
+        "startSec": 64.92,
+        "endSec": 68.58,
+        "speaker": "INVADING SCOUT (FROZEN P",
+        "text": "(The Farmer) \"Quiet morning. Good day to go home.",
+        "accentColor": "#94A3B8",
+        "chapterBadge": "ACT III · CLIMAX"
+      },
+      {
+        "id": "anim-cap-17",
+        "startSec": 68.68,
+        "endSec": 72.62,
+        "speaker": "SIMO \"WHITE DEATH\" (WINT",
+        "text": "(Narrator) He walked back to his farm... and lived to ninety-six.",
+        "accentColor": "#CBD5E1",
+        "chapterBadge": "ACT III · CLIMAX"
+      }
+    ],
+    "audioTracks": {
+      "voiceover": {
+        "id": "voiceover",
+        "label": "Voiceover",
+        "fileName": null,
+        "durationSec": 0,
+        "offsetSec": 0,
+        "volume": 1,
+        "muted": false,
+        "solo": false,
+        "lipSyncTargetObjectId": "obj-actor-char-simo-white-death"
+      },
+      "bgm": {
+        "id": "bgm",
+        "label": "Music / BGM",
+        "fileName": null,
+        "durationSec": 0,
+        "offsetSec": 0,
+        "volume": 0.65,
+        "muted": false,
+        "solo": false
+      },
+      "sfx": {
+        "id": "sfx",
+        "label": "SFX",
+        "fileName": null,
+        "durationSec": 0,
+        "offsetSec": 0,
+        "volume": 0.9,
+        "muted": false,
+        "solo": false
+      }
+    },
+    "deadSilenceZones": [
+      {
+        "id": "anim-dsz-1",
+        "label": "Plot-Twist Dead Silence Drop",
+        "startSec": 3.9,
+        "endSec": 5.2
+      }
+    ]
+  },
+  "dioramaId": "arctic_pine_forest"
+}
