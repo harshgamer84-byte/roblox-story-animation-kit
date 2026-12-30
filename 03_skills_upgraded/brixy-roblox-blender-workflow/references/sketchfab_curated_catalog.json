@@ -1,0 +1,291 @@
+{
+  "source": "sketchfab_v3_live_search",
+  "note": "Set SKETCHFAB_API_TOKEN and run sketchfab-sync-catalog to auto-download GLB archives.",
+  "categories": {
+    "snow_pine_tree": {
+      "query": "snow pine tree",
+      "purpose": "Kollaa snow-laden spruce/pine forest",
+      "models": [
+        {
+          "uid": "7afc4ca23dd84adea90dc0ba8506c500",
+          "name": "Snow Pine Tree and Bush Pack LOWPOLY",
+          "author": "evan4129",
+          "face_count": 1246,
+          "like_count": 309,
+          "license": "CC Attribution",
+          "viewer_url": "https://sketchfab.com/3d-models/none-7afc4ca23dd84adea90dc0ba8506c500"
+        },
+        {
+          "uid": "6c588ea426904f0b91a9f1f3081014bf",
+          "name": "Snowy Pine Trees Pack | PS1 Low Poly",
+          "author": "FlowOff",
+          "face_count": 300,
+          "like_count": 103,
+          "license": "CC Attribution",
+          "viewer_url": "https://sketchfab.com/3d-models/none-6c588ea426904f0b91a9f1f3081014bf"
+        },
+        {
+          "uid": "fb82e6b4fa9243b1a6c1e0ce21ddf2a1",
+          "name": "Christmas Tree snow low poly",
+          "author": "David55504",
+          "face_count": 28890,
+          "like_count": 75,
+          "license": "CC Attribution",
+          "viewer_url": "https://sketchfab.com/3d-models/none-fb82e6b4fa9243b1a6c1e0ce21ddf2a1"
+        }
+      ]
+    },
+    "finnish_log_cabin": {
+      "query": "winter log cabin",
+      "purpose": "Simo farmhouse snow cabin",
+      "models": [
+        {
+          "uid": "857c02ab61834df8a8d125ccce6fec2a",
+          "name": "Snowy Wooden Hut",
+          "author": "gecko0307",
+          "face_count": 13470,
+          "like_count": 174,
+          "license": "CC Attribution",
+          "viewer_url": "https://sketchfab.com/3d-models/none-857c02ab61834df8a8d125ccce6fec2a"
+        },
+        {
+          "uid": "7bcfeb200af14a6da3ca0e20562bd930",
+          "name": "Log Cottage",
+          "author": "duz_vr",
+          "face_count": 366,
+          "like_count": 17,
+          "license": "CC Attribution",
+          "viewer_url": "https://sketchfab.com/3d-models/none-7bcfeb200af14a6da3ca0e20562bd930"
+        },
+        {
+          "uid": "1f013843f9b249bb9e350983aaed3151",
+          "name": "Trapper's Tiny Cabin",
+          "author": "solisti_earl_ahma",
+          "face_count": 36506,
+          "like_count": 6,
+          "license": "CC Attribution",
+          "viewer_url": "https://sketchfab.com/3d-models/none-1f013843f9b249bb9e350983aaed3151"
+        }
+      ]
+    },
+    "mosin_nagant_rifle": {
+      "query": "mosin nagant rifle",
+      "purpose": "Vintage Finnish iron-sight bolt rifle",
+      "models": [
+        {
+          "uid": "99cbe39fccfd45cab54675b2fdf157c3",
+          "name": "Mosin`s carbine 1938",
+          "author": "egorbelous",
+          "face_count": 16282,
+          "like_count": 405,
+          "license": "CC Attribution",
+          "viewer_url": "https://sketchfab.com/3d-models/none-99cbe39fccfd45cab54675b2fdf157c3"
+        },
+        {
+          "uid": "55c00242c4024307a761a89167e39a7c",
+          "name": "Mosin Nagant M91",
+          "author": "Doinkoloink",
+          "face_count": 9142,
+          "like_count": 321,
+          "license": "CC Attribution",
+          "viewer_url": "https://sketchfab.com/3d-models/none-55c00242c4024307a761a89167e39a7c"
+        },
+        {
+          "uid": "70b0851b7b3e4920b2cb6242edd0e3f8",
+          "name": "Mosin Nagant-ish Rifle",
+          "author": "acidfawn",
+          "face_count": 16936,
+          "like_count": 253,
+          "license": "CC Attribution",
+          "viewer_url": "https://sketchfab.com/3d-models/none-70b0851b7b3e4920b2cb6242edd0e3f8"
+        }
+      ]
+    },
+    "vintage_binoculars": {
+      "query": "vintage military binoculars",
+      "purpose": "Invading scout glinting binoculars",
+      "models": [
+        {
+          "uid": "0e768df9f0b34fd7aa742fe675427e23",
+          "name": "Binocular BPV1 7x50 ZOMP(\u0417\u041e\u041c\u0417)",
+          "author": "twilightfox",
+          "face_count": 15320,
+          "like_count": 54,
+          "license": "CC Attribution",
+          "viewer_url": "https://sketchfab.com/3d-models/none-0e768df9f0b34fd7aa742fe675427e23"
+        },
+        {
+          "uid": "fda200e24d7f407280fc889a83870083",
+          "name": "Vintage Binocular",
+          "author": "cacybernetic",
+          "face_count": 19362,
+          "like_count": 12,
+          "license": "Free Standard",
+          "viewer_url": "https://sketchfab.com/3d-models/none-fda200e24d7f407280fc889a83870083"
+        },
+        {
+          "uid": "1128d2dd5c1241e0b6a4a93bece511b7",
+          "name": "Binoculars busch rathenow 6x30",
+          "author": "LiarMask",
+          "face_count": 4758,
+          "like_count": 6,
+          "license": "CC Attribution",
+          "viewer_url": "https://sketchfab.com/3d-models/none-1128d2dd5c1241e0b6a4a93bece511b7"
+        }
+      ]
+    },
+    "winter_trench_sandbags": {
+      "query": "sandbags military bunker",
+      "purpose": "Winter front trench fortification",
+      "models": [
+        {
+          "uid": "aff19e0501834ccaaf2c178a0f23751e",
+          "name": "Weathered Sandbag - 2048px\u00b2",
+          "author": "mark-peters",
+          "face_count": 21568,
+          "like_count": 64,
+          "license": "CC Attribution",
+          "viewer_url": "https://sketchfab.com/3d-models/none-aff19e0501834ccaaf2c178a0f23751e"
+        },
+        {
+          "uid": "dcd0ade8c80e46d982a54fe4619f1c87",
+          "name": "Battlefield Pack",
+          "author": "narighillya",
+          "face_count": 27965,
+          "like_count": 61,
+          "license": "CC Attribution",
+          "viewer_url": "https://sketchfab.com/3d-models/none-dcd0ade8c80e46d982a54fe4619f1c87"
+        },
+        {
+          "uid": "17f28fa711a44f5694a5bcf3a9d96899",
+          "name": "Sandbags",
+          "author": "vynatic",
+          "face_count": 4992,
+          "like_count": 12,
+          "license": "CC Attribution",
+          "viewer_url": "https://sketchfab.com/3d-models/none-17f28fa711a44f5694a5bcf3a9d96899"
+        }
+      ]
+    },
+    "hospital_iron_bed": {
+      "query": "vintage hospital bed",
+      "purpose": "1940 Finnish field hospital bed",
+      "models": [
+        {
+          "uid": "6204619540934c12b8ab0be561cd43ce",
+          "name": "Old Bed Frame",
+          "author": "cacybernetic",
+          "face_count": 49990,
+          "like_count": 55,
+          "license": "Free Standard",
+          "viewer_url": "https://sketchfab.com/3d-models/none-6204619540934c12b8ab0be561cd43ce"
+        }
+      ]
+    },
+    "military_helmet_ww2": {
+      "query": "ww2 military helmet",
+      "purpose": "Invading army helmet prop",
+      "models": [
+        {
+          "uid": "a0ae41c430ac4f1190fff89a3c565b4a",
+          "name": "Stahlhelm Helmet",
+          "author": "JebusModels",
+          "face_count": 8804,
+          "like_count": 123,
+          "license": "CC Attribution",
+          "viewer_url": "https://sketchfab.com/3d-models/none-a0ae41c430ac4f1190fff89a3c565b4a"
+        },
+        {
+          "uid": "849da1fc163841e99d1fe565e1ef4a52",
+          "name": "Waffen SS Infantry helmet",
+          "author": "FWTeastwood",
+          "face_count": 4608,
+          "like_count": 107,
+          "license": "CC Attribution",
+          "viewer_url": "https://sketchfab.com/3d-models/none-849da1fc163841e99d1fe565e1ef4a52"
+        }
+      ]
+    },
+    "epic_god_statue": {
+      "query": "stone god statue monument",
+      "purpose": "Brixy-style dramatic story centerpiece statue",
+      "models": [
+        {
+          "uid": "6b559515f88449138a9366d22b0ccaed",
+          "name": "The statue of St. Jan Nepomuck\u00fd",
+          "author": "3dhdscan",
+          "face_count": 43098,
+          "like_count": 40,
+          "license": "CC Attribution",
+          "viewer_url": "https://sketchfab.com/3d-models/none-6b559515f88449138a9366d22b0ccaed"
+        }
+      ]
+    },
+    "oil_lantern_vintage": {
+      "query": "vintage oil lantern",
+      "purpose": "Farmhouse glowing lantern",
+      "models": [
+        {
+          "uid": "9fe00ca9f0684de382ba6c55d7718dbd",
+          "name": "Oil Lamp",
+          "author": "saraelsisi306",
+          "face_count": 2326,
+          "like_count": 72,
+          "license": "CC Attribution",
+          "viewer_url": "https://sketchfab.com/3d-models/none-9fe00ca9f0684de382ba6c55d7718dbd"
+        },
+        {
+          "uid": "5969293946f747bd827d76f1505eadbf",
+          "name": "Old Lantern //\u8001\u5f0f\u706f\u7b3c",
+          "author": "SeaMelon-Sea",
+          "face_count": 5664,
+          "like_count": 26,
+          "license": "CC Attribution",
+          "viewer_url": "https://sketchfab.com/3d-models/none-5969293946f747bd827d76f1505eadbf"
+        },
+        {
+          "uid": "05357b0eac32486facb94c0e01397e5d",
+          "name": "Galvanized Steel Kerosene Lantern (Game Ready)",
+          "author": "arshthmoomal",
+          "face_count": 12380,
+          "like_count": 22,
+          "license": "Free Standard",
+          "viewer_url": "https://sketchfab.com/3d-models/none-05357b0eac32486facb94c0e01397e5d"
+        }
+      ]
+    },
+    "roblox_town_street": {
+      "query": "low poly winter village",
+      "purpose": "In This Town winter village environment",
+      "models": [
+        {
+          "uid": "ad06ddea2c6f46e08580543783bdccaa",
+          "name": "Low poly Market Stall pack",
+          "author": "assetfactory",
+          "face_count": 81958,
+          "like_count": 214,
+          "license": "Free Standard",
+          "viewer_url": "https://sketchfab.com/3d-models/none-ad06ddea2c6f46e08580543783bdccaa"
+        },
+        {
+          "uid": "857c02ab61834df8a8d125ccce6fec2a",
+          "name": "Snowy Wooden Hut",
+          "author": "gecko0307",
+          "face_count": 13470,
+          "like_count": 174,
+          "license": "CC Attribution",
+          "viewer_url": "https://sketchfab.com/3d-models/none-857c02ab61834df8a8d125ccce6fec2a"
+        },
+        {
+          "uid": "440f780e414b4a2abd535b5c55838223",
+          "name": "Low poly medieval houses pack",
+          "author": "assetfactory",
+          "face_count": 17644,
+          "like_count": 152,
+          "license": "Free Standard",
+          "viewer_url": "https://sketchfab.com/3d-models/none-440f780e414b4a2abd535b5c55838223"
+        }
+      ]
+    }
+  }
+}

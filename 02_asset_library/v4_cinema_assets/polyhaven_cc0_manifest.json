@@ -1,573 +1,207 @@
 {
-  "source": "Poly Haven (https://polyhaven.com)",
-  "license": "CC0 1.0 Universal (Public Domain)",
-  "models": [
-    {
-      "slug": "street_lamp_01",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/street_lamp_01/street_lamp_01_1k.gltf",
-      "bytes": 2166163,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/street_lamp_01"
-    },
-    {
-      "slug": "tree_small_02",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/tree_small_02/tree_small_02_1k.gltf",
-      "bytes": 100974143,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/tree_small_02"
-    },
-    {
-      "slug": "jacaranda_tree",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/jacaranda_tree/jacaranda_tree_1k.gltf",
-      "bytes": 214609299,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/jacaranda_tree"
-    },
-    {
-      "slug": "fir_tree_01",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/fir_tree_01/fir_tree_01_1k.gltf",
-      "bytes": 487358833,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/fir_tree_01"
-    },
-    {
-      "slug": "rock_moss_set_01",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/rock_moss_set_01/rock_moss_set_01_1k.gltf",
-      "bytes": 1937065,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/rock_moss_set_01"
-    },
-    {
-      "slug": "rock_moss_set_02",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/rock_moss_set_02/rock_moss_set_02_1k.gltf",
-      "bytes": 1942240,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/rock_moss_set_02"
-    },
-    {
-      "slug": "grass_medium_01",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/grass_medium_01/grass_medium_01_1k.gltf",
-      "bytes": 3065099,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/grass_medium_01"
-    },
-    {
-      "slug": "fern_02",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/fern_02/fern_02_1k.gltf",
-      "bytes": 1146361,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/fern_02"
-    },
-    {
-      "slug": "potted_plant_02",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/potted_plant_02/potted_plant_02_1k.gltf",
-      "bytes": 2634698,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/potted_plant_02"
-    },
-    {
-      "slug": "Lantern_01",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/Lantern_01/Lantern_01_1k.gltf",
-      "bytes": 1420416,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/Lantern_01"
-    },
-    {
-      "slug": "treasure_chest",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/treasure_chest/treasure_chest_1k.gltf",
-      "bytes": 5483750,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/treasure_chest"
-    },
-    {
-      "slug": "Barrel_01",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/Barrel_01/Barrel_01_1k.gltf",
-      "bytes": 692947,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/Barrel_01"
-    },
-    {
-      "slug": "cardboard_box_01",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/cardboard_box_01/cardboard_box_01_1k.gltf",
-      "bytes": 2168437,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/cardboard_box_01"
-    },
-    {
-      "slug": "power_box_01",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/power_box_01/power_box_01_1k.gltf",
-      "bytes": 2725643,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/power_box_01"
-    },
-    {
-      "slug": "WetFloorSign_01",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/WetFloorSign_01/WetFloorSign_01_1k.gltf",
-      "bytes": 266447,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/WetFloorSign_01"
-    },
-    {
-      "slug": "wooden_picnic_table",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/wooden_picnic_table/wooden_picnic_table_1k.gltf",
-      "bytes": 4308296,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/wooden_picnic_table"
-    },
-    {
-      "slug": "outdoor_table_chair_set_01",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/outdoor_table_chair_set_01/outdoor_table_chair_set_01_1k.gltf",
-      "bytes": 1242380,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/outdoor_table_chair_set_01"
-    },
-    {
-      "slug": "wooden_table_02",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/wooden_table_02/wooden_table_02_1k.gltf",
-      "bytes": 485316,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/wooden_table_02"
-    },
-    {
-      "slug": "modern_arm_chair_01",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/modern_arm_chair_01/modern_arm_chair_01_1k.gltf",
-      "bytes": 2698032,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/modern_arm_chair_01"
-    },
-    {
-      "slug": "sofa_02",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/sofa_02/sofa_02_1k.gltf",
-      "bytes": 427171,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/sofa_02"
-    },
-    {
-      "slug": "GothicCabinet_01",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/GothicCabinet_01/GothicCabinet_01_1k.gltf",
-      "bytes": 1015446,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/GothicCabinet_01"
-    },
-    {
-      "slug": "CashRegister_01",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/CashRegister_01/CashRegister_01_1k.gltf",
-      "bytes": 1039472,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/CashRegister_01"
-    },
-    {
-      "slug": "Chandelier_01",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/Chandelier_01/Chandelier_01_1k.gltf",
-      "bytes": 1306295,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/Chandelier_01"
-    },
-    {
-      "slug": "boombox",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/boombox/boombox_1k.gltf",
-      "bytes": 3068296,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/boombox"
-    },
-    {
-      "slug": "Television_01",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/Television_01/Television_01_1k.gltf",
-      "bytes": 531294,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/Television_01"
-    },
-    {
-      "slug": "alarm_clock_01",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/alarm_clock_01/alarm_clock_01_1k.gltf",
-      "bytes": 1657651,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/alarm_clock_01"
-    },
-    {
-      "slug": "CoffeeCart_01",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/CoffeeCart_01/CoffeeCart_01_1k.gltf",
-      "bytes": 1835504,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/CoffeeCart_01"
-    },
-    {
-      "slug": "covered_car",
-      "ok": true,
-      "res": "1k",
-      "gltf": "realistic_models/covered_car/covered_car_1k.gltf",
-      "bytes": 2349276,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/covered_car"
-    }
-  ],
-  "textures": [
-    {
-      "slug": "asphalt_02",
-      "ok": true,
-      "maps": {
-        "diffuse": "pbr_textures/asphalt_02/asphalt_02_diffuse_1k.jpg",
-        "normal": "pbr_textures/asphalt_02/asphalt_02_normal_1k.jpg",
-        "roughness": "pbr_textures/asphalt_02/asphalt_02_roughness_1k.jpg",
-        "ao": "pbr_textures/asphalt_02/asphalt_02_ao_1k.jpg"
-      },
-      "bytes": 3049197,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/asphalt_02"
-    },
-    {
-      "slug": "concrete_floor_worn_001",
-      "ok": true,
-      "maps": {
-        "diffuse": "pbr_textures/concrete_floor_worn_001/concrete_floor_worn_001_diffuse_1k.jpg",
-        "normal": "pbr_textures/concrete_floor_worn_001/concrete_floor_worn_001_normal_1k.jpg",
-        "roughness": "pbr_textures/concrete_floor_worn_001/concrete_floor_worn_001_roughness_1k.jpg",
-        "ao": "pbr_textures/concrete_floor_worn_001/concrete_floor_worn_001_ao_1k.jpg"
-      },
-      "bytes": 536641,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/concrete_floor_worn_001"
-    },
-    {
-      "slug": "red_brick_03",
-      "ok": true,
-      "maps": {
-        "diffuse": "pbr_textures/red_brick_03/red_brick_03_diffuse_1k.jpg",
-        "normal": "pbr_textures/red_brick_03/red_brick_03_normal_1k.jpg",
-        "roughness": "pbr_textures/red_brick_03/red_brick_03_roughness_1k.jpg",
-        "ao": "pbr_textures/red_brick_03/red_brick_03_ao_1k.jpg"
-      },
-      "bytes": 2336566,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/red_brick_03"
-    },
-    {
-      "slug": "beige_wall_001",
-      "ok": true,
-      "maps": {
-        "diffuse": "pbr_textures/beige_wall_001/beige_wall_001_diffuse_1k.jpg",
-        "normal": "pbr_textures/beige_wall_001/beige_wall_001_normal_1k.jpg",
-        "roughness": "pbr_textures/beige_wall_001/beige_wall_001_roughness_1k.jpg",
-        "ao": "pbr_textures/beige_wall_001/beige_wall_001_ao_1k.jpg"
-      },
-      "bytes": 458178,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/beige_wall_001"
-    },
-    {
-      "slug": "painted_plaster_wall",
-      "ok": true,
-      "maps": {
-        "diffuse": "pbr_textures/painted_plaster_wall/painted_plaster_wall_diffuse_1k.jpg",
-        "normal": "pbr_textures/painted_plaster_wall/painted_plaster_wall_normal_1k.jpg",
-        "roughness": "pbr_textures/painted_plaster_wall/painted_plaster_wall_roughness_1k.jpg",
-        "ao": "pbr_textures/painted_plaster_wall/painted_plaster_wall_ao_1k.jpg"
-      },
-      "bytes": 2497755,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/painted_plaster_wall"
-    },
-    {
-      "slug": "wood_planks",
-      "ok": true,
-      "maps": {
-        "diffuse": "pbr_textures/wood_planks/wood_planks_diffuse_1k.jpg",
-        "normal": "pbr_textures/wood_planks/wood_planks_normal_1k.jpg",
-        "roughness": "pbr_textures/wood_planks/wood_planks_roughness_1k.jpg",
-        "ao": "pbr_textures/wood_planks/wood_planks_ao_1k.jpg"
-      },
-      "bytes": 1913211,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/wood_planks"
-    },
-    {
-      "slug": "laminate_floor_02",
-      "ok": true,
-      "maps": {
-        "diffuse": "pbr_textures/laminate_floor_02/laminate_floor_02_diffuse_1k.jpg",
-        "normal": "pbr_textures/laminate_floor_02/laminate_floor_02_normal_1k.jpg",
-        "roughness": "pbr_textures/laminate_floor_02/laminate_floor_02_roughness_1k.jpg",
-        "ao": "pbr_textures/laminate_floor_02/laminate_floor_02_ao_1k.jpg"
-      },
-      "bytes": 2217229,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/laminate_floor_02"
-    },
-    {
-      "slug": "aerial_grass_rock",
-      "ok": true,
-      "maps": {
-        "diffuse": "pbr_textures/aerial_grass_rock/aerial_grass_rock_diffuse_1k.jpg",
-        "normal": "pbr_textures/aerial_grass_rock/aerial_grass_rock_normal_1k.jpg",
-        "roughness": "pbr_textures/aerial_grass_rock/aerial_grass_rock_roughness_1k.jpg",
-        "ao": "pbr_textures/aerial_grass_rock/aerial_grass_rock_ao_1k.jpg"
-      },
-      "bytes": 2440353,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/aerial_grass_rock"
-    },
-    {
-      "slug": "forrest_ground_01",
-      "ok": true,
-      "maps": {
-        "diffuse": "pbr_textures/forrest_ground_01/forrest_ground_01_diffuse_1k.jpg",
-        "normal": "pbr_textures/forrest_ground_01/forrest_ground_01_normal_1k.jpg",
-        "roughness": "pbr_textures/forrest_ground_01/forrest_ground_01_roughness_1k.jpg",
-        "ao": "pbr_textures/forrest_ground_01/forrest_ground_01_ao_1k.jpg"
-      },
-      "bytes": 3180131,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/forrest_ground_01"
-    },
-    {
-      "slug": "stone_tiles_02",
-      "ok": true,
-      "maps": {
-        "diffuse": "pbr_textures/stone_tiles_02/stone_tiles_02_diffuse_1k.jpg",
-        "normal": "pbr_textures/stone_tiles_02/stone_tiles_02_normal_1k.jpg",
-        "roughness": "pbr_textures/stone_tiles_02/stone_tiles_02_roughness_1k.jpg",
-        "ao": "pbr_textures/stone_tiles_02/stone_tiles_02_ao_1k.jpg"
-      },
-      "bytes": 2725112,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/stone_tiles_02"
-    },
-    {
-      "slug": "medieval_blocks_03",
-      "ok": true,
-      "maps": {
-        "diffuse": "pbr_textures/medieval_blocks_03/medieval_blocks_03_diffuse_1k.jpg",
-        "normal": "pbr_textures/medieval_blocks_03/medieval_blocks_03_normal_1k.jpg",
-        "roughness": "pbr_textures/medieval_blocks_03/medieval_blocks_03_roughness_1k.jpg",
-        "ao": "pbr_textures/medieval_blocks_03/medieval_blocks_03_ao_1k.jpg"
-      },
-      "bytes": 3275262,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/medieval_blocks_03"
-    },
-    {
-      "slug": "metal_plate",
-      "ok": true,
-      "maps": {
-        "diffuse": "pbr_textures/metal_plate/metal_plate_diffuse_1k.jpg",
-        "normal": "pbr_textures/metal_plate/metal_plate_normal_1k.jpg",
-        "roughness": "pbr_textures/metal_plate/metal_plate_roughness_1k.jpg",
-        "ao": "pbr_textures/metal_plate/metal_plate_ao_1k.jpg"
-      },
-      "bytes": 2803743,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/metal_plate"
-    },
-    {
-      "slug": "rusty_metal_02",
-      "ok": true,
-      "maps": {
-        "diffuse": "pbr_textures/rusty_metal_02/rusty_metal_02_diffuse_1k.jpg",
-        "normal": "pbr_textures/rusty_metal_02/rusty_metal_02_normal_1k.jpg",
-        "roughness": "pbr_textures/rusty_metal_02/rusty_metal_02_roughness_1k.jpg",
-        "ao": "pbr_textures/rusty_metal_02/rusty_metal_02_ao_1k.jpg"
-      },
-      "bytes": 1561441,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/rusty_metal_02"
-    },
-    {
-      "slug": "marble_01",
-      "ok": true,
-      "maps": {
-        "diffuse": "pbr_textures/marble_01/marble_01_diffuse_1k.jpg",
-        "normal": "pbr_textures/marble_01/marble_01_normal_1k.jpg",
-        "roughness": "pbr_textures/marble_01/marble_01_roughness_1k.jpg",
-        "ao": "pbr_textures/marble_01/marble_01_ao_1k.jpg"
-      },
-      "bytes": 703651,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/marble_01"
-    },
-    {
-      "slug": "denmin_fabric_02",
-      "ok": true,
-      "maps": {
-        "diffuse": "pbr_textures/denmin_fabric_02/denmin_fabric_02_diffuse_1k.jpg",
-        "normal": "pbr_textures/denmin_fabric_02/denmin_fabric_02_normal_1k.jpg",
-        "roughness": "pbr_textures/denmin_fabric_02/denmin_fabric_02_roughness_1k.jpg",
-        "ao": "pbr_textures/denmin_fabric_02/denmin_fabric_02_ao_1k.jpg"
-      },
-      "bytes": 4273506,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/denmin_fabric_02"
-    },
-    {
-      "slug": "fabric_pattern_07",
-      "ok": true,
-      "maps": {
-        "normal": "pbr_textures/fabric_pattern_07/fabric_pattern_07_normal_1k.jpg",
-        "roughness": "pbr_textures/fabric_pattern_07/fabric_pattern_07_roughness_1k.jpg",
-        "ao": "pbr_textures/fabric_pattern_07/fabric_pattern_07_ao_1k.jpg"
-      },
-      "bytes": 1733122,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/fabric_pattern_07"
-    },
-    {
-      "slug": "brown_leather",
-      "ok": true,
-      "maps": {
-        "diffuse": "pbr_textures/brown_leather/brown_leather_diffuse_1k.jpg",
-        "normal": "pbr_textures/brown_leather/brown_leather_normal_1k.jpg",
-        "roughness": "pbr_textures/brown_leather/brown_leather_roughness_1k.jpg",
-        "ao": "pbr_textures/brown_leather/brown_leather_ao_1k.jpg"
-      },
-      "bytes": 2474089,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/brown_leather"
-    },
-    {
-      "slug": "bark_brown_02",
-      "ok": true,
-      "maps": {
-        "diffuse": "pbr_textures/bark_brown_02/bark_brown_02_diffuse_1k.jpg",
-        "normal": "pbr_textures/bark_brown_02/bark_brown_02_normal_1k.jpg",
-        "roughness": "pbr_textures/bark_brown_02/bark_brown_02_roughness_1k.jpg",
-        "ao": "pbr_textures/bark_brown_02/bark_brown_02_ao_1k.jpg"
-      },
-      "bytes": 2527747,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/bark_brown_02"
-    }
+  "license": "CC0 1.0 Universal (Poly Haven) + Sketchfab curated catalog",
+  "counts": {
+    "pbr_textures": 38,
+    "hdris": 22,
+    "polyhaven_models_gltf": 61,
+    "packed_glb_models": 67,
+    "sketchfab_downloaded": 0
+  },
+  "pbr_textures": [
+    "aerial_grass_rock",
+    "asphalt_02",
+    "bark_brown_02",
+    "beige_wall_001",
+    "brown_leather",
+    "cobblestone_floor_01",
+    "concrete_floor_worn_001",
+    "denmin_fabric_02",
+    "dirty_concrete",
+    "fabric_pattern_07",
+    "forrest_ground_01",
+    "laminate_floor_02",
+    "marble_01",
+    "medieval_blocks_03",
+    "metal_plate",
+    "mossy_rock",
+    "painted_plaster_wall",
+    "plaster_grey_04",
+    "red_brick_03",
+    "rock_face",
+    "roof_slates_02",
+    "rough_pine_door",
+    "rough_wood",
+    "rusty_metal_02",
+    "snow_01",
+    "snow_02",
+    "snow_03",
+    "snow_04",
+    "snow_field_aerial",
+    "snow_floor",
+    "stained_pine",
+    "stone_tiles_02",
+    "stone_wall",
+    "weathered_brown_planks",
+    "wood_floor_worn",
+    "wood_planks",
+    "wood_table",
+    "wool_boucle"
   ],
   "hdris": [
-    {
-      "slug": "kloofendal_48d_partly_cloudy_puresky",
-      "mood": "sunny_suburban_day",
-      "ok": true,
-      "file": "hdris/sunny_suburban_day__kloofendal_48d_partly_cloudy_puresky_1k.hdr",
-      "bytes": 1435119,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky"
-    },
-    {
-      "slug": "wide_street_01",
-      "mood": "urban_midday_street",
-      "ok": true,
-      "file": "hdris/urban_midday_street__wide_street_01_1k.hdr",
-      "bytes": 1474393,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/wide_street_01"
-    },
-    {
-      "slug": "belfast_sunset_puresky",
-      "mood": "golden_hour_sunset",
-      "ok": true,
-      "file": "hdris/golden_hour_sunset__belfast_sunset_puresky_1k.hdr",
-      "bytes": 1190247,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/belfast_sunset_puresky"
-    },
-    {
-      "slug": "the_sky_is_on_fire",
-      "mood": "dramatic_climax_sunset",
-      "ok": true,
-      "file": "hdris/dramatic_climax_sunset__the_sky_is_on_fire_1k.hdr",
-      "bytes": 1526564,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/the_sky_is_on_fire"
-    },
-    {
-      "slug": "overcast_soil_puresky",
-      "mood": "moody_overcast_drama",
-      "ok": true,
-      "file": "hdris/moody_overcast_drama__overcast_soil_puresky_1k.hdr",
-      "bytes": 1195816,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/overcast_soil_puresky"
-    },
-    {
-      "slug": "shanghai_bund",
-      "mood": "neon_night_street",
-      "ok": true,
-      "file": "hdris/neon_night_street__shanghai_bund_1k.hdr",
-      "bytes": 1640377,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/shanghai_bund"
-    },
-    {
-      "slug": "moonless_golf",
-      "mood": "dark_horror_night",
-      "ok": true,
-      "file": "hdris/dark_horror_night__moonless_golf_1k.hdr",
-      "bytes": 1672754,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/moonless_golf"
-    },
-    {
-      "slug": "brown_photostudio_02",
-      "mood": "indoor_studio_soft",
-      "ok": true,
-      "file": "hdris/indoor_studio_soft__brown_photostudio_02_1k.hdr",
-      "bytes": 1648130,
-      "license": "CC0",
-      "source": "https://polyhaven.com/a/brown_photostudio_02"
-    }
+    "arctic_clear_sky__snow_field_puresky_2k.hdr",
+    "arctic_snow_night__night_bridge_2k.hdr",
+    "army_ridge_snow__snowy_hillside_2k.hdr",
+    "dark_horror_night__moonless_golf_1k.hdr",
+    "dramatic_climax_sunset__the_sky_is_on_fire_1k.hdr",
+    "dramatic_dawn_sky__qwantani_dawn_puresky_2k.hdr",
+    "farm_golden_sunset__farm_sunset_2k.hdr",
+    "farmhouse_winter_dusk__winter_evening_2k.hdr",
+    "golden_hour_sunset__belfast_sunset_puresky_1k.hdr",
+    "indoor_studio_soft__brown_photostudio_02_1k.hdr",
+    "kollaa_deep_woods__snowy_forest_path_02_2k.hdr",
+    "kollaa_pine_corridor__snowy_forest_path_01_2k.hdr",
+    "kollaa_snowy_forest__snowy_forest_2k.hdr",
+    "low_winter_sun_snow__horn-koppe_snow_2k.hdr",
+    "march13_golden_dawn__misty_dawn_2k.hdr",
+    "march13_snow_sunrise__stierberg_sunrise_2k.hdr",
+    "moody_overcast_drama__overcast_soil_puresky_1k.hdr",
+    "neon_night_street__shanghai_bund_1k.hdr",
+    "nordic_birch_snow__birchwood_2k.hdr",
+    "snowy_story_town_square__blaubeuren_church_square_2k.hdr",
+    "sunny_suburban_day__kloofendal_48d_partly_cloudy_puresky_1k.hdr",
+    "urban_midday_street__wide_street_01_1k.hdr"
   ],
-  "summary": {
-    "models_ok": 28,
-    "textures_ok": 18,
-    "hdris_ok": 8,
-    "total_mb": 861.21
-  }
+  "models_gltf": [
+    "Barrel_01",
+    "CashRegister_01",
+    "Chandelier_01",
+    "CoffeeCart_01",
+    "GothicCabinet_01",
+    "Lantern_01",
+    "Television_01",
+    "WetFloorSign_01",
+    "WoodenChair_01",
+    "WoodenTable_03",
+    "alarm_clock_01",
+    "ammo_box",
+    "barrel_stove",
+    "bolt_action_rifle_7_62",
+    "boombox",
+    "boulder_01",
+    "bronze_ray_statue",
+    "cardboard_box_01",
+    "covered_car",
+    "fern_02",
+    "fir_tree_01",
+    "grass_medium_01",
+    "jacaranda_tree",
+    "marble_bust_01",
+    "medical_box",
+    "medical_tape",
+    "modern_arm_chair_01",
+    "old_bed_frame",
+    "old_military_crate",
+    "outdoor_table_chair_set_01",
+    "pine_sapling_medium",
+    "pine_sapling_small",
+    "pine_tree_01",
+    "pocket_watch",
+    "potted_plant_02",
+    "power_box_01",
+    "rock_face_01",
+    "rock_moss_set_01",
+    "rock_moss_set_02",
+    "scandinavian_masonry_heater",
+    "seadogs_compass",
+    "sofa_02",
+    "stone_fire_pit",
+    "street_lamp_01",
+    "street_lamp_02",
+    "treasure_chest",
+    "tree_small_02",
+    "tree_stump_01",
+    "vintage_binocular",
+    "vintage_crutches_01",
+    "vintage_day_bed",
+    "vintage_grandfather_clock_01",
+    "vintage_oil_lamp",
+    "vintage_radio_transceiver",
+    "wooden_axe_02",
+    "wooden_barrels_01",
+    "wooden_crate_02",
+    "wooden_lantern_01",
+    "wooden_military_crate",
+    "wooden_picnic_table",
+    "wooden_table_02"
+  ],
+  "packed_glb": [
+    "Barrel_01.glb",
+    "CashRegister_01.glb",
+    "Chandelier_01.glb",
+    "CoffeeCart_01.glb",
+    "GothicCabinet_01.glb",
+    "Lantern_01.glb",
+    "Television_01.glb",
+    "WetFloorSign_01.glb",
+    "WoodenChair_01.glb",
+    "WoodenTable_03.glb",
+    "alarm_clock_01.glb",
+    "ammo_box.glb",
+    "barrel_01.glb",
+    "barrel_stove.glb",
+    "bolt_action_rifle_7_62.glb",
+    "boombox.glb",
+    "boulder_01.glb",
+    "bronze_ray_statue.glb",
+    "cardboard_box_01.glb",
+    "cashregister_01.glb",
+    "chandelier_01.glb",
+    "coffeecart_01.glb",
+    "covered_car.glb",
+    "fern_02.glb",
+    "fir_tree_01.glb",
+    "gothiccabinet_01.glb",
+    "grass_medium_01.glb",
+    "jacaranda_tree.glb",
+    "lantern_01.glb",
+    "marble_bust_01.glb",
+    "medical_box.glb",
+    "medical_tape.glb",
+    "modern_arm_chair_01.glb",
+    "old_bed_frame.glb",
+    "old_military_crate.glb",
+    "outdoor_table_chair_set_01.glb",
+    "pine_sapling_medium.glb",
+    "pine_sapling_small.glb",
+    "pocket_watch.glb",
+    "potted_plant_02.glb",
+    "power_box_01.glb",
+    "rock_face_01.glb",
+    "rock_moss_set_01.glb",
+    "rock_moss_set_02.glb",
+    "scandinavian_masonry_heater.glb",
+    "seadogs_compass.glb",
+    "sofa_02.glb",
+    "stone_fire_pit.glb",
+    "street_lamp_01.glb",
+    "street_lamp_02.glb",
+    "television_01.glb",
+    "treasure_chest.glb",
+    "tree_stump_01.glb",
+    "vintage_binocular.glb",
+    "vintage_crutches_01.glb",
+    "vintage_day_bed.glb",
+    "vintage_grandfather_clock_01.glb",
+    "vintage_oil_lamp.glb",
+    "vintage_radio_transceiver.glb",
+    "wetfloorsign_01.glb",
+    "wooden_axe_02.glb",
+    "wooden_barrels_01.glb",
+    "wooden_crate_02.glb",
+    "wooden_lantern_01.glb",
+    "wooden_military_crate.glb",
+    "wooden_picnic_table.glb",
+    "wooden_table_02.glb"
+  ],
+  "sketchfab_downloaded": []
 }
